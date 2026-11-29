@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "events": [
+    {
+      "id": "spotify-2019",
+      "year": 2019,
+      "texto": "se publica en Spotify la canción con más reproducciones de la plataforma, «Blinding Lights» de The Weeknd",
+      "textoPista": "se publica en Spotify la canción con más reproducciones de la plataforma, «Blinding Lights» de The Weeknd",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/330px-Spotify_HK_Stockholm.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Spotify",
+      "popularityScore": 18335
+    },
+    {
+      "id": "maria-cristina-de-habsburgo-lorena-1879",
+      "year": 1879,
+      "texto": "en España, María Cristina de Austria se casa con el rey Alfonso XII.",
+      "textoPista": "en España, María Cristina de Austria se casa con el rey Alfonso XII.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mar%C3%ADa_Cristina_de_Habsburgo-Lorena%2C_reina_de_Espa%C3%B1a.jpg/330px-Mar%C3%ADa_Cristina_de_Habsburgo-Lorena%2C_reina_de_Espa%C3%B1a.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Cristina_de_Habsburgo-Lorena",
+      "popularityScore": 8791
+    },
+    {
+      "id": "florida-2005",
+      "year": 2005,
+      "texto": "en el estado de Florida (Estados Unidos) se funda la micronación de British West Florida (Dominio de la Florida Occidental Británica), con capital en Pensacola. No ha sido reconocida por Estados Unidos ni por ninguna otra nación.",
+      "textoPista": "en el estado de Florida (Estados Unidos) se funda la micronación de British West Florida (Dominio de la Florida Occidental Británica), con capital en Pensacola. No ha sido reconocida por Estados Unidos ni por ninguna otra nación.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Florida_in_United_States.svg/langes-330px-Florida_in_United_States.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Florida",
+      "popularityScore": 12567
+    },
+    {
+      "id": "buenos-aires-1969",
+      "year": 1969,
+      "texto": "en Buenos Aires, el grupo de rock argentino Almendra ―liderado por Luis Alberto Spinetta (1950-2012)― lanza su primer disco, Almendra.",
+      "textoPista": "en Buenos Aires, el grupo de rock argentino Almendra ―liderado por Luis Alberto Spinetta (▪▪▪▪-▪▪▪▪)― lanza su primer disco, Almendra.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 33975
+    },
+    {
+      "id": "comunismo-1944",
+      "year": 1944,
+      "texto": "Albania libera su territorio de los invasores alemanes y los comunistas toman el poder con Enver Hoxha como el líder.",
+      "textoPista": "Albania libera su territorio de los invasores alemanes y los comunistas toman el poder con Enver Hoxha como el líder.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hammer_and_sickle_red_on_transparent.svg/langes-330px-Hammer_and_sickle_red_on_transparent.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Comunismo",
+      "popularityScore": 17527
+    }
+  ]
+}
