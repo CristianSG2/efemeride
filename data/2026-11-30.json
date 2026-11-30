@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "id": "francisco-i-madero-1911",
+      "year": 1911,
+      "texto": "en México, el presidente Francisco I. Madero se convierte en el primer jefe de Estado en volar en un avión.",
+      "textoPista": "en México, el presidente Francisco I. Madero se convierte en el primer jefe de Estado en volar en un avión.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Presidente_Francisco_I._Madero.jpg/330px-Presidente_Francisco_I._Madero.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Francisco_I._Madero",
+      "popularityScore": 19195
+    },
+    {
+      "id": "rosario-argentina-1960",
+      "year": 1960,
+      "texto": "en Rosario y Tartagal (Argentina), el general Miguel Ángel Iñíguez, al frente de la Resistencia Peronista, intenta una insurrección cívico-militar contra el gobierno de Arturo Frondizi.",
+      "textoPista": "en Rosario y Tartagal (Argentina), el general Miguel Ángel Iñíguez, al frente de la Resistencia Peronista, intenta una insurrección cívico-militar contra el gobierno de Arturo Frondizi.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Acto_del_bicentenario_de_la_creaci%C3%B3n_de_la_bandera.jpg/330px-Acto_del_bicentenario_de_la_creaci%C3%B3n_de_la_bandera.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Rosario_(Argentina)",
+      "popularityScore": 9589
+    },
+    {
+      "id": "buenos-aires-1955",
+      "year": 1955,
+      "texto": "en Buenos Aires (Argentina) la dictadura militar ―autodenominada Revolución Libertadora― firma el decreto 4161, que prohíbe el peronismo (que el año anterior había ganado las elecciones con el 62 % de los votos). «Considerando que el Partido Peronista ofende el sentimiento democrático del pueblo argentino [...] queda prohibida la utilización del nombre propio del presidente depuesto, el de sus parientes, las expresiones “peronismo” y “tercera posición”, las marchas Los muchachos peronistas y Evita capitana, y el libro La razón de mi vida».",
+      "textoPista": "en Buenos Aires (Argentina) la dictadura militar ―autodenominada Revolución Libertadora― firma el decreto 4161, que prohíbe el peronismo (que el año anterior había ganado las elecciones con el 62 % de los votos). «Considerando que el Partido Peronista ofende el sentimiento democrático del pueblo argentino [...] queda prohibida la utilización del nombre propio del presidente depuesto, el de sus parientes, las expresiones “peronismo” y “tercera posición”, las marchas Los muchachos peronistas y Evita capitana, y el libro La razón de mi vida».",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 33975
+    },
+    {
+      "id": "londres-1936",
+      "year": 1936,
+      "texto": "en Londres (Reino Unido) se incendia el Palacio de Cristal. Había sido construido para la Gran Exposición de 1851.",
+      "textoPista": "en Londres (Reino Unido) se incendia el Palacio de Cristal. Había sido construido para la Gran Exposición de ▪▪▪▪.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Londres",
+      "popularityScore": 21206
+    },
+    {
+      "id": "escala-sismologica-de-richter-2018",
+      "year": 2018,
+      "texto": "en Argentina se registra un terremoto de 3,8 grados de magnitud en la escala de Richter cerca de las ciudades de La Plata y Buenos Aires, algo que no ocurría desde el Terremoto del Río de la Plata de 1888.",
+      "textoPista": "en Argentina se registra un terremoto de 3,8 grados de magnitud en la escala de Richter cerca de las ciudades de La Plata y Buenos Aires, algo que no ocurría desde el Terremoto del Río de la Plata de ▪▪▪▪.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-330px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
+      "popularityScore": 15296
+    }
+  ]
+}
