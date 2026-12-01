@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "events": [
+    {
+      "id": "lyndon-b-johnson-1964",
+      "year": 1964,
+      "texto": "en Washington (Estados Unidos) el presidente Lyndon B. Johnson ―en el marco de la guerra de Vietnam― se reúne con sus consejeros para planear bombardeos a objetivos civiles en Vietnam del Norte.",
+      "textoPista": "en Washington (Estados Unidos) el presidente Lyndon B. Johnson ―en el marco de la guerra de Vietnam― se reúne con sus consejeros para planear bombardeos a objetivos civiles en Vietnam del Norte.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/LBJ_photo_portrait_leaning_on_chair_color_%28cropped%29.jpg/330px-LBJ_photo_portrait_leaning_on_chair_color_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lyndon_B._Johnson",
+      "popularityScore": 16207
+    },
+    {
+      "id": "buenos-aires-1913",
+      "year": 1913,
+      "texto": "en Buenos Aires (Argentina), se inaugura el Subte de Buenos Aires. Fue la primera red de trenes subterráneos en Iberoamérica y el Hemisferio sur.",
+      "textoPista": "en Buenos Aires (Argentina), se inaugura el Subte de Buenos Aires. Fue la primera red de trenes subterráneos en Iberoamérica y el Hemisferio sur.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 32708
+    },
+    {
+      "id": "lazaro-cardenas-1934",
+      "year": 1934,
+      "texto": "en México, Lázaro Cárdenas asume el cargo de presidente.",
+      "textoPista": "en México, Lázaro Cárdenas asume el cargo de presidente.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lazaro_cardenas2.jpg/330px-Lazaro_cardenas2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/L%C3%A1zaro_C%C3%A1rdenas",
+      "popularityScore": 18528
+    },
+    {
+      "id": "gustavo-diaz-ordaz-1964",
+      "year": 1964,
+      "texto": "en México, Gustavo Díaz Ordaz asume el cargo de presidente.",
+      "textoPista": "en México, Gustavo Díaz Ordaz asume el cargo de presidente.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Gustavo_Diaz_Ordaz_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Gustavo_D%C3%ADaz_Ordaz",
+      "popularityScore": 12492
+    },
+    {
+      "id": "ciudad-de-mexico-2018",
+      "year": 2018,
+      "texto": "en el contexto de la toma de protesta del presidente de México Andrés Manuel López Obrador, en la Ciudad de México, se abre al público El Complejo Cultural Los Pinos, tras 84 años de ser la residencial oficial para los presidentes de México, siendo el último en habitar dicha residencia el presidente de México de 2012 al 2018, Enrique Peña Nieto.",
+      "textoPista": "en el contexto de la toma de protesta del presidente de México Andrés Manuel López Obrador, en la Ciudad de México, se abre al público El Complejo Cultural Los Pinos, tras 84 años de ser la residencial oficial para los presidentes de México, siendo el último en habitar dicha residencia el presidente de México de ▪▪▪▪ al ▪▪▪▪, Enrique Peña Nieto.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+      "popularityScore": 43615
+    }
+  ]
+}
