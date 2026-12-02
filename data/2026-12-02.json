@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "events": [
+    {
+      "id": "felipe-gonzalez-1982",
+      "year": 1982,
+      "texto": "en España, Felipe González es elegido como presidente del Gobierno.",
+      "textoPista": "en España, Felipe González es elegido como presidente del Gobierno.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Felipe_Gonz%C3%A1lez_recibe_al_presidente_de_la_Diputaci%C3%B3n_General_de_Arag%C3%B3n_%28cropped%29.jpg/330px-Felipe_Gonz%C3%A1lez_recibe_al_presidente_de_la_Diputaci%C3%B3n_General_de_Arag%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez",
+      "popularityScore": 103406
+    },
+    {
+      "id": "pablo-escobar-1993",
+      "year": 1993,
+      "texto": "en Colombia, el bloque de búsqueda de la policía localiza y da muerte a Pablo Escobar, máximo líder del Cartel de Medellín.",
+      "textoPista": "en Colombia, el bloque de búsqueda de la policía localiza y da muerte a Pablo Escobar, máximo líder del Cartel de Medellín.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pablo_Escobar_Mug.jpg/330px-Pablo_Escobar_Mug.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pablo_Escobar",
+      "popularityScore": 59334
+    },
+    {
+      "id": "che-guevara-1966",
+      "year": 1966,
+      "texto": "en Cuba, el internacionalista cubano Jesús Suárez Gayol al partir hacia Bolivia con el Che, escribe una histórica carta a su hijo Jesús Félix Suárez.",
+      "textoPista": "en Cuba, el internacionalista cubano Jesús Suárez Gayol al partir hacia Bolivia con el Che, escribe una histórica carta a su hijo Jesús Félix Suárez.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Che_Guevara",
+      "popularityScore": 44726
+    },
+    {
+      "id": "los-angeles-2015",
+      "year": 2015,
+      "texto": "en el distrito San Bernardino de Los Ángeles (California) a 106 km del centro de la ciudad, una pareja casada de pakistaníes islamistas asesinan a tiros a 14 personas y hieren a 22.",
+      "textoPista": "en el distrito San Bernardino de Los Ángeles (California) a 106 km del centro de la ciudad, una pareja casada de pakistaníes islamistas asesinan a tiros a 14 personas y hieren a 22.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/330px-Hollywood_sign_%288485145044%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Los_%C3%81ngeles",
+      "popularityScore": 17802
+    },
+    {
+      "id": "jerusalen-1947",
+      "year": 1947,
+      "texto": "en la ciudad de Jerusalén (Palestina), comienzan manifestaciones violentas de palestinos en respuesta al Plan de Partición de Palestina de la ONU (Organización de las Naciones Unidas) ―que viola el principio de autodeterminación nacional de la Carta de las Naciones Unidas, que garantiza a cada pueblo el derecho a decidir su propio destino―. Ese plan obligará a los palestinos a exiliarse para siempre de sus hogares y ser reasignados a otras regiones del país.",
+      "textoPista": "en la ciudad de Jerusalén (Palestina), comienzan manifestaciones violentas de palestinos en respuesta al Plan de Partición de Palestina de la ONU (Organización de las Naciones Unidas) ―que viola el principio de autodeterminación nacional de la Carta de las Naciones Unidas, que garantiza a cada pueblo el derecho a decidir su propio destino―. Ese plan obligará a los palestinos a exiliarse para siempre de sus hogares y ser reasignados a otras regiones del país.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Collage_Jerusalem.jpg/330px-Collage_Jerusalem.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Jerusal%C3%A9n",
+      "popularityScore": 13963
+    }
+  ]
+}
