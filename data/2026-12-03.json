@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03",
+  "events": [
+    {
+      "id": "manga-1984",
+      "year": 1984,
+      "texto": "en Japón se publica el manga (cómic) Dragon Ball.",
+      "textoPista": "en Japón se publica el manga (cómic) Dragon Ball.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tagosaku_to_Mokube_no_Tokyo_Kenbutsu.jpg/330px-Tagosaku_to_Mokube_no_Tokyo_Kenbutsu.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Manga",
+      "popularityScore": 11406
+    },
+    {
+      "id": "canal-de-suez-1951",
+      "year": 1951,
+      "texto": "en el canal de Suez (Egipto) suceden duros enfrentamientos entre soldados británicos y egipcios.",
+      "textoPista": "en el canal de Suez (Egipto) suceden duros enfrentamientos entre soldados británicos y egipcios.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Suez_Canal_Bridge.jpg/330px-Suez_Canal_Bridge.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Canal_de_Suez",
+      "popularityScore": 5681
+    },
+    {
+      "id": "buenos-aires-1912",
+      "year": 1912,
+      "texto": "en Buenos Aires (Argentina), el niño Cayetano Santos Godino (el Petiso Orejudo, 1896-1944) mata a su cuarta y última víctima, un niño de tres años. Será descubierto y arrestado en la madrugada siguiente.",
+      "textoPista": "en Buenos Aires (Argentina), el niño Cayetano Santos Godino (el Petiso Orejudo, ▪▪▪▪-▪▪▪▪) mata a su cuarta y última víctima, un niño de tres años. Será descubierto y arrestado en la madrugada siguiente.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 32708
+    },
+    {
+      "id": "bob-marley-1976",
+      "year": 1976,
+      "texto": "en Jamaica, Bob Marley sufre un intento de asesinato. Le disparan dos veces, pero él tocará un recital dos días después.",
+      "textoPista": "en Jamaica, Bob Marley sufre un intento de asesinato. Le disparan dos veces, pero él tocará un recital dos días después.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bob-Marley.jpg/330px-Bob-Marley.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bob_Marley",
+      "popularityScore": 14939
+    },
+    {
+      "id": "george-h-w-bush-1989",
+      "year": 1989,
+      "texto": "en Malta, George H. W. Bush y Mijaíl Gorbachov dan por terminada la «guerra fría».",
+      "textoPista": "en Malta, George H. W. Bush y Mijaíl Gorbachov dan por terminada la «guerra fría».",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/George_H._W._Bush_presidential_portrait_%28cropped%29.jpg/330px-George_H._W._Bush_presidential_portrait_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/George_H._W._Bush",
+      "popularityScore": 18086
+    }
+  ]
+}
