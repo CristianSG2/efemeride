@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "events": [
+    {
+      "id": "chicago-1969",
+      "year": 1969,
+      "texto": "en Chicago, dos miembros de los Panteras Negras ―Fred Hampton y Mark Clark― son tiroteados durante una trifulca con 14 policías.",
+      "textoPista": "en Chicago, dos miembros de los Panteras Negras ―Fred Hampton y Mark Clark― son tiroteados durante una trifulca con 14 policías.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicago_River_ferry_b.jpg/330px-Chicago_River_ferry_b.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Chicago",
+      "popularityScore": 13107
+    },
+    {
+      "id": "senado-de-los-estados-unidos-1945",
+      "year": 1945,
+      "texto": "el Senado de los Estados Unidos aprueba la entrada en la Organización de las Naciones Unidas, por 65 votos a favor y 7 en contra,.",
+      "textoPista": "el Senado de los Estados Unidos aprueba la entrada en la Organización de las Naciones Unidas, por 65 votos a favor y 7 en contra,.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/119th_United_States_Senate.svg/langes-330px-119th_United_States_Senate.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Senado_de_los_Estados_Unidos",
+      "popularityScore": 45111
+    },
+    {
+      "id": "ciudad-de-mexico-1914",
+      "year": 1914,
+      "texto": "en la Ciudad de México se firma el Pacto de Xochimilco entre Pancho Villa y Emiliano Zapata, con lo que se consolida la alianza entre ambos líderes revolucionarios.",
+      "textoPista": "en la Ciudad de México se firma el Pacto de Xochimilco entre Pancho Villa y Emiliano Zapata, con lo que se consolida la alianza entre ambos líderes revolucionarios.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+      "popularityScore": 43615
+    },
+    {
+      "id": "patrimonio-de-la-humanidad-1985",
+      "year": 1985,
+      "texto": "la UNESCO declara a Santiago de Compostela como Patrimonio de la Humanidad.",
+      "textoPista": "la UNESCO declara a Santiago de Compostela como Patrimonio de la Humanidad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/World_Heritage_Logo_global.svg/langes-330px-World_Heritage_Logo_global.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Patrimonio_de_la_Humanidad",
+      "popularityScore": 7763
+    },
+    {
+      "id": "cordoba-argentina-2013",
+      "year": 2013,
+      "texto": "en Córdoba (Argentina) se producen saqueos masivos por toda la ciudad. La policía estaba en huelga.",
+      "textoPista": "en Córdoba (Argentina) se producen saqueos masivos por toda la ciudad. La policía estaba en huelga.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cathedral_Main_Square.jpg/330px-Cathedral_Main_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)",
+      "popularityScore": 10933
+    }
+  ]
+}
