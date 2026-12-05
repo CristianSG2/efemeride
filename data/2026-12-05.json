@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "events": [
+    {
+      "id": "ciudad-de-mexico-2000",
+      "year": 2000,
+      "texto": "en la Ciudad de México, Andrés Manuel López Obrador asume el Gobierno del Distrito Federal; es el primer gobernante elegido para un periodo de 6 años.",
+      "textoPista": "en la Ciudad de México, Andrés Manuel López Obrador asume el Gobierno del Distrito Federal; es el primer gobernante elegido para un periodo de 6 años.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+      "popularityScore": 43615
+    },
+    {
+      "id": "pedro-almodovar-1999",
+      "year": 1999,
+      "texto": "en los Premios del Cine Europeo, la película Todo sobre mi madre (de Pedro Almodóvar), obtiene el premio a la mejor película del año.",
+      "textoPista": "en los Premios del Cine Europeo, la película Todo sobre mi madre (de Pedro Almodóvar), obtiene el premio a la mejor película del año.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pedro_Almod%C3%B3var-69720_%28cropped%29.jpg/330px-Pedro_Almod%C3%B3var-69720_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pedro_Almod%C3%B3var",
+      "popularityScore": 31923
+    },
+    {
+      "id": "asuncion-2006",
+      "year": 2006,
+      "texto": "en Asunción (Paraguay) se producen desórdenes en protesta porque a los dueños del supermercado Ycuá Bolaños los sentenciaron solo a cinco años de prisión por haber cerrado las puertas de su supermercado mientras se incendiaba (murieron 396 personas, la mitad de ellas niños).",
+      "textoPista": "en Asunción (Paraguay) se producen desórdenes en protesta porque a los dueños del supermercado Ycuá Bolaños los sentenciaron solo a cinco años de prisión por haber cerrado las puertas de su supermercado mientras se incendiaba (murieron 396 personas, la mitad de ellas niños).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Palacio_de_Gobierno2.jpg/330px-Palacio_de_Gobierno2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Asunci%C3%B3n",
+      "popularityScore": 12169
+    },
+    {
+      "id": "santa-marta-colombia-1928",
+      "year": 1928,
+      "texto": "en Ciénaga, cerca de Santa Marta, en la costa caribeña de Colombia, entre el 5 y el 6 de diciembre, el Gobierno de Miguel Abadía Méndez manda asesinar a 1800 trabajadores que estaban en huelga contra la empresa estadounidense United Fruit Company (Masacre de las Bananeras).",
+      "textoPista": "en Ciénaga, cerca de Santa Marta, en la costa caribeña de Colombia, entre el 5 y el 6 de diciembre, el Gobierno de Miguel Abadía Méndez manda asesinar a 1800 trabajadores que estaban en huelga contra la empresa estadounidense United Fruit Company (Masacre de las Bananeras).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Arrecifes.jpg/330px-Arrecifes.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Santa_Marta_(Colombia)",
+      "popularityScore": 5848
+    },
+    {
+      "id": "triangulo-de-las-bermudas-1945",
+      "year": 1945,
+      "texto": "cerca de Estados Unidos, cinco bombarderos TBM Avenger de la marina de los Estados Unidos se pierden en el Triángulo de las Bermudas, el famoso caso del Vuelo 19.",
+      "textoPista": "cerca de Estados Unidos, cinco bombarderos TBM Avenger de la marina de los Estados Unidos se pierden en el Triángulo de las Bermudas, el famoso caso del Vuelo 19.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bermuda_Triangle.png/330px-Bermuda_Triangle.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_las_Bermudas",
+      "popularityScore": 15231
+    }
+  ]
+}
