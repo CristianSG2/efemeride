@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "events": [
+    {
+      "id": "copa-mundial-de-futbol-de-2014-2013",
+      "year": 2013,
+      "texto": "en (Brasil), se realiza el sorteo de grupos para la Copa Mundial de Fútbol de 2014.",
+      "textoPista": "en (Brasil), se realiza el sorteo de grupos para la Copa Mundial de Fútbol de ▪▪▪▪.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg/330px-Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014",
+      "popularityScore": 13852
+    },
+    {
+      "id": "guadalajara-mexico-2018",
+      "year": 2018,
+      "texto": "en Guadalajara, México, Enrique Alfaro Ramírez asume el cargo de gobernador del estado de Jalisco.",
+      "textoPista": "en Guadalajara, México, Enrique Alfaro Ramírez asume el cargo de gobernador del estado de Jalisco.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hospicio_caba%C3%B1as.JPG/330px-Hospicio_caba%C3%B1as.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)",
+      "popularityScore": 11831
+    },
+    {
+      "id": "washington-d-c-1877",
+      "year": 1877,
+      "texto": "en Washington D. C. (Estados Unidos) se publica el primer número del The Washington Post.",
+      "textoPista": "en Washington D. C. (Estados Unidos) se publica el primer número del The Washington Post.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/LincolnParkDC-8063-101922_%28cropped%29.jpg/330px-LincolnParkDC-8063-101922_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Washington_D._C.",
+      "popularityScore": 16605
+    },
+    {
+      "id": "harry-potter-2001",
+      "year": 2001,
+      "texto": "en América Latina se estrena la primera película de Harry Potter (Harry Potter y la piedra filosofal).",
+      "textoPista": "en América Latina se estrena la primera película de Harry Potter (Harry Potter y la piedra filosofal).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Harry_Potter_wordmark.svg/langes-330px-Harry_Potter_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Harry_Potter",
+      "popularityScore": 29387
+    },
+    {
+      "id": "bangkok-1998",
+      "year": 1998,
+      "texto": "en Bangkok (Tailandia) comienzan los XIII Juegos Asiáticos.",
+      "textoPista": "en Bangkok (Tailandia) comienzan los XIII Juegos Asiáticos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/0008871-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B9%82%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2.jpg/330px-0008871-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B9%82%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bangkok",
+      "popularityScore": 5783
+    }
+  ]
+}
