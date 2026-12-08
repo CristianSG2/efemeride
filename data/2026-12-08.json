@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "events": [
+    {
+      "id": "accidente-cerebrovascular-1995",
+      "year": 1995,
+      "texto": "en París, Francia, Jean-Dominique Bauby (1952-1997), editor de la revista Elle, experimenta un ataque cerebrovascular que lo dejará paralizado el resto de su vida; y lo llevará a escribir su autobiografía.",
+      "textoPista": "en París, Francia, Jean-Dominique Bauby (▪▪▪▪-▪▪▪▪), editor de la revista Elle, experimenta un ataque cerebrovascular que lo dejará paralizado el resto de su vida; y lo llevará a escribir su autobiografía.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Head_MRI_stroke.JPG/330px-Head_MRI_stroke.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Accidente_cerebrovascular",
+      "popularityScore": 8042
+    },
+    {
+      "id": "teleton-chile-1978",
+      "year": 1978,
+      "texto": "en Chile se realiza la primera versión de la Teletón chilena.",
+      "textoPista": "en Chile se realiza la primera versión de la Teletón chilena.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kinesiolog%C3%ADa_Telet%C3%B3n.jpg/330px-Kinesiolog%C3%ADa_Telet%C3%B3n.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Telet%C3%B3n_(Chile)",
+      "popularityScore": 12153
+    },
+    {
+      "id": "lima-1971",
+      "year": 1971,
+      "texto": "en Lima (Perú), el abogado Luis Fernando Fígari (24) funda la congregación Sodalicio de Vida Cristiana para atraer jóvenes a la grey católica.",
+      "textoPista": "en Lima (Perú), el abogado Luis Fernando Fígari (24) funda la congregación Sodalicio de Vida Cristiana para atraer jóvenes a la grey católica.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lima",
+      "popularityScore": 19635
+    },
+    {
+      "id": "santiago-de-chile-1863",
+      "year": 1863,
+      "texto": "en Santiago de Chile, se incendia la iglesia de la Compañía de Jesús. Tragedia considerada como uno de los incendios de inmueble único más grandes de la historia con respecto al número de fallecidos. Estimaciones de la época hablan de entre 2000 y 3000 feligreses fallecidos en el siniestro.",
+      "textoPista": "en Santiago de Chile, se incendia la iglesia de la Compañía de Jesús. Tragedia considerada como uno de los incendios de inmueble único más grandes de la historia con respecto al número de fallecidos. Estimaciones de la época hablan de entre ▪▪▪▪ y 3000 feligreses fallecidos en el siniestro.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Montaje_de_Santiago_de_Chile_%28202103220%29.jpg/330px-Montaje_de_Santiago_de_Chile_%28202103220%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Santiago_de_Chile",
+      "popularityScore": 16978
+    },
+    {
+      "id": "sicilia-1851",
+      "year": 1851,
+      "texto": "en Italia, dos tornados recorren la costa occidental de Sicilia. Mueren más de 500 personas.",
+      "textoPista": "en Italia, dos tornados recorren la costa occidental de Sicilia. Mueren más de 500 personas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mazzarino_Sicilia_Monte_Formaggio_22.jpg/330px-Mazzarino_Sicilia_Monte_Formaggio_22.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Sicilia",
+      "popularityScore": 7489
+    }
+  ]
+}
