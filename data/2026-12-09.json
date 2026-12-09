@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "events": [
+    {
+      "id": "pedro-castillo-2022",
+      "year": 2022,
+      "texto": "en Perú se suscitan protestas en contra del gobierno de Dina Boluarte, por parte de un grupo de simpatizantes del destituido presidente Pedro Castillo.",
+      "textoPista": "en Perú se suscitan protestas en contra del gobierno de Dina Boluarte, por parte de un grupo de simpatizantes del destituido presidente Pedro Castillo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pedro_Castillo_portrait.png/330px-Pedro_Castillo_portrait.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pedro_Castillo",
+      "popularityScore": 5613
+    },
+    {
+      "id": "bangkok-1978",
+      "year": 1978,
+      "texto": "en Bangkok (Tailandia) comienzan los VIII Juegos Asiáticos.",
+      "textoPista": "en Bangkok (Tailandia) comienzan los VIII Juegos Asiáticos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/0008871-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B9%82%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2.jpg/330px-0008871-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B9%82%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bangkok",
+      "popularityScore": 5783
+    },
+    {
+      "id": "bangkok-1966",
+      "year": 1966,
+      "texto": "en Bangkok (Tailandia) comienzan los V Juegos Asiáticos.",
+      "textoPista": "en Bangkok (Tailandia) comienzan los V Juegos Asiáticos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/0008871-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B9%82%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2.jpg/330px-0008871-%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%9E%E0%B8%B2%E0%B9%82%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bangkok",
+      "popularityScore": 5783
+    },
+    {
+      "id": "moscu-2003",
+      "year": 2003,
+      "texto": "en la Plaza Roja de Moscú, una bomba mata a seis personas.",
+      "textoPista": "en la Plaza Roja de Moscú, una bomba mata a seis personas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mosc%C3%BA",
+      "popularityScore": 7922
+    },
+    {
+      "id": "moscu-2006",
+      "year": 2006,
+      "texto": "en un centro de rehabilitación dentro de un hospital de Moscú, un incendio mata a 45 personas.",
+      "textoPista": "en un centro de rehabilitación dentro de un hospital de Moscú, un incendio mata a 45 personas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mosc%C3%BA",
+      "popularityScore": 7922
+    }
+  ]
+}
