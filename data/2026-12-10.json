@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-10",
+  "events": [
+    {
+      "id": "augusto-pinochet-2006",
+      "year": 2006,
+      "texto": "Fallece Augusto Pinochet en Santiago de Chile, dentro del Hospital Militar. Debido a un Infarto agudo de miocardio.",
+      "textoPista": "Fallece Augusto Pinochet en Santiago de Chile, dentro del Hospital Militar. Debido a un Infarto agudo de miocardio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Augusto_Pinochet_foto_oficial_%283x4_cropped%29.jpg/330px-Augusto_Pinochet_foto_oficial_%283x4_cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Augusto_Pinochet",
+      "popularityScore": 24312
+    },
+    {
+      "id": "fernando-de-la-rua-1999",
+      "year": 1999,
+      "texto": "en Buenos Aires, Fernando de la Rúa asume la presidencia de la Nación Argentina, sucediendo en el cargo Carlos Saúl Menem.",
+      "textoPista": "en Buenos Aires, Fernando de la Rúa asume la presidencia de la Nación Argentina, sucediendo en el cargo Carlos Saúl Menem.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Fernando_de_la_R%C3%BAa_con_bast%C3%B3n_y_banda_de_presidente.jpg/330px-Fernando_de_la_R%C3%BAa_con_bast%C3%B3n_y_banda_de_presidente.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Fernando_de_la_R%C3%BAa",
+      "popularityScore": 11498
+    },
+    {
+      "id": "raul-alfonsin-1983",
+      "year": 1983,
+      "texto": "gobierno constitucional de Raúl Alfonsín asumió el poder político terminando el Proceso de Reorganización Nacional iniciado en el golpe de Estado en Argentina de 1976. Argentina recuperaba el Estado de derecho.",
+      "textoPista": "gobierno constitucional de Raúl Alfonsín asumió el poder político terminando el Proceso de Reorganización Nacional iniciado en el golpe de Estado en Argentina de ▪▪▪▪. Argentina recuperaba el Estado de derecho.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ra%C3%BAl_Alfons%C3%ADn_con_banda_presidencial.jpg/330px-Ra%C3%BAl_Alfons%C3%ADn_con_banda_presidencial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn",
+      "popularityScore": 8673
+    },
+    {
+      "id": "club-atletico-river-plate-2014",
+      "year": 2014,
+      "texto": "el club de fútbol River Plate se consagra campeón de la Copa Sudamericana tras derrotar en la final a Atlético Nacional de Medellín por 2 a 0, cortando así una sequía de 17 años sin títulos internacionales.",
+      "textoPista": "el club de fútbol River Plate se consagra campeón de la Copa Sudamericana tras derrotar en la final a Atlético Nacional de Medellín por 2 a 0, cortando así una sequía de 17 años sin títulos internacionales.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/langes-330px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+      "popularityScore": 32970
+    },
+    {
+      "id": "cartagena-de-indias-1993",
+      "year": 1993,
+      "texto": "en Cartagena de Indias (Colombia), la Unesco declara el «Camino de Santiago» español Patrimonio de la Humanidad.",
+      "textoPista": "en Cartagena de Indias (Colombia), la Unesco declara el «Camino de Santiago» español Patrimonio de la Humanidad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cartagena_skyline%2C_Colombia.jpg/330px-Cartagena_skyline%2C_Colombia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Cartagena_de_Indias",
+      "popularityScore": 14035
+    }
+  ]
+}
