@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "events": [
+    {
+      "id": "bernard-madoff-2008",
+      "year": 2008,
+      "texto": "Bernard Madoff es arrestado por un fraude tipo Ponzi, por 50 000 millones de dólares estadounidenses.",
+      "textoPista": "Bernard Madoff es arrestado por un fraude tipo Ponzi, por 50 000 millones de dólares estadounidenses.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/BernardMadoff.jpg/330px-BernardMadoff.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bernard_Madoff",
+      "popularityScore": 12047
+    },
+    {
+      "id": "comunismo-1927",
+      "year": 1927,
+      "texto": "en China, la milicia comunista y los trabajadores de la Guardia Roja ocupan la ciudad de Cantón, estableciendo el Soviet de Cantón.",
+      "textoPista": "en China, la milicia comunista y los trabajadores de la Guardia Roja ocupan la ciudad de Cantón, estableciendo el Soviet de Cantón.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hammer_and_sickle_red_on_transparent.svg/langes-330px-Hammer_and_sickle_red_on_transparent.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Comunismo",
+      "popularityScore": 12586
+    },
+    {
+      "id": "pio-xi-1925",
+      "year": 1925,
+      "texto": "en el Roma, el papa Pío XI promulga la encíclica Quas Primas, introduciendo la Solemnidad del Cristo Rey.",
+      "textoPista": "en el Roma, el papa Pío XI promulga la encíclica Quas Primas, introduciendo la Solemnidad del Cristo Rey.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pius_XI%2C_by_Nicola_Perscheid_%28retouched%29.jpg/330px-Pius_XI%2C_by_Nicola_Perscheid_%28retouched%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/P%C3%ADo_XI",
+      "popularityScore": 16555
+    },
+    {
+      "id": "nueva-york-1964",
+      "year": 1964,
+      "texto": "en la ciudad de Nueva York, el revolucionario argentino Ernesto Che Guevara habla ante la Asamblea General de las Naciones Unidas. Durante su discurso un terrorista desconocido lanza proyectiles con mortero desde un edificio cercano.",
+      "textoPista": "en la ciudad de Nueva York, el revolucionario argentino Ernesto Che Guevara habla ante la Asamblea General de las Naciones Unidas. Durante su discurso un terrorista desconocido lanza proyectiles con mortero desde un edificio cercano.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Nueva_York",
+      "popularityScore": 31594
+    },
+    {
+      "id": "buenos-aires-1981",
+      "year": 1981,
+      "texto": "en Buenos Aires, la dictadura militar (1976-1983) depone al general Roberto Viola de la presidencia. Asume interinamente el cargo de presidente el vicealmirante Carlos Alberto Lacoste.",
+      "textoPista": "en Buenos Aires, la dictadura militar (▪▪▪▪-▪▪▪▪) depone al general Roberto Viola de la presidencia. Asume interinamente el cargo de presidente el vicealmirante Carlos Alberto Lacoste.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 32708
+    }
+  ]
+}
