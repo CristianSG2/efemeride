@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "events": [
+    {
+      "id": "atlas-futbol-club-2021",
+      "year": 2021,
+      "texto": "tras 70 años de «sequía», el equipo de futbol Atlas rompe la racha de no ser campeones del fútbol mexicano y una de las peores del fútbol mundial, al coronarse campeón de Grita México 2021, ante el Club León en tanda de penales.",
+      "textoPista": "tras 70 años de «sequía», el equipo de futbol Atlas rompe la racha de no ser campeones del fútbol mexicano y una de las peores del fútbol mundial, al coronarse campeón de Grita México ▪▪▪▪, ante el Club León en tanda de penales.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/F%C3%BAtbol_Club_Atlas.svg/langes-330px-F%C3%BAtbol_Club_Atlas.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club",
+      "popularityScore": 9781
+    },
+    {
+      "id": "max-verstappen-2021",
+      "year": 2021,
+      "texto": "el piloto de Fórmula 1 Max Verstappen se proclama campeón del mundo tras una gran temporada y una rivalidad con Lewis Hamilton hasta la última carrera de la temporada",
+      "textoPista": "el piloto de Fórmula 1 Max Verstappen se proclama campeón del mundo tras una gran temporada y una rivalidad con Lewis Hamilton hasta la última carrera de la temporada",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7659%29_-_cropped.jpg/330px-Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7659%29_-_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Max_Verstappen",
+      "popularityScore": 44590
+    },
+    {
+      "id": "tsunami-1979",
+      "year": 1979,
+      "texto": "en Colombia se produce el segundo mayor terremoto de su historia en el siglo XX, que alcanza una magnitud de 8,1 y provoca un tsunami con olas de 5 metros que matan a 259 personas en la costa del Pacífico colombiano.",
+      "textoPista": "en Colombia se produce el segundo mayor terremoto de su historia en el siglo XX, que alcanza una magnitud de 8,1 y provoca un tsunami con olas de 5 metros que matan a 259 personas en la costa del Pacífico colombiano.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Simulaci%C3%B3n_Tsunami.ogv/330px-Simulaci%C3%B3n_Tsunami.ogv.jpg",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Tsunami",
+      "popularityScore": 5983
+    },
+    {
+      "id": "tokio-1968",
+      "year": 1968,
+      "texto": "en Tokio (Japón) el boxeador argentino Nicolino Locche se consagra campeón del mundo AMB al vencer al japonés Paul Fuji por abandono del local luego del noveno asalto.",
+      "textoPista": "en Tokio (Japón) el boxeador argentino Nicolino Locche se consagra campeón del mundo AMB al vencer al japonés Paul Fuji por abandono del local luego del noveno asalto.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Shinjuku_central_park_southwest.jpg/330px-Shinjuku_central_park_southwest.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Tokio",
+      "popularityScore": 11726
+    },
+    {
+      "id": "vicente-fernandez-2021",
+      "year": 2021,
+      "texto": "Fallece el cantante mexicano Vicente Fernández a los 81 años de edad.",
+      "textoPista": "Fallece el cantante mexicano Vicente Fernández a los 81 años de edad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg/330px-Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez",
+      "popularityScore": 21164
+    }
+  ]
+}
