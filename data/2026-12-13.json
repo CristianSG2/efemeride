@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "events": [
+    {
+      "id": "videojuego-2002",
+      "year": 2002,
+      "texto": "es lanzado el videojuego The Legend of Zelda: The Wind Waker en Japón.",
+      "textoPista": "es lanzado el videojuego The Legend of Zelda: The Wind Waker en Japón.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pong_%2828684491143%29.jpg/330px-Pong_%2828684491143%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Videojuego",
+      "popularityScore": 8645
+    },
+    {
+      "id": "clube-de-regatas-do-flamengo-1981",
+      "year": 1981,
+      "texto": "el CR Flamengo conquista la Copa Intercontinental al vencer 3-0 al Liverpool FC.",
+      "textoPista": "el CR Flamengo conquista la Copa Intercontinental al vencer 3-0 al Liverpool FC.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Clube_de_Regatas_do_Flamengo_logo.svg/langes-330px-Clube_de_Regatas_do_Flamengo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Clube_de_Regatas_do_Flamengo",
+      "popularityScore": 15713
+    },
+    {
+      "id": "playstation-2-2003",
+      "year": 2003,
+      "texto": "Sony lanza una grabadora de vídeo digital basada en una consola PlayStation 2, titulada PSX.",
+      "textoPista": "Sony lanza una grabadora de vídeo digital basada en una consola PlayStation 2, titulada PSX.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PS2_png.png/330px-PS2_png.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/PlayStation_2",
+      "popularityScore": 7929
+    },
+    {
+      "id": "buenos-aires-1983",
+      "year": 1983,
+      "texto": "en Buenos Aires (Argentina) el presidente Raúl Alfonsín anuncia públicamente el decreto por el que se dispone el procesamiento de los miembros militares que gobernaron dictatorialmente la nación entre 1976 y 1983.",
+      "textoPista": "en Buenos Aires (Argentina) el presidente Raúl Alfonsín anuncia públicamente el decreto por el que se dispone el procesamiento de los miembros militares que gobernaron dictatorialmente la nación entre ▪▪▪▪ y ▪▪▪▪.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 32708
+    },
+    {
+      "id": "nilo-1902",
+      "year": 1902,
+      "texto": "en el Nilo se inaugura la presa de Asuán.",
+      "textoPista": "en el Nilo se inaugura la presa de Asuán.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/River-Nile-near-Aswan.jpg/330px-River-Nile-near-Aswan.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Nilo",
+      "popularityScore": 6611
+    }
+  ]
+}
