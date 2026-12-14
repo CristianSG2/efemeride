@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "events": [
+    {
+      "id": "la-habana-1962",
+      "year": 1962,
+      "texto": "en La Habana (Cuba) sesiona el I Congreso Nacional de Cultura.",
+      "textoPista": "en La Habana (Cuba) sesiona el I Congreso Nacional de Cultura.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/HavanaMontage.png/330px-HavanaMontage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/La_Habana",
+      "popularityScore": 7331
+    },
+    {
+      "id": "africa-1942",
+      "year": 1942,
+      "texto": "en el norte de África —en el marco de la Segunda Guerra Mundial— Erwin Rommel ―el Zorro del Desierto― es obligado a retirarse de El Agheila.",
+      "textoPista": "en el norte de África —en el marco de la Segunda Guerra Mundial— Erwin Rommel ―el Zorro del Desierto― es obligado a retirarse de El Agheila.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Africa_on_the_globe_%28red%29.svg/langes-330px-Africa_on_the_globe_%28red%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/%C3%81frica",
+      "popularityScore": 16208
+    },
+    {
+      "id": "la-habana-1955",
+      "year": 1955,
+      "texto": "en La Habana (Cuba) se reinaugura oficialmente el Palacio de Bellas Artes.",
+      "textoPista": "en La Habana (Cuba) se reinaugura oficialmente el Palacio de Bellas Artes.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/HavanaMontage.png/330px-HavanaMontage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/La_Habana",
+      "popularityScore": 7331
+    },
+    {
+      "id": "liga-deportiva-universitaria-de-quito-2011",
+      "year": 2011,
+      "texto": "en Chile, la Universidad de Chile se consagra campeón de la Copa Sudamericana al ganarle 3-0 a Liga de Quito.",
+      "textoPista": "en Chile, la Universidad de Chile se consagra campeón de la Copa Sudamericana al ganarle 3-0 a Liga de Quito.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Liga_Deportiva_Universitaria_%28Ecuador%29_logo_%285_stars%29.svg/langes-330px-Liga_Deportiva_Universitaria_%28Ecuador%29_logo_%285_stars%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Liga_Deportiva_Universitaria_de_Quito",
+      "popularityScore": 6709
+    },
+    {
+      "id": "programa-apolo-1972",
+      "year": 1972,
+      "texto": "en el marco del programa Apolo, Eugene Cernan es la última persona que caminó sobre la Luna, después de que él y Harrison Schmitt completaron el tercer y último Actividad extravehicular (EVA) de la nave Apolo 17. Esta fue la última misión tripulada a la Luna en el siglo XX.",
+      "textoPista": "en el marco del programa Apolo, Eugene Cernan es la última persona que caminó sobre la Luna, después de que él y Harrison Schmitt completaron el tercer y último Actividad extravehicular (EVA) de la nave Apolo 17. Esta fue la última misión tripulada a la Luna en el siglo XX.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/langes-330px-Apollo_program.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Programa_Apolo",
+      "popularityScore": 9350
+    }
+  ]
+}
