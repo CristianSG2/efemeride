@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-15",
+  "events": [
+    {
+      "id": "jerusalen-1961",
+      "year": 1961,
+      "texto": "en Jerusalén (Israel), un tribunal condena al jerarca nazi alemán Adolf Eichmann a morir ahorcado, tras un juicio en el que fue acusado de genocidio.",
+      "textoPista": "en Jerusalén (Israel), un tribunal condena al jerarca nazi alemán Adolf Eichmann a morir ahorcado, tras un juicio en el que fue acusado de genocidio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Collage_Jerusalem.jpg/330px-Collage_Jerusalem.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Jerusal%C3%A9n",
+      "popularityScore": 13963
+    },
+    {
+      "id": "sonora-1869",
+      "year": 1869,
+      "texto": "en México, Julián Escalante y Moreno toma posesión como gobernador del estado de Sonora.",
+      "textoPista": "en México, Julián Escalante y Moreno toma posesión como gobernador del estado de Sonora.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PoderJudicialDelEstado.JPG/330px-PoderJudicialDelEstado.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Sonora",
+      "popularityScore": 9110
+    },
+    {
+      "id": "escala-sismologica-de-richter-2011",
+      "year": 2011,
+      "texto": "en el este de Papúa Nueva Guinea se registra un terremoto de 7.3 grados en la escala de Richter.",
+      "textoPista": "en el este de Papúa Nueva Guinea se registra un terremoto de 7.3 grados en la escala de Richter.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-330px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
+      "popularityScore": 8123
+    },
+    {
+      "id": "venus-planeta-1984",
+      "year": 1984,
+      "texto": "la Unión Soviética lanza la sonda Vega 1, destinada a estudiar el planeta Venus y el cometa Halley.",
+      "textoPista": "la Unión Soviética lanza la sonda Vega 1, destinada a estudiar el planeta Venus y el cometa Halley.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Venus_from_Mariner_10.jpg/330px-Venus_from_Mariner_10.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Venus_(planeta)",
+      "popularityScore": 10976
+    },
+    {
+      "id": "homosexualidad-1973",
+      "year": 1973,
+      "texto": "de acuerdo con la Asociación Estadounidense de Psiquiatría, la homosexualidad deja de ser considerada una enfermedad.",
+      "textoPista": "de acuerdo con la Asociación Estadounidense de Psiquiatría, la homosexualidad deja de ser considerada una enfermedad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Gay_Pride_Flag.svg/langes-330px-Gay_Pride_Flag.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Homosexualidad",
+      "popularityScore": 6515
+    }
+  ]
+}
