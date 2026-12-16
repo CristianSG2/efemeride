@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "events": [
+    {
+      "id": "lazaro-cardenas-1936",
+      "year": 1936,
+      "texto": "en México, el presidente Lázaro Cárdenas del Río (1895-1970) dispone la creación de un parque nacional de Citlaltépetl, de 19 750 ha, que engloba el cono volcánico y su área circundante, incluyendo en los municipios de Tlachichuca, Ciudad Serdán, La Perla, Mariano Escobedo y Calcahualco, entre otros, en los estados de Puebla y Veracruz.",
+      "textoPista": "en México, el presidente Lázaro Cárdenas del Río (▪▪▪▪-▪▪▪▪) dispone la creación de un parque nacional de Citlaltépetl, de 19 750 ha, que engloba el cono volcánico y su área circundante, incluyendo en los municipios de Tlachichuca, Ciudad Serdán, La Perla, Mariano Escobedo y Calcahualco, entre otros, en los estados de Puebla y Veracruz.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lazaro_cardenas2.jpg/330px-Lazaro_cardenas2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/L%C3%A1zaro_C%C3%A1rdenas",
+      "popularityScore": 18528
+    },
+    {
+      "id": "nueva-orleans-1993",
+      "year": 1993,
+      "texto": "en Nueva Orleans (Estados Unidos), el guardián del acuario municipal ve lanzarse al río Misisipi a una mujer con las mismas características que Ylenia Carrisi (23), la hija mayor del cantante italiano Al Bano y la actriz estadounidense Romina Power. La desaparición se conocerá recién el 31 de diciembre. Nunca más se sabrá de ella.",
+      "textoPista": "en Nueva Orleans (Estados Unidos), el guardián del acuario municipal ve lanzarse al río Misisipi a una mujer con las mismas características que Ylenia Carrisi (23), la hija mayor del cantante italiano Al Bano y la actriz estadounidense Romina Power. La desaparición se conocerá recién el 31 de diciembre. Nunca más se sabrá de ella.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/New_Orleans_header_collage.png/330px-New_Orleans_header_collage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Nueva_Orleans",
+      "popularityScore": 5963
+    },
+    {
+      "id": "manuel-azana-1935",
+      "year": 1935,
+      "texto": "en España se constituye el Frente Popular, liderado por Manuel Azaña y formado por republicanos, socialistas, comunistas y nacionalistas vascos.",
+      "textoPista": "en España se constituye el Frente Popular, liderado por Manuel Azaña y formado por republicanos, socialistas, comunistas y nacionalistas vascos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Manuel_Aza%C3%B1a_cropped.jpg/330px-Manuel_Aza%C3%B1a_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Manuel_Aza%C3%B1a",
+      "popularityScore": 20508
+    },
+    {
+      "id": "bogota-1958",
+      "year": 1958,
+      "texto": "en Bogotá (Colombia), un incendio del Almacén Vida deja 88 muertos.",
+      "textoPista": "en Bogotá (Colombia), un incendio del Almacén Vida deja 88 muertos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg/330px-Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bogot%C3%A1",
+      "popularityScore": 21102
+    },
+    {
+      "id": "santiago-de-chile-1993",
+      "year": 1993,
+      "texto": "en Santiago de Chile Paul McCartney hace por primera vez un concierto en dicho país, siendo el primero del cuarteto en estar en Chile.",
+      "textoPista": "en Santiago de Chile Paul McCartney hace por primera vez un concierto en dicho país, siendo el primero del cuarteto en estar en Chile.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Montaje_de_Santiago_de_Chile_%28202103220%29.jpg/330px-Montaje_de_Santiago_de_Chile_%28202103220%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Santiago_de_Chile",
+      "popularityScore": 16978
+    }
+  ]
+}
