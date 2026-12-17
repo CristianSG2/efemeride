@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-17",
+  "events": [
+    {
+      "id": "bogota-1954",
+      "year": 1954,
+      "texto": "en Colombia se crea el distrito especial de Bogotá",
+      "textoPista": "en Colombia se crea el distrito especial de Bogotá",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg/330px-Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bogot%C3%A1",
+      "popularityScore": 21102
+    },
+    {
+      "id": "moscu-1976",
+      "year": 1976,
+      "texto": "en Moscú es liberado el disidente Vladimir Bukovsky.",
+      "textoPista": "en Moscú es liberado el disidente Vladimir Bukovsky.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mosc%C3%BA",
+      "popularityScore": 7922
+    },
+    {
+      "id": "nueva-york-1984",
+      "year": 1984,
+      "texto": "en Nueva York, la Unesco declara al casco histórico de Córdoba (España) como Patrimonio de la Humanidad.",
+      "textoPista": "en Nueva York, la Unesco declara al casco histórico de Córdoba (España) como Patrimonio de la Humanidad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Nueva_York",
+      "popularityScore": 31594
+    },
+    {
+      "id": "barack-obama-2014",
+      "year": 2014,
+      "texto": "Barack Obama anunció que Estados Unidos \"levanta el ancla del pasado\" y modera el bloqueo a Cuba.",
+      "textoPista": "Barack Obama anunció que Estados Unidos \"levanta el ancla del pasado\" y modera el bloqueo a Cuba.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/330px-President_Barack_Obama.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Barack_Obama",
+      "popularityScore": 37925
+    },
+    {
+      "id": "lima-1996",
+      "year": 1996,
+      "texto": "en Lima (Perú), terroristas de Túpac Amaru toman la residencia del embajador japonés, y secuestran a 800 personas.",
+      "textoPista": "en Lima (Perú), terroristas de Túpac Amaru toman la residencia del embajador japonés, y secuestran a 800 personas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lima",
+      "popularityScore": 19635
+    }
+  ]
+}
