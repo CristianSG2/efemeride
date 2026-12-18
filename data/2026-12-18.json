@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-18",
+  "events": [
+    {
+      "id": "mar-del-plata-1960",
+      "year": 1960,
+      "texto": "en Mar del Plata, 415 km al sur de Buenos Aires (Argentina) se inaugura el Canal 8.",
+      "textoPista": "en Mar del Plata, 415 km al sur de Buenos Aires (Argentina) se inaugura el Canal 8.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mar-del-plata.JPG/330px-Mar-del-plata.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mar_del_Plata",
+      "popularityScore": 7953
+    },
+    {
+      "id": "adolf-hitler-1940",
+      "year": 1940,
+      "texto": "Adolf Hitler ordena a sus generales preparar la invasión de Rusia bajo el nombre clave de Operación Barbarroja.",
+      "textoPista": "Adolf Hitler ordena a sus generales preparar la invasión de Rusia bajo el nombre clave de Operación Barbarroja.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hitler_portrait_crop.jpg/330px-Hitler_portrait_crop.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Adolf_Hitler",
+      "popularityScore": 67541
+    },
+    {
+      "id": "pena-de-muerte-1969",
+      "year": 1969,
+      "texto": "en Reino Unido queda abolida la pena de muerte.",
+      "textoPista": "en Reino Unido queda abolida la pena de muerte.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Capital_punishment_in_the_world_purple-green.svg/langes-330px-Capital_punishment_in_the_world_purple-green.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pena_de_muerte",
+      "popularityScore": 6747
+    },
+    {
+      "id": "camila-cabello-2016",
+      "year": 2016,
+      "texto": "la cantante Camila Cabello sale de la banda Fifth Harmony después de estar cuatro años y medio en la banda.",
+      "textoPista": "la cantante Camila Cabello sale de la banda Fifth Harmony después de estar cuatro años y medio en la banda.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg/330px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Camila_Cabello",
+      "popularityScore": 10395
+    },
+    {
+      "id": "guerra-de-irak-2011",
+      "year": 2011,
+      "texto": "en Irak, fin de la guerra que había comenzado en 2003.",
+      "textoPista": "en Irak, fin de la guerra que había comenzado en ▪▪▪▪.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Iraq_War_montage.png/330px-Iraq_War_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guerra_de_Irak",
+      "popularityScore": 5117
+    }
+  ]
+}
