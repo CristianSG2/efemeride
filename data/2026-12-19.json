@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-19",
+  "events": [
+    {
+      "id": "senado-de-los-estados-unidos-1998",
+      "year": 1998,
+      "texto": "En los Estados Unidos, la cámara de Representantes presenta ante el Senado los artículos I y III en el juicio contra el presidente Bill Clinton por el escándalo Lewinsky.",
+      "textoPista": "En los Estados Unidos, la cámara de Representantes presenta ante el Senado los artículos I y III en el juicio contra el presidente Bill Clinton por el escándalo Lewinsky.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/119th_United_States_Senate.svg/langes-330px-119th_United_States_Senate.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Senado_de_los_Estados_Unidos",
+      "popularityScore": 45111
+    },
+    {
+      "id": "el-senor-de-los-anillos-la-comunidad-del-anillo-2001",
+      "year": 2001,
+      "texto": "Se estrena a nivel mundial El Señor de los Anillos: la Comunidad del Anillo, primera entrega de la trilogía fílmica de Peter Jackson, basada en la obra homónima de J. R. R. Tolkien.",
+      "textoPista": "Se estrena a nivel mundial El Señor de los Anillos: la Comunidad del Anillo, primera entrega de la trilogía fílmica de Peter Jackson, basada en la obra homónima de J. R. R. Tolkien.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/LotR21.png/330px-LotR21.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/El_Se%C3%B1or_de_los_Anillos%3A_la_Comunidad_del_Anillo",
+      "popularityScore": 10379
+    },
+    {
+      "id": "william-mckinley-1897",
+      "year": 1897,
+      "texto": "En Estados Unidos, el presidente William McKinley anuncia la intervención de su país en la guerra de Cuba contra España.",
+      "textoPista": "En Estados Unidos, el presidente William McKinley anuncia la intervención de su país en la guerra de Cuba contra España.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/McKinley_%28cropped%29.jpg/330px-McKinley_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/William_McKinley",
+      "popularityScore": 5038
+    },
+    {
+      "id": "gabriel-boric-2021",
+      "year": 2021,
+      "texto": "En Chile, el candidato de izquierda Gabriel Boric gana la elección presidencial, convirtiéndose en el presidente más joven en la historia de su país.",
+      "textoPista": "En Chile, el candidato de izquierda Gabriel Boric gana la elección presidencial, convirtiéndose en el presidente más joven en la historia de su país.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Retrato_Oficial_Presidente_Boric_Font.jpg/330px-Retrato_Oficial_Presidente_Boric_Font.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Gabriel_Boric",
+      "popularityScore": 11569
+    },
+    {
+      "id": "bbc-1932",
+      "year": 1932,
+      "texto": "El servicio mundial de la BBC comienza a transmitir para todo el Imperio británico.",
+      "textoPista": "El servicio mundial de la BBC comienza a transmitir para todo el Imperio británico.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Broadcasting_House_20160816.jpg/330px-Broadcasting_House_20160816.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/BBC",
+      "popularityScore": 6051
+    }
+  ]
+}
