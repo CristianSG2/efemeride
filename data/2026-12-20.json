@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "events": [
+    {
+      "id": "euskadi-ta-askatasuna-1973",
+      "year": 1973,
+      "texto": "en Madrid (España), un coche bomba colocado por la banda terrorista ETA asesina a tres personas, entre ellas el almirante Luis Carrero Blanco (presidente del Gobierno).",
+      "textoPista": "en Madrid (España), un coche bomba colocado por la banda terrorista ETA asesina a tres personas, entre ellas el almirante Luis Carrero Blanco (presidente del Gobierno).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ETA_Symbol.svg/langes-330px-ETA_Symbol.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+      "popularityScore": 33340
+    },
+    {
+      "id": "antartida-1928",
+      "year": 1928,
+      "texto": "Hubert Wilkins realiza el primer vuelo sobre la Antártida.",
+      "textoPista": "Hubert Wilkins realiza el primer vuelo sobre la Antártida.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Antarctica_on_the_globe_%28red%29.svg/langes-330px-Antarctica_on_the_globe_%28red%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ant%C3%A1rtida",
+      "popularityScore": 17665
+    },
+    {
+      "id": "buenos-aires-2001",
+      "year": 2001,
+      "texto": "el mismo día que el presidente de la República renunciaba, en el barrio Puerto Madero, en Buenos Aires (Argentina), se inauguró el Puente de la Mujer. En 2018 este monumento fue declarado Patrimonio Cultural de la ciudad.",
+      "textoPista": "el mismo día que el presidente de la República renunciaba, en el barrio Puerto Madero, en Buenos Aires (Argentina), se inauguró el Puente de la Mujer. En ▪▪▪▪ este monumento fue declarado Patrimonio Cultural de la ciudad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Buenos_Aires",
+      "popularityScore": 32708
+    },
+    {
+      "id": "televisa-2015",
+      "year": 2015,
+      "texto": "en México se emite por última vez el programa infantil de Televisa, En Familia con Chabelo, emisión presentada y producida por Xavier López \"Chabelo\", después de emitirse ininterrumpidamente durante 48 años.",
+      "textoPista": "en México se emite por última vez el programa infantil de Televisa, En Familia con Chabelo, emisión presentada y producida por Xavier López \"Chabelo\", después de emitirse ininterrumpidamente durante 48 años.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/TELEVISA_CHAPULTEPEC.jpg/330px-TELEVISA_CHAPULTEPEC.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Televisa",
+      "popularityScore": 5385
+    },
+    {
+      "id": "isabel-ii-del-reino-unido-2007",
+      "year": 2007,
+      "texto": "En Londres, la reina Isabel II se convierte en la monarca más longeva de la historia del Reino Unido, superando a la reina Victoria, que vivió 81 años y 243 días.",
+      "textoPista": "En Londres, la reina Isabel II se convierte en la monarca más longeva de la historia del Reino Unido, superando a la reina Victoria, que vivió 81 años y 243 días.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Putin_State_Visit_to_the_UK_29_%28Queen_Elizabeth_II_cropped%29.jpg/330px-Putin_State_Visit_to_the_UK_29_%28Queen_Elizabeth_II_cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Isabel_II_del_Reino_Unido",
+      "popularityScore": 57012
+    }
+  ]
+}
