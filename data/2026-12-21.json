@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-21",
+  "events": [
+    {
+      "id": "paises-bajos-1903",
+      "year": 1903,
+      "texto": "en los Países Bajos, el Senado adopta una ley para proteger a los trabajadores de los accidentes laborales.",
+      "textoPista": "en los Países Bajos, el Senado adopta una ley para proteger a los trabajadores de los accidentes laborales.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Netherlands_in_European_Union.svg/langes-330px-Netherlands_in_European_Union.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pa%C3%ADses_Bajos",
+      "popularityScore": 35251
+    },
+    {
+      "id": "palacio-de-la-zarzuela-2011",
+      "year": 2011,
+      "texto": "en el Palacio de la Zarzuela de Madrid (España), Mariano Rajoy jura su cargo como nuevo presidente.",
+      "textoPista": "en el Palacio de la Zarzuela de Madrid (España), Mariano Rajoy jura su cargo como nuevo presidente.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palacio_de_la_Zarzuela_%28An%C3%B3nimo_madrile%C3%B1o%2C_s._XVII%29.jpg/330px-Palacio_de_la_Zarzuela_%28An%C3%B3nimo_madrile%C3%B1o%2C_s._XVII%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Palacio_de_la_Zarzuela",
+      "popularityScore": 6473
+    },
+    {
+      "id": "orden-del-toison-de-oro-1911",
+      "year": 1911,
+      "texto": "se otorga al escritor español José de Echegaray el Toisón de Oro.",
+      "textoPista": "se otorga al escritor español José de Echegaray el Toisón de Oro.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Order_of_the_Golden_Fleece_AEA_Collections.jpg/330px-Order_of_the_Golden_Fleece_AEA_Collections.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Orden_del_Tois%C3%B3n_de_Oro",
+      "popularityScore": 5466
+    },
+    {
+      "id": "popocatepetl-1994",
+      "year": 1994,
+      "texto": "en México, el volcán Popocatépetl registra una explosión que esparció cenizas y gas a más de 25 km de distancia.",
+      "textoPista": "en México, el volcán Popocatépetl registra una explosión que esparció cenizas y gas a más de 25 km de distancia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mexico-Popocatepetl.jpg/330px-Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Popocat%C3%A9petl",
+      "popularityScore": 7799
+    },
+    {
+      "id": "xavi-hernandez-2009",
+      "year": 2009,
+      "texto": "Lionel Messi gana el trofeo al Jugador Mundial de la FIFA, superando en las votaciones a Cristiano Ronaldo y Xavi Hernández.",
+      "textoPista": "Lionel Messi gana el trofeo al Jugador Mundial de la FIFA, superando en las votaciones a Cristiano Ronaldo y Xavi Hernández.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Xavi_13981129001173637176666027076571.jpg/330px-Xavi_13981129001173637176666027076571.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Xavi_Hern%C3%A1ndez",
+      "popularityScore": 19009
+    }
+  ]
+}
