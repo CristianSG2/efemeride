@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-22",
+  "events": [
+    {
+      "id": "partido-comunista-de-china-1978",
+      "year": 1978,
+      "texto": "el tercer pleno del congreso nacional del Partido Comunista de China celebrado en Pekín, permite a Deng Xiaoping empezar sus políticas para la reforma económica.",
+      "textoPista": "el tercer pleno del congreso nacional del Partido Comunista de China celebrado en Pekín, permite a Deng Xiaoping empezar sus políticas para la reforma económica.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Danghui.svg/langes-330px-Danghui.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Partido_Comunista_de_China",
+      "popularityScore": 6664
+    },
+    {
+      "id": "madeira-1963",
+      "year": 1963,
+      "texto": "a 180 millas al norte de Madeira, se hunde el crucero Lakonia, provocando la muerte de 128 personas.",
+      "textoPista": "a 180 millas al norte de Madeira, se hunde el crucero Lakonia, provocando la muerte de 128 personas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Regiao_Autonoma_da_Madeira_in_Portugal_%28complete%29.svg/langes-330px-Regiao_Autonoma_da_Madeira_in_Portugal_%28complete%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Madeira",
+      "popularityScore": 6538
+    },
+    {
+      "id": "barcelona-sporting-club-1995",
+      "year": 1995,
+      "texto": "en Ecuador, el Barcelona Sporting Club se consagra campeón del fútbol ecuatoriano por 12.ª ocasión.",
+      "textoPista": "en Ecuador, el Barcelona Sporting Club se consagra campeón del fútbol ecuatoriano por 12.ª ocasión.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Barcelona_Sporting_Club_%28Guayaquil%2C_Ecuador%29_logo.svg/langes-330px-Barcelona_Sporting_Club_%28Guayaquil%2C_Ecuador%29_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Barcelona_Sporting_Club",
+      "popularityScore": 9208
+    },
+    {
+      "id": "cordillera-de-los-andes-1972",
+      "year": 1972,
+      "texto": "son rescatados los 16 supervivientes del vuelo 571 accidentado en la cordillera de los Andes con 36 personas a bordo.",
+      "textoPista": "son rescatados los 16 supervivientes del vuelo 571 accidentado en la cordillera de los Andes con 36 personas a bordo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Panoramic_view_Andes-Chile.jpg/330px-Panoramic_view_Andes-Chile.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Cordillera_de_los_Andes",
+      "popularityScore": 13609
+    },
+    {
+      "id": "club-atletico-river-plate-1976",
+      "year": 1976,
+      "texto": "Boca Juniors le gana a River Plate por 1-0 la final del Torneo Nacional 1976 y se consagró campeón del fútbol argentino por decimocuarta oportunidad.",
+      "textoPista": "Boca Juniors le gana a River Plate por 1-0 la final del Torneo Nacional ▪▪▪▪ y se consagró campeón del fútbol argentino por decimocuarta oportunidad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/langes-330px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+      "popularityScore": 32970
+    }
+  ]
+}
