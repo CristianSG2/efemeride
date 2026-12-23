@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-23",
+  "events": [
+    {
+      "id": "cataluna-1938",
+      "year": 1938,
+      "texto": "en el marco de la resistencia republicana al golpe de Estado franquista, tropas golpistas franquistas entran en Cataluña tras romper las líneas republicanas en diversos puntos.",
+      "textoPista": "en el marco de la resistencia republicana al golpe de Estado franquista, tropas golpistas franquistas entran en Cataluña tras romper las líneas republicanas en diversos puntos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cataluna_in_Spain_%28including_Canarias%29.svg/langes-330px-Cataluna_in_Spain_%28including_Canarias%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Catalu%C3%B1a",
+      "popularityScore": 19307
+    },
+    {
+      "id": "convergencia-i-unio-2010",
+      "year": 2010,
+      "texto": "en España, el líder de CIU, Artur Mas es investido como presidente de la Generalidad de Cataluña.",
+      "textoPista": "en España, el líder de CIU, Artur Mas es investido como presidente de la Generalidad de Cataluña.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_CiU.png/330px-Logo_CiU.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3",
+      "popularityScore": 8456
+    },
+    {
+      "id": "chiang-kai-shek-1940",
+      "year": 1940,
+      "texto": "en China, Chiang Kai-shek disuelve de manera totalitaria y antidemocratica las organizaciones comunistas.",
+      "textoPista": "en China, Chiang Kai-shek disuelve de manera totalitaria y antidemocratica las organizaciones comunistas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Jiang_Jieshi2.jpg/330px-Jiang_Jieshi2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Chiang_Kai-shek",
+      "popularityScore": 6322
+    },
+    {
+      "id": "escala-sismologica-de-richter-1972",
+      "year": 1972,
+      "texto": "en Nicaragua, un terremoto de magnitud 6.2 en la escala Richter destruye la capital, Managua (especialmente el centro), causando más de 10 000 muertos.",
+      "textoPista": "en Nicaragua, un terremoto de magnitud 6.2 en la escala Richter destruye la capital, Managua (especialmente el centro), causando más de 10 000 muertos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-330px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
+      "popularityScore": 8123
+    },
+    {
+      "id": "estrasburgo-1933",
+      "year": 1933,
+      "texto": "el rápido de Estrasburgo choca con el expreso de Nancy, causando 210 muertos y 300 heridos.",
+      "textoPista": "el rápido de Estrasburgo choca con el expreso de Nancy, causando 210 muertos y 300 heridos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Strasbourg_Cathedral_%28cropped%29.jpg/330px-Strasbourg_Cathedral_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Estrasburgo",
+      "popularityScore": 7542
+    }
+  ]
+}
