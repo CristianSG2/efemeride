@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-24",
+  "events": [
+    {
+      "id": "puerto-rico-2010",
+      "year": 2010,
+      "texto": "en Puerto Rico, a las 19:42 h, un sismo de 5.4 grados en la escala de Richter sucede en plena celebración de la Navidad.",
+      "textoPista": "en Puerto Rico, a las 19:42 h, un sismo de 5.4 grados en la escala de Richter sucede en plena celebración de la Navidad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg/langes-330px-Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Puerto_Rico",
+      "popularityScore": 31198
+    },
+    {
+      "id": "benedicto-xvi-2009",
+      "year": 2009,
+      "texto": "en Roma, Susana Maiolo ataca al papa Benedicto XVI en la misa de Gallo (ritual de la Navidad).",
+      "textoPista": "en Roma, Susana Maiolo ataca al papa Benedicto XVI en la misa de Gallo (ritual de la Navidad).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pope_Benedict_XVI_2.jpg/330px-Pope_Benedict_XVI_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Benedicto_XVI",
+      "popularityScore": 100367
+    },
+    {
+      "id": "escala-sismologica-de-richter-2004",
+      "year": 2004,
+      "texto": "un terremoto de 8,2 grados en la escala de Richter sacude el Territorio Antártico Australiano.",
+      "textoPista": "un terremoto de 8,2 grados en la escala de Richter sacude el Territorio Antártico Australiano.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-330px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
+      "popularityScore": 8123
+    },
+    {
+      "id": "pio-xi-1922",
+      "year": 1922,
+      "texto": "en Roma (Italia) su primera encíclica, el papa Pío XI hace un llamamiento a la paz en Italia y en el mundo.",
+      "textoPista": "en Roma (Italia) su primera encíclica, el papa Pío XI hace un llamamiento a la paz en Italia y en el mundo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pius_XI%2C_by_Nicola_Perscheid_%28retouched%29.jpg/330px-Pius_XI%2C_by_Nicola_Perscheid_%28retouched%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/P%C3%ADo_XI",
+      "popularityScore": 16555
+    },
+    {
+      "id": "rosario-argentina-1889",
+      "year": 1889,
+      "texto": "en la ciudad de Rosario, Argentina, se funda el Club Atlético Rosario Central.",
+      "textoPista": "en la ciudad de Rosario, Argentina, se funda el Club Atlético Rosario Central.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Acto_del_bicentenario_de_la_creaci%C3%B3n_de_la_bandera.jpg/330px-Acto_del_bicentenario_de_la_creaci%C3%B3n_de_la_bandera.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Rosario_(Argentina)",
+      "popularityScore": 7874
+    }
+  ]
+}
