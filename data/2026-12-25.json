@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "events": [
+    {
+      "id": "la-palma-2021",
+      "year": 2021,
+      "texto": "termina oficialmente la erupción del volcán Cumbre Vieja en la isla canaria de La Palma en España.",
+      "textoPista": "termina oficialmente la erupción del volcán Cumbre Vieja en la isla canaria de La Palma en España.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%28Isla_de_la_Palma%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg/330px-%28Isla_de_la_Palma%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/La_Palma",
+      "popularityScore": 7820
+    },
+    {
+      "id": "hong-kong-1941",
+      "year": 1941,
+      "texto": "tropas japonesas entran en Hong Kong.",
+      "textoPista": "tropas japonesas entran en Hong Kong.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HongKongCollage1.jpg/330px-HongKongCollage1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Hong_Kong",
+      "popularityScore": 19678
+    },
+    {
+      "id": "seul-1971",
+      "year": 1971,
+      "texto": "en un hotel de lujo en Seúl (Corea del Sur), un incendio de grandes proporciones ocasiona más de 160 víctimas mortales.",
+      "textoPista": "en un hotel de lujo en Seúl (Corea del Sur), un incendio de grandes proporciones ocasiona más de 160 víctimas mortales.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg/330px-%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Se%C3%BAl",
+      "popularityScore": 7730
+    },
+    {
+      "id": "concilio-vaticano-ii-1961",
+      "year": 1961,
+      "texto": "la bula pontificia Humanae salutis anuncia el concilio Vaticano II para 1962.",
+      "textoPista": "la bula pontificia Humanae salutis anuncia el concilio Vaticano II para ▪▪▪▪.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Konzilseroeffnung_1.jpg/330px-Konzilseroeffnung_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Concilio_Vaticano_II",
+      "popularityScore": 6796
+    },
+    {
+      "id": "world-wide-web-1990",
+      "year": 1990,
+      "texto": "en los Estados Unidos se realiza la primera prueba exitosa del sistema que se convertirá en la World Wide Web (Internet).",
+      "textoPista": "en los Estados Unidos se realiza la primera prueba exitosa del sistema que se convertirá en la World Wide Web (Internet).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/WWW-LetShare.svg/langes-330px-WWW-LetShare.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/World_Wide_Web",
+      "popularityScore": 21688
+    }
+  ]
+}
