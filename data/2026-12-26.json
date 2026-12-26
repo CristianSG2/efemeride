@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "events": [
+    {
+      "id": "ajedrez-1990",
+      "year": 1990,
+      "texto": "el soviético Gari Kaspárov retiene el título de Campeón del Mundo de Ajedrez.",
+      "textoPista": "el soviético Gari Kaspárov retiene el título de Campeón del Mundo de Ajedrez.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Opening_chess_position_from_black_side.jpg/330px-Opening_chess_position_from_black_side.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ajedrez",
+      "popularityScore": 16423
+    },
+    {
+      "id": "manila-1941",
+      "year": 1941,
+      "texto": "ante el avance japonés, Manila es declarada ciudad abierta y es abandonada por el Gobierno filipino.",
+      "textoPista": "ante el avance japonés, Manila es declarada ciudad abierta y es abandonada por el Gobierno filipino.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Manila_Harbour_View_by_night_%28Thomas_Yie%29_-_Flickr.jpg/330px-Manila_Harbour_View_by_night_%28Thomas_Yie%29_-_Flickr.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Manila",
+      "popularityScore": 5592
+    },
+    {
+      "id": "tsunami-2004",
+      "year": 2004,
+      "texto": "una cadena de maremotos, provocados por un terremoto de magnitud 9,3 cerca de Sumatra afectan, principalmente, a Indonesia, Sri Lanka, India y Tailandia. En todo el índico se contabilizan más de 230 000 muertos mientras que miles de personas quedaron desaparecidas.",
+      "textoPista": "una cadena de maremotos, provocados por un terremoto de magnitud 9,3 cerca de Sumatra afectan, principalmente, a Indonesia, Sri Lanka, India y Tailandia. En todo el índico se contabilizan más de 230 000 muertos mientras que miles de personas quedaron desaparecidas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Simulaci%C3%B3n_Tsunami.ogv/330px-Simulaci%C3%B3n_Tsunami.ogv.jpg",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Tsunami",
+      "popularityScore": 5983
+    },
+    {
+      "id": "lima-1980",
+      "year": 1980,
+      "texto": "en el centro de Lima (Perú) la banda terrorista Sendero Luminoso mata 7 perros (los perros de Deng Xiaoping) y los cuelga en postes de la avenida La Colmena (hoy avenida Nicolás De Pierola) como protesta a la reforma económica de apertura poco ortodoxa del líder chino Deng Xiaoping.",
+      "textoPista": "en el centro de Lima (Perú) la banda terrorista Sendero Luminoso mata 7 perros (los perros de Deng Xiaoping) y los cuelga en postes de la avenida La Colmena (hoy avenida Nicolás De Pierola) como protesta a la reforma económica de apertura poco ortodoxa del líder chino Deng Xiaoping.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lima",
+      "popularityScore": 19635
+    },
+    {
+      "id": "africa-1884",
+      "year": 1884,
+      "texto": "España anuncia a las potencias extranjeras que tiene bajo su «protectorado» la costa occidental de África comprendida entre los cabos Bojador y Blanco, territorio comúnmente denominado Sáhara Occidental.",
+      "textoPista": "España anuncia a las potencias extranjeras que tiene bajo su «protectorado» la costa occidental de África comprendida entre los cabos Bojador y Blanco, territorio comúnmente denominado Sáhara Occidental.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Africa_on_the_globe_%28red%29.svg/langes-330px-Africa_on_the_globe_%28red%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/%C3%81frica",
+      "popularityScore": 16208
+    }
+  ]
+}
