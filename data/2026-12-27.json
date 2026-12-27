@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "events": [
+    {
+      "id": "juegos-olimpicos-1985",
+      "year": 1985,
+      "texto": "Barcelona solicita oficialmente la organización de los Juegos Olímpicos.",
+      "textoPista": "Barcelona solicita oficialmente la organización de los Juegos Olímpicos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Olympic_rings_without_rims.svg/langes-330px-Olympic_rings_without_rims.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos",
+      "popularityScore": 12294
+    },
+    {
+      "id": "lima-1974",
+      "year": 1974,
+      "texto": "en Lima (Perú) se inaugura el estadio Alejandro Villanueva.",
+      "textoPista": "en Lima (Perú) se inaugura el estadio Alejandro Villanueva.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lima",
+      "popularityScore": 19635
+    },
+    {
+      "id": "paises-bajos-1949",
+      "year": 1949,
+      "texto": "Países Bajos reconoce la independencia de Indonesia en el marco de una unión económica entre el archipiélago y la antigua metrópoli.",
+      "textoPista": "Países Bajos reconoce la independencia de Indonesia en el marco de una unión económica entre el archipiélago y la antigua metrópoli.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Netherlands_in_European_Union.svg/langes-330px-Netherlands_in_European_Union.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pa%C3%ADses_Bajos",
+      "popularityScore": 35251
+    },
+    {
+      "id": "el-cairo-1993",
+      "year": 1993,
+      "texto": "en El Cairo (Egipto) la OLP (Organización para la Liberación de Palestina) e Israel negocian un acuerdo definitivo para Gaza y Jericó.",
+      "textoPista": "en El Cairo (Egipto) la OLP (Organización para la Liberación de Palestina) e Israel negocian un acuerdo definitivo para Gaza y Jericó.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Cairo%E2%80%99s_Qasr_El_Nil_Bridge.jpg/330px-Cairo%E2%80%99s_Qasr_El_Nil_Bridge.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/El_Cairo",
+      "popularityScore": 6891
+    },
+    {
+      "id": "guerra-del-chaco-1933",
+      "year": 1933,
+      "texto": "en el marco de la guerra del Chaco, la tregua entre Bolivia y Paraguay se prorroga hasta el 15 de enero, con motivo de la Navidad.",
+      "textoPista": "en el marco de la guerra del Chaco, la tregua entre Bolivia y Paraguay se prorroga hasta el 15 de enero, con motivo de la Navidad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mapa_de_la_Guerra_del_Chaco_es.svg/langes-330px-Mapa_de_la_Guerra_del_Chaco_es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guerra_del_Chaco",
+      "popularityScore": 7294
+    }
+  ]
+}
