@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-03",
+  "curado": true,
+  "events": [
+    {
+      "id": "puente-de-brooklyn-1870",
+      "year": 1870,
+      "titular": "Empiezan las obras del puente de Brooklyn",
+      "textoPista": "Se pone en marcha la unión de dos ciudades con un puente colgante de torres de piedra y cables de acero como nunca se había visto.",
+      "texto": "en Nueva York, empieza la construcción del Puente de Brooklyn.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Brooklyn_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg/330px-Brooklyn_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Puente_de_Brooklyn",
+      "popularityScore": 3272
+    },
+    {
+      "id": "golpe-de-pavia-1874",
+      "year": 1874,
+      "titular": "El general Pavía irrumpe en las Cortes",
+      "textoPista": "La Guardia Civil desaloja el Congreso en plena sesión de madrugada y la Primera República queda herida de muerte.",
+      "texto": "el general Pavía disuelve las Cortes por la fuerza, un golpe que deja sentenciada a la Primera República española.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C3%89v%C3%A9nements_d%27Espagne%2C_Madrid%2C_la_garde_civile%2C_par_l%27ordre_du_g%C3%A9n%C3%A9ral_Pav%C3%ADa%2C_disperse_les_membres_des_Cort%C3%A8s_apr%C3%A8s_la_s%C3%A9ance_du_2_janvier%2C_de_Vierge.jpg/330px-%C3%89v%C3%A9nements_d%27Espagne%2C_Madrid%2C_la_garde_civile%2C_par_l%27ordre_du_g%C3%A9n%C3%A9ral_Pav%C3%ADa%2C_disperse_les_membres_des_Cort%C3%A8s_apr%C3%A8s_la_s%C3%A9ance_du_2_janvier%2C_de_Vierge.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Manuel_Pav%C3%ADa",
+      "popularityScore": 701
+    },
+    {
+      "id": "benito-mussolini-1925",
+      "year": 1925,
+      "titular": "Mussolini desafía al Parlamento y abre paso a la dictadura",
+      "textoPista": "Acorralado por el escándalo del asesinato de un diputado socialista, el líder fascista asume toda la responsabilidad y amenaza a la oposición.",
+      "texto": "Benito Mussolini asume ante el Parlamento italiano la responsabilidad de la violencia fascista y abre paso a la dictadura.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bundesarchiv_Bild_102-09844%2C_Mussolini_in_Mailand.jpg/330px-Bundesarchiv_Bild_102-09844%2C_Mussolini_in_Mailand.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Benito_Mussolini",
+      "popularityScore": 44217
+    },
+    {
+      "id": "margaret-thatcher-1988",
+      "year": 1988,
+      "titular": "Thatcher bate el récord de permanencia en Downing Street",
+      "textoPista": "La Dama de Hierro supera a todos sus predecesores recientes en tiempo seguido al frente del gobierno británico.",
+      "texto": "Margaret Thatcher se convierte en la jefa de gobierno británica que más tiempo seguido ha ocupado el cargo en el siglo XX.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Thatchers_and_Bushes_at_Chequers.jpg/330px-Thatchers_and_Bushes_at_Chequers.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Margaret_Thatcher",
+      "popularityScore": 13729
+    },
+    {
+      "id": "noriega-1990",
+      "year": 1990,
+      "titular": "Noriega se entrega a las tropas estadounidenses",
+      "textoPista": "Refugiado en la embajada del Vaticano y asediado con rock a todo volumen, el general panameño sale y vuela detenido a Miami.",
+      "texto": "en Panamá, el general Manuel Antonio Noriega se entrega a las tropas estadounidenses.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Manuel_Noriega_with_agents_from_the_U.S._DEA.jpg/330px-Manuel_Noriega_with_agents_from_the_U.S._DEA.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_estadounidense_de_Panam%C3%A1",
+      "popularityScore": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-04",
+  "curado": true,
+  "events": [
+    {
+      "id": "mahatma-gandhi-1932",
+      "year": 1932,
+      "titular": "La policía británica vuelve a detener a Gandhi",
+      "textoPista": "El líder de la no violencia acaba de regresar de Londres sin acuerdo y las autoridades coloniales responden encarcelándolo sin juicio.",
+      "texto": "en la India, la policía británica arresta a Mohandas Gandhi.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Marche_sel.jpg/330px-Marche_sel.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mahatma_Gandhi",
+      "popularityScore": 13446
+    },
+    {
+      "id": "incendio-del-atlantique-1933",
+      "year": 1933,
+      "titular": "Arde el transatlántico L'Atlantique en el canal de la Mancha",
+      "textoPista": "El lujoso buque francés de la ruta a Sudamérica se incendia cuando navega sin pasajeros hacia el astillero y queda a la deriva.",
+      "texto": "el transatlántico francés L'Atlantique se incendia en el canal de la Mancha cuando navegaba sin pasajeros hacia El Havre.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Een_passagiersschip_staat_in_brand%2C_Bestanddeelnr_935-3327.jpg/330px-Een_passagiersschip_staat_in_brand%2C_Bestanddeelnr_935-3327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/undefined",
+      "popularityScore": 0
+    },
+    {
+      "id": "che-guevara-1952",
+      "year": 1952,
+      "titular": "El joven Che y Alberto Granado arrancan su viaje en moto",
+      "textoPista": "Un estudiante de medicina y un bioquímico salen a recorrer el continente a lomos de una vieja Norton apodada La Poderosa.",
+      "texto": "Ernesto Guevara y Alberto Granado inician su viaje por Sudamérica.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/CheWithMotorcycle.jpg/330px-CheWithMotorcycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Che_Guevara",
+      "popularityScore": 41180
+    },
+    {
+      "id": "spirit-2004",
+      "year": 2004,
+      "titular": "El robot Spirit aterriza en Marte",
+      "textoPista": "El vehículo de la NASA llega rebotando envuelto en airbags. Estaba pensado para durar tres meses y aguantó años.",
+      "texto": "el vehículo de exploración Spirit de la NASA aterriza en Marte.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/KSC-03PD-0774.jpg/330px-KSC-03PD-0774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Spirit",
+      "popularityScore": 0
+    },
+    {
+      "id": "burj-khalifa-2010",
+      "year": 2010,
+      "titular": "Dubái inaugura el edificio más alto del mundo",
+      "textoPista": "Con 828 metros, la torre deja muy atrás a cualquier rascacielos y estrena el nombre del gobernante vecino que acudió al rescate del emirato.",
+      "texto": "el Burj Khalifa en Dubái, el cuerpo arquitectónico más alto del mundo con 828 m, es oficialmente inaugurado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Burj_Khalifa_Sunset.jpg/330px-Burj_Khalifa_Sunset.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Burj_Khalifa",
+      "popularityScore": 9441
+    }
+  ]
+}

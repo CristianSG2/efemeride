@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "curado": true,
+  "events": [
+    {
+      "id": "thomas-alva-edison-1879",
+      "year": 1879,
+      "titular": "Edison ilumina Menlo Park con sus bombillas",
+      "textoPista": "Cientos de curiosos llegan en tren para ver las calles y el laboratorio alumbrados por un invento que promete jubilar las lámparas de gas.",
+      "texto": "en Menlo Park (estado de Nueva Jersey), Thomas Edison enciende docenas de bombillas alrededor de un parque como decoración de fiesta, demostrando su último invento: la bombilla incandescente.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_blowing_crew_at_Menlo_Park_Lamp_Factory._%28e10248b651fe4ccabbccac288cdb4a34%29.jpg/330px-Glass_blowing_crew_at_Menlo_Park_Lamp_Factory._%28e10248b651fe4ccabbccac288cdb4a34%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Thomas_Alva_Edison",
+      "popularityScore": 8849
+    },
+    {
+      "id": "puente-de-manhattan-1909",
+      "year": 1909,
+      "titular": "Nueva York inaugura el puente de Manhattan",
+      "textoPista": "Otro gran puente colgante sobre el East River une Manhattan con Brooklyn, justo para despedir el año.",
+      "texto": "entre los distritos de Manhattan y Brooklyn (ciudad de Nueva York) se inaugura oficialmente el Puente de Manhattan, el primer puente colgante moderno, sobre el río East River.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Manhattan_Bridge_construction-_workman_on_footpath_LCCN2016652420.jpg/330px-Manhattan_Bridge_construction-_workman_on_footpath_LCCN2016652420.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Puente_de_Manhattan",
+      "popularityScore": 329
+    },
+    {
+      "id": "boeing-307-1938",
+      "year": 1938,
+      "titular": "Vuela por primera vez un avión de pasajeros presurizado",
+      "textoPista": "El Stratoliner promete volar por encima del mal tiempo sin que el pasaje tenga que ponerse mascarillas de oxígeno.",
+      "texto": "en Estados Unidos realiza su primer vuelo el Boeing 307 Stratoliner, el primer avión civil presurizado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Passengers_on_a_Pan_Am_Boeing_307.jpg/330px-Passengers_on_a_Pan_Am_Boeing_307.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Boeing_307_Stratoliner",
+      "popularityScore": 0
+    },
+    {
+      "id": "tu-144-1968",
+      "year": 1968,
+      "titular": "La URSS se adelanta: vuela el primer avión supersónico de pasajeros",
+      "textoPista": "El Tupolev de ala en delta despega cerca de Moscú un par de meses antes que su gran rival franco-británico, el Concorde.",
+      "texto": "en Moscú despega el primer vuelo del Tupolev Tu‑144 soviético, que el 5 de junio de 1969 se convertirá en el primer avión supersónico civil del mundo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/RIAN_archive_566221_Tu-144_passenger_airliner.jpg/330px-RIAN_archive_566221_Tu-144_passenger_airliner.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/T%C3%BApolev_Tu-144",
+      "popularityScore": 1492
+    },
+    {
+      "id": "benedicto-xvi-2022",
+      "year": 2022,
+      "titular": "Muere Benedicto XVI, el papa emérito",
+      "textoPista": "Fallece en su retiro del Vaticano el pontífice alemán que sorprendió al mundo al renunciar.",
+      "texto": "en la Ciudad del Vaticano fallece el «papa emérito» Benedicto XVI (95).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ratzinger_funeral_%2802%29.jpg/330px-Ratzinger_funeral_%2802%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Benedicto_XVI",
+      "popularityScore": 18742
+    }
+  ]
+}

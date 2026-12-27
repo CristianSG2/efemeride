@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "curado": true,
+  "events": [
+    {
+      "id": "batalla-de-los-castillejos-1860",
+      "year": 1860,
+      "titular": "Victoria española en la batalla de los Castillejos",
+      "textoPista": "En plena guerra contra Marruecos, las tropas del general Prim cargan cerca de Ceuta y se abren paso hacia Tetuán.",
+      "texto": "cerca de Ceuta, las tropas españolas vencen a las marroquíes en la batalla de los Castillejos, durante la guerra de África.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Battle_of_Castillejos.jpg/330px-Battle_of_Castillejos.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Batalla_de_los_Castillejos",
+      "popularityScore": 367
+    },
+    {
+      "id": "charles-chaplin-1918",
+      "year": 1918,
+      "titular": "Chaplin abre su propio estudio en Hollywood",
+      "textoPista": "El cómico del bombín deja de depender de decorados ajenos y levanta unos estudios con fachada de casitas inglesas.",
+      "texto": "en Hollywood (estado de California), el actor británico Charles Chaplin inaugura su propio estudio cinematográfico.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chaplin_Studios_postcard.jpg/330px-Chaplin_Studios_postcard.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Charles_Chaplin",
+      "popularityScore": 15537
+    },
+    {
+      "id": "tratados-de-roma-1958",
+      "year": 1958,
+      "titular": "Nace la Comunidad Económica Europea",
+      "textoPista": "Entran en vigor los acuerdos firmados en Roma por seis países que quieren compartir mercado después de haberse hecho la guerra.",
+      "texto": "entran en vigor los Tratados de Roma, que crean la Comunidad Económica Europea.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D0%A0%D0%B8%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D1%96%D1%80.jpg/330px-%D0%A0%D0%B8%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D1%96%D1%80.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Tratados_de_Roma",
+      "popularityScore": 0
+    },
+    {
+      "id": "fidel-castro-1959",
+      "year": 1959,
+      "titular": "Batista huye de Cuba y triunfa la revolución",
+      "textoPista": "El dictador abandona la isla de madrugada, recién tomadas las uvas, y los barbudos de Sierra Maestra se preparan para entrar en La Habana.",
+      "texto": "Fulgencio Batista huye de Cuba y triunfa la revolución encabezada por Fidel Castro.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/CheyFidel.jpg/330px-CheyFidel.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana",
+      "popularityScore": 34608
+    },
+    {
+      "id": "zapatistas-1994",
+      "year": 1994,
+      "titular": "Los zapatistas se levantan en armas en Chiapas",
+      "textoPista": "Indígenas con pasamontañas toman varias ciudades del sur de México justo cuando entra en vigor el libre comercio con sus vecinos del norte.",
+      "texto": "en Chiapas (México) se levanta en armas el Ejército Zapatista de Liberación Nacional.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/SubMarcosHorseFromAfar.jpg/330px-SubMarcosHorseFromAfar.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Levantamiento_zapatista",
+      "popularityScore": 0
+    }
+  ]
+}

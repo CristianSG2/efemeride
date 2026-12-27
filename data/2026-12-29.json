@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "curado": true,
+  "events": [
+    {
+      "id": "7-regimiento-de-caballeria-estados-unidos-1890",
+      "year": 1890,
+      "titular": "Matanza de lakotas a manos de la caballería en Wounded Knee",
+      "textoPista": "Soldados desarman a un grupo de nativos americanos acampados en la nieve y acaban disparando contra hombres, mujeres y niños.",
+      "texto": "en Dakota del Sur (Estados Unidos) militares del 7.º Regimiento de Caballería asesinan a tiros (Masacre de Wounded Knee) a entre 135 y 300 indios lakotas (hombres, mujeres, niños y ancianos).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Woundedkneeencampment.jpg/330px-Woundedkneeencampment.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Masacre_de_Wounded_Knee",
+      "popularityScore": 509
+    },
+    {
+      "id": "sun-yat-sen-1911",
+      "year": 1911,
+      "titular": "Sun Yat-sen, elegido presidente de la nueva China republicana",
+      "textoPista": "Tras una revolución contra la dinastía que reinaba en el país, los delegados reunidos en Nankín eligen a un médico para dirigir la república.",
+      "texto": "en Nankín (China), Sun Yat-sen es elegido presidente provisional de la nueva República de China.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Linshicanyiyuan.jpg/330px-Linshicanyiyuan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Sun_Yat-sen",
+      "popularityScore": 0
+    },
+    {
+      "id": "copa-davis-1965",
+      "year": 1965,
+      "titular": "España cae ante Australia en su primera final de Copa Davis",
+      "textoPista": "El equipo de Santana viaja hasta las antípodas para pelear sobre hierba el gran título por países del tenis, y vuelve sin la ensaladera.",
+      "texto": "en Sídney (Australia), Australia gana la Copa Davis de tenis al derrotar a España en la final.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/MSantana.jpg/330px-MSantana.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Copa_Davis",
+      "popularityScore": 36455
+    },
+    {
+      "id": "constitucion-espanola-de-1978-1978",
+      "year": 1978,
+      "titular": "Entra en vigor la nueva Constitución española",
+      "textoPista": "Semanas después de aprobarse en referéndum, el BOE publica la carta magna que organiza el Estado como una monarquía parlamentaria.",
+      "texto": "en España entra en vigor la nueva Constitución.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Affiches_in_Spanje_in_verband_met_verkiezingen_over_nieuw_grondwet_6_december_aa%2C_Bestanddeelnr_930-0184.jpg/330px-Affiches_in_Spanje_in_verband_met_verkiezingen_over_nieuw_grondwet_6_december_aa%2C_Bestanddeelnr_930-0184.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1978",
+      "popularityScore": 12300
+    },
+    {
+      "id": "pele-2022",
+      "year": 2022,
+      "titular": "Muere Pelé, el Rey del fútbol",
+      "textoPista": "Brasil llora al único jugador que ha ganado tres Mundiales, tras una larga temporada de problemas de salud.",
+      "texto": "en Brasil muere el famoso futbolista brasileño Pelé (Edson Arantes do Nascimento).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pele_at_You%26i_concert%2C_Kolkata.jpg/330px-Pele_at_You%26i_concert%2C_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Pel%C3%A9",
+      "popularityScore": 20989
+    }
+  ]
+}

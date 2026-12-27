@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-02",
+  "curado": true,
+  "events": [
+    {
+      "id": "amadeo-i-de-espana-1871",
+      "year": 1871,
+      "titular": "Amadeo de Saboya jura como rey de España",
+      "textoPista": "Un príncipe italiano elegido por las Cortes llega a Madrid y se encuentra con que el general que más había apostado por él acaba de ser asesinado.",
+      "texto": "en Madrid, Amadeo de Saboya jura la Constitución y es proclamado rey de España. Abdicará en febrero de 1873.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/EmbarqueDeAmadeoIDeSaboyaHaciaEspa%C3%B1a.jpg/330px-EmbarqueDeAmadeoIDeSaboyaHaciaEspa%C3%B1a.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Amadeo_I_de_Espa%C3%B1a",
+      "popularityScore": 8568
+    },
+    {
+      "id": "incendio-de-la-granja-1918",
+      "year": 1918,
+      "titular": "Arde el palacio real de La Granja",
+      "textoPista": "Un incendio en la provincia de Segovia destruye salones y obras de arte del palacio que miraba a Versalles.",
+      "texto": "un incendio en el Palacio Real de La Granja de San Ildefonso (en la ciudad española de Segovia) destruye numerosas obras de arte.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fa%C3%A7ade_sur_les_jardins%2C_apr%C3%A8s_l%27incendie.jpg/330px-Fa%C3%A7ade_sur_les_jardins%2C_apr%C3%A8s_l%27incendie.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Palacio_Real_de_La_Granja_de_San_Ildefonso",
+      "popularityScore": 2121
+    },
+    {
+      "id": "luna-1-1959",
+      "year": 1959,
+      "titular": "La URSS lanza la primera sonda camino de la Luna",
+      "textoPista": "El ingenio soviético pasa de largo por unos miles de kilómetros, pero es el primer objeto humano que escapa de la gravedad terrestre.",
+      "texto": "la Unión Soviética lanza la sonda Luna 1, el primer artefacto humano enviado a la Luna, y el primero que supera el campo gravitatorio de la Tierra.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/RIAN_archive_510848_Interplanetary_station_Luna_1.jpg/330px-RIAN_archive_510848_Interplanetary_station_Luna_1.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Luna_1",
+      "popularityScore": 0
+    },
+    {
+      "id": "barnard-1968",
+      "year": 1968,
+      "titular": "El doctor Barnard repite: nuevo trasplante de corazón",
+      "textoPista": "En Ciudad del Cabo, el cirujano que acaba de asombrar al mundo vuelve a operar, y esta vez el paciente vivirá más de año y medio.",
+      "texto": "en Ciudad del Cabo (Sudáfrica), el doctor Christiaan Barnard realiza su segundo trasplante de corazón.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Aankomst_Dr._Chris_Barnard_op_Schiphol._Hier_tijdens_persconferentie%2C_Bestanddeelnr_921-3308.jpg/330px-Aankomst_Dr._Chris_Barnard_op_Schiphol._Hier_tijdens_persconferentie%2C_Bestanddeelnr_921-3308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Christiaan_Barnard",
+      "popularityScore": 0
+    },
+    {
+      "id": "miguel-indurain-1997",
+      "year": 1997,
+      "titular": "Miguel Induráin anuncia que cuelga la bicicleta",
+      "textoPista": "El ciclista navarro que encadenó cinco Tours de Francia seguidos comunica en Pamplona que se retira.",
+      "texto": "en España, el ciclista Miguel Indurain se retira del ciclismo profesional.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Miguel_INDURAIN.jpg/330px-Miguel_INDURAIN.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Miguel_Indur%C3%A1in",
+      "popularityScore": 4586
+    }
+  ]
+}

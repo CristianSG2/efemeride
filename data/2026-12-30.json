@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-30",
+  "curado": true,
+  "events": [
+    {
+      "id": "grigori-rasputin-1916",
+      "year": 1916,
+      "titular": "Rasputín, asesinado por un grupo de aristócratas",
+      "textoPista": "El místico siberiano que se había ganado la confianza de la familia imperial rusa cae en una conspiración tendida en un palacio de la capital.",
+      "texto": "en San Petersburgo, varios aristócratas asesinan al monje y estafador ruso Grigori Rasputín",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rasputin_Photo.jpg/330px-Rasputin_Photo.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Grigori_Rasput%C3%ADn",
+      "popularityScore": 17838
+    },
+    {
+      "id": "tokio-1927",
+      "year": 1927,
+      "titular": "Tokio estrena el primer metro de Asia",
+      "textoPista": "Los japoneses hacen cola para viajar bajo tierra por primera vez, en un trayecto corto entre los barrios de Ueno y Asakusa.",
+      "texto": "en Tokio (Japón) se inaugura la línea Ginza Line, el primer metro de Asia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_reconstruction_of_the_imperial_capital_and_Tokyo_subway.jpg/330px-The_reconstruction_of_the_imperial_capital_and_Tokyo_subway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/L%C3%ADnea_Ginza",
+      "popularityScore": 9103
+    },
+    {
+      "id": "comunismo-1947",
+      "year": 1947,
+      "titular": "El rey Miguel de Rumanía, obligado a abdicar",
+      "textoPista": "Presionado por el gobierno comunista, el joven monarca firma su renuncia y poco después parte hacia el exilio.",
+      "texto": "en Rumanía, los comunistas obligan a abdicar al rey Miguel I, que marcha al exilio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/King_Michael_I_of_Romania%2C_Queen_Helen_of_Romania%2C_and_Nicolae_Blatt_in_front_of_Foisor_Palace_in_Sinaia%2C_Romania.jpg/330px-King_Michael_I_of_Romania%2C_Queen_Helen_of_Romania%2C_and_Nicolae_Blatt_in_front_of_Foisor_Palace_in_Sinaia%2C_Romania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Miguel_I_de_Ruman%C3%ADa",
+      "popularityScore": 9655
+    },
+    {
+      "id": "guerra-de-vietnam-1972",
+      "year": 1972,
+      "titular": "Washington detiene los bombardeos sobre el norte de Vietnam",
+      "textoPista": "Tras una durísima campaña aérea sobre Hanói en plenas Navidades, los aviones dan un respiro y se anuncia la vuelta a la mesa de negociación.",
+      "texto": "Estados Unidos suspende los bombardeos masivos sobre Hanói y Haiphong y anuncia que se reanudan las negociaciones de paz.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/F-105Ds_34th_TFS_drop_bombs_on_Vietnam.jpg/330px-F-105Ds_34th_TFS_drop_bombs_on_Vietnam.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guerra_de_Vietnam",
+      "popularityScore": 12839
+    },
+    {
+      "id": "euskadi-ta-askatasuna-2006",
+      "year": 2006,
+      "titular": "ETA revienta la tregua con una bomba en Barajas",
+      "textoPista": "Una furgoneta bomba destroza el aparcamiento de la terminal más nueva del aeropuerto de Madrid y mata a dos ciudadanos ecuatorianos.",
+      "texto": "en España, la banda terrorista ETA hace estallar un potente coche bomba en el aparcamiento de la terminal 4 del Aeropuerto de Madrid-Barajas, interrumpiendo de hecho el alto al fuego iniciado el 24 de marzo. La explosión mata a dos personas de nacionalidad ecuatoriana.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Atentado_ETA_Barajas.jpg/330px-Atentado_ETA_Barajas.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+      "popularityScore": 36548
+    }
+  ]
+}
