@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import type { PackDiario } from '../types'
 import { usePartidaDiaria } from '../hooks/usePartidaDiaria'
-import { TarjetaEvento } from './TarjetaEvento'
+import { ampliarThumbnail } from '../lib/datos'
+import { Noticia } from './Noticia'
 import { ResumenDia } from './ResumenDia'
 import styles from './PantallaJuego.module.css'
 
@@ -10,30 +11,18 @@ interface Props {
   esHoy: boolean
 }
 
-/**
- * Orquesta el pack del día: muestra un evento cada vez, mantiene la revelación
- * en pantalla hasta que el jugador continúa, y cierra con el resumen.
- */
+/** Muestra una noticia cada vez y cierra con la portada del día. */
 export function PantallaJuego({ pack, esHoy }: Props) {
-  const { estado, intentar, scoreTotal, esNuevoRecord, racha, record } = usePartidaDiaria(pack, esHoy)
-  const [indiceVisible, setIndiceVisible] = useState(0)
-  const [mostrarResumen, setMostrarResumen] = useState(false)
+  const { estado, eventoActualIndex, tantear, plantarse, scoreTotal, esNuevoRecord, racha, record } =
+    usePartidaDiaria(pack, esHoy)
+  const [visible, setVisible] = useState(() => Math.max(0, eventoActualIndex))
+  const [mostrarResumen, setMostrarResumen] = useState(estado.completada)
 
-  // Al cargar la partida (o cambiar de día): retomar por el primer evento sin
-  // resolver, o ir directa al resumen si ya estaba completada.
-  const fechaPartida = estado?.date
+  // La foto siguiente se pide ya para que no haya espera al pasar.
   useEffect(() => {
-    if (!estado) return
-    if (estado.completada) {
-      setMostrarResumen(true)
-    } else {
-      setMostrarResumen(false)
-      setIndiceVisible(estado.eventos.findIndex((e) => !e.resuelto))
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fechaPartida])
-
-  if (!estado) return null
+    const siguiente = pack.events[visible + 1]
+    if (siguiente) new Image().src = ampliarThumbnail(siguiente.imageUrl)
+  }, [pack, visible])
 
   if (mostrarResumen) {
     return (
@@ -49,28 +38,35 @@ export function PantallaJuego({ pack, esHoy }: Props) {
     )
   }
 
-  const esUltimo = indiceVisible === pack.events.length - 1
+  const esUltimo = visible === pack.events.length - 1
   const continuar = () => {
     if (esUltimo) setMostrarResumen(true)
-    else setIndiceVisible(indiceVisible + 1)
+    else setVisible(visible + 1)
+    window.scrollTo?.({ top: 0 })
   }
 
   return (
     <div>
-      {scoreTotal > 0 && (
-        <p className={styles.marcador}>
-          Llevas <strong>{scoreTotal}</strong> puntos
+      <div className={styles.marcador}>
+        <ol aria-label="Noticias del día">
+          {pack.events.map((evento, i) => (
+            <li key={evento.id} aria-current={i === visible ? 'step' : undefined}>
+              {estado.eventos[i].resuelto ? estado.eventos[i].score : i + 1}
+            </li>
+          ))}
+        </ol>
+        <p>
+          Total <strong>{scoreTotal}</strong>
         </p>
-      )}
-      <TarjetaEvento
-        key={pack.events[indiceVisible].id}
-        evento={pack.events[indiceVisible]}
-        estado={estado.eventos[indiceVisible]}
-        numero={indiceVisible + 1}
-        total={pack.events.length}
-        onIntento={intentar}
+      </div>
+      <Noticia
+        key={pack.events[visible].id}
+        evento={pack.events[visible]}
+        estado={estado.eventos[visible]}
+        onTantear={tantear}
+        onPlantarse={plantarse}
         onContinuar={continuar}
-        textoContinuar={esUltimo ? 'Ver resumen' : 'Siguiente evento'}
+        textoContinuar={esUltimo ? 'Ver la portada' : 'Siguiente noticia'}
       />
     </div>
   )

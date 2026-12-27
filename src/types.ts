@@ -1,50 +1,58 @@
-/** Evento del pack diario, con la forma exacta que genera scripts/generar-evento-diario.js */
+/** Evento de un pack diario (data/YYYY-MM-DD.json). */
 export interface EventoDiario {
   id: string
   year: number
-  /** Texto original del evento; solo se muestra en la revelación final. */
+  /** Texto original del evento; solo se muestra en la revelación. */
   texto: string
-  /** Texto con los años en rango enmascarados; pista visible desde el primer intento. */
+  /** Pie de foto sin fechas; visible mientras se juega. */
   textoPista: string
   imageUrl: string
   wikipediaUrl: string
-  popularityScore: number
+  popularityScore?: number
+  /** Titular de periódico, solo en packs curados. Se muestra en la revelación. */
+  titular?: string
 }
 
 export interface PackDiario {
   date: string
   events: EventoDiario[]
+  /** true si las fotos y textos se han revisado uno a uno. */
+  curado?: boolean
 }
 
-/** Resultado de comparar un intento con el año real. */
+/** Resultado de comparar un año con el real. */
 export type Pista = 'acierto' | 'mas-antiguo' | 'mas-reciente'
 
-/** Progreso del jugador sobre un evento concreto del pack. */
+/** Progreso sobre un evento concreto del pack. */
 export interface EstadoEvento {
-  /** Años intentados, en orden. */
+  /** Años probados en orden: los tanteos y, si está resuelto, el definitivo al final. */
   intentos: number[]
-  /** true cuando el evento terminó (acierto o 3 intentos agotados). */
   resuelto: boolean
-  /** Score final del evento; null mientras no esté resuelto. */
   score: number | null
+  /** Año real, guardado al resolver para las estadísticas. */
+  real?: number
 }
 
-/** Partida de un día concreto. Se persiste por fecha en localStorage. */
+/** Partida de un día. Se guarda por fecha en localStorage. */
 export interface EstadoPartida {
+  /** Ausente en las partidas de las reglas antiguas (3 intentos sin penalización). */
+  version?: 2
   date: string
-  /** Mismo orden que los events del pack. */
   eventos: EstadoEvento[]
   completada: boolean
-  /** true si esta partida ya actualizó racha/récord (solo aplica al día real). */
+  /** true si ya actualizó racha y récord (solo el día real). */
   registrada: boolean
-  /** true si al completarse superó el récord vigente. */
   nuevoRecord: boolean
 }
 
-/** Progreso global del jugador, compartido entre días. */
+/** Progreso global, compartido entre días. */
 export interface ProgresoJugador {
+  version: 2
   record: number
+  /** Récord conseguido con las reglas antiguas, que no es comparable. */
+  recordAnterior?: number
   racha: number
-  /** Último día real (YYYY-MM-DD) completado; las partidas de archivo no cuentan. */
+  mejorRacha: number
+  /** Último día real completado; el archivo no cuenta. */
   ultimoDiaJugado: string | null
 }

@@ -1,0 +1,78 @@
+.estadisticas {
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.cifras {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 0 2rem;
+  border-top: 2px solid var(--tinta);
+}
+
+.cifras > div {
+  padding: 0.8rem 0.5rem;
+  border-bottom: 1px solid var(--linea);
+}
+
+.cifras dt {
+  font-size: 0.8rem;
+  color: var(--tinta-suave);
+}
+
+.cifras dd {
+  margin: 0;
+  font-family: var(--fuente-display);
+  font-weight: 900;
+  font-size: 2rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.graficos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 2rem;
+}
+
+.grafico h3 {
+  margin-bottom: 0.7rem;
+  font-size: 1.05rem;
+}
+
+.grafico dl {
+  margin: 0;
+}
+
+.grafico dl > div {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+
+.grafico dt {
+  font-size: 0.82rem;
+  color: var(--tinta-suave);
+}
+
+.grafico dd {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  border-left: 1px solid var(--tinta);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.barra {
+  height: 1rem;
+  border-radius: 0 4px 4px 0;
+  background: var(--acento);
+}
+
+@media (max-width: 560px) {
+  .cifras {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

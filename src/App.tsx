@@ -2,24 +2,15 @@ import { useEffect, useState } from 'react'
 import type { PackDiario } from './types'
 import { cargarPack } from './lib/datos'
 import { formatearFechaLarga, hoyISO } from './lib/fechas'
+import { vistaDesdeHash } from './lib/rutas'
+import type { Vista } from './lib/rutas'
 import { PantallaJuego } from './components/PantallaJuego'
 import { Archivo } from './components/Archivo'
-
-export type Vista = { tipo: 'juego'; fecha: string | null } | { tipo: 'archivo' }
-
-/** Rutas hash: #/archivo, #/dia/YYYY-MM-DD, y raíz = el día de hoy. */
-export function vistaDesdeHash(): Vista {
-  const hash = window.location.hash
-  if (hash === '#/archivo') return { tipo: 'archivo' }
-  const dia = hash.match(/^#\/dia\/(\d{4}-\d{2}-\d{2})$/)
-  if (dia) return { tipo: 'juego', fecha: dia[1] }
-  return { tipo: 'juego', fecha: null }
-}
+import { Estadisticas } from './components/Estadisticas'
 
 export default function App() {
   const [vista, setVista] = useState<Vista>(vistaDesdeHash)
-  const [pack, setPack] = useState<PackDiario | null>(null)
-  const [cargando, setCargando] = useState(true)
+  const [cargado, setCargado] = useState<{ fecha: string; pack: PackDiario | null } | null>(null)
 
   useEffect(() => {
     const alCambiar = () => setVista(vistaDesdeHash())
@@ -29,49 +20,54 @@ export default function App() {
 
   const hoy = hoyISO()
   const fecha = vista.tipo === 'juego' ? (vista.fecha ?? hoy) : null
+  // Puede haber packs preparados con antelación: no se abren antes de su día.
+  const futura = fecha !== null && fecha > hoy
 
   useEffect(() => {
-    if (!fecha) return
-    setCargando(true)
-    setPack(null)
-    cargarPack(fecha).then((cargado) => {
-      setPack(cargado)
-      setCargando(false)
-    })
-  }, [fecha])
+    if (!fecha || futura) return
+    let vigente = true
+    cargarPack(fecha).then((pack) => vigente && setCargado({ fecha, pack }))
+    return () => {
+      vigente = false
+    }
+  }, [fecha, futura])
 
+  const pack = cargado && cargado.fecha === fecha ? cargado.pack : undefined
   const esHoy = fecha === hoy
 
   return (
     <main>
       <header className="mancheta">
-        <h1>Efeméride Diaria</h1>
-        <p>¿En qué año ocurrió?</p>
+        <div>
+          <h1>
+            <a href="#/">Efeméride Diaria</a>
+          </h1>
+          <p>{formatearFechaLarga(fecha ?? hoy)}</p>
+        </div>
+        <nav aria-label="Secciones">
+          <a href="#/" aria-current={esHoy ? 'page' : undefined}>
+            Hoy
+          </a>
+          <a href="#/archivo" aria-current={vista.tipo === 'archivo' ? 'page' : undefined}>
+            Archivo
+          </a>
+          <a href="#/estadisticas" aria-current={vista.tipo === 'estadisticas' ? 'page' : undefined}>
+            Estadísticas
+          </a>
+        </nav>
       </header>
 
-      <nav className="navegacion">
-        {vista.tipo === 'archivo' ? (
-          <a href="#/">← Volver a hoy</a>
-        ) : esHoy ? (
-          <a href="#/archivo">Archivo</a>
-        ) : (
-          <>
-            <a href="#/archivo">← Archivo</a>
-            <span className="navegacion-fecha">{fecha && formatearFechaLarga(fecha)}</span>
-            <a href="#/">Hoy</a>
-          </>
-        )}
-      </nav>
-
       {vista.tipo === 'archivo' ? (
-        <Archivo onElegir={(elegida) => (window.location.hash = `#/dia/${elegida}`)} />
-      ) : cargando ? null : pack ? (
+        <Archivo />
+      ) : vista.tipo === 'estadisticas' ? (
+        <Estadisticas />
+      ) : futura ? (
+        <p className="vacio">Esa edición todavía no ha salido.</p>
+      ) : pack === undefined ? null : pack ? (
         <PantallaJuego key={pack.date} pack={pack} esHoy={esHoy} />
       ) : (
-        <p className="sin-pack">
-          {esHoy
-            ? 'El pack de hoy todavía no está disponible. Vuelve en un rato.'
-            : 'No hay pack para este día.'}
+        <p className="vacio">
+          {esHoy ? 'La edición de hoy todavía no está lista. Vuelve en un rato.' : 'No hay edición para este día.'}
         </p>
       )}
     </main>

@@ -1,24 +1,14 @@
 import { useEffect, useState } from 'react'
-import type { EstadoPartida } from '../types'
 import { cargarIndice } from '../lib/datos'
-import { formatearFechaLarga, hoyISO } from '../lib/fechas'
+import { formatearFechaLarga, hoyISO, mesesDe } from '../lib/fechas'
+import { clavePartida, leerJSON, totalPartida } from '../lib/progreso'
+import type { EstadoPartida } from '../types'
 import styles from './Archivo.module.css'
 
-interface Props {
-  onElegir: (fecha: string) => void
-}
+const DIAS_SEMANA = ['L', 'M', 'X', 'J', 'V', 'S', 'D']
 
-function estadoGuardado(fecha: string): EstadoPartida | null {
-  try {
-    const crudo = localStorage.getItem(`efemeride:partida:${fecha}`)
-    return crudo ? (JSON.parse(crudo) as EstadoPartida) : null
-  } catch {
-    return null
-  }
-}
-
-/** Lista de días anteriores disponibles en /data para jugarlos como archivo. */
-export function Archivo({ onElegir }: Props) {
+/** Hemeroteca: un calendario por mes con las ediciones publicadas. */
+export function Archivo() {
   const [fechas, setFechas] = useState<string[] | null>(null)
 
   useEffect(() => {
@@ -27,40 +17,62 @@ export function Archivo({ onElegir }: Props) {
 
   if (!fechas) return null
 
-  const pasadas = fechas.filter((f) => f < hoyISO()).reverse()
+  const hoy = hoyISO()
+  const publicadas = fechas.filter((f) => f <= hoy)
+  const disponibles = new Set(publicadas)
+
+  if (publicadas.length === 0) {
+    return <p className="vacio">Todavía no hay ediciones en el archivo.</p>
+  }
 
   return (
-    <section className={styles.archivo}>
-      <p className={styles.eyebrow}>Archivo</p>
-      <h2 className={styles.titulo}>Días anteriores</h2>
-      <p className={styles.nota}>Las partidas de archivo no afectan a tu racha ni a tu récord.</p>
-
-      {pasadas.length === 0 ? (
-        <p className={styles.vacio}>Todavía no hay días anteriores en el archivo. Vuelve mañana.</p>
-      ) : (
-        <ul className={styles.lista}>
-          {pasadas.map((fecha) => {
-            const partida = estadoGuardado(fecha)
-            const scoreGuardado = partida?.completada
-              ? partida.eventos.reduce((total, e) => total + (e.score ?? 0), 0)
-              : null
-            return (
-              <li key={fecha}>
-                <button type="button" className={styles.dia} onClick={() => onElegir(fecha)}>
-                  <span className={styles.fecha}>{formatearFechaLarga(fecha)}</span>
-                  <span className={styles.estado}>
-                    {scoreGuardado !== null
-                      ? `${scoreGuardado} pts`
-                      : partida
-                        ? 'a medias'
-                        : 'jugar →'}
-                  </span>
-                </button>
-              </li>
-            )
-          })}
-        </ul>
-      )}
+    <section>
+      <h2 className="titulo-seccion">Archivo</h2>
+      <p className="nota-seccion">Jugar días pasados no cuenta para la racha ni el récord.</p>
+      <div className={styles.meses}>
+        {mesesDe(publicadas).map(({ clave, nombre, hueco, dias }) => (
+          <div key={clave} className={styles.mes}>
+            <h3>{nombre}</h3>
+            <div className={styles.rejilla}>
+              {DIAS_SEMANA.map((d) => (
+                <span key={d} className={styles.semana} aria-hidden="true">
+                  {d}
+                </span>
+              ))}
+              {Array.from({ length: hueco }, (_, i) => (
+                <span key={i} />
+              ))}
+              {dias.map((fecha) => {
+                const dia = Number(fecha.slice(8))
+                if (!disponibles.has(fecha)) {
+                  return (
+                    <span key={fecha} className={styles.sinPack}>
+                      {dia}
+                    </span>
+                  )
+                }
+                const partida = leerJSON<EstadoPartida>(clavePartida(fecha))
+                const total = partida?.completada ? totalPartida(partida) : null
+                const estado = total !== null ? `${total} puntos` : partida ? 'a medias' : 'sin jugar'
+                return (
+                  <a
+                    key={fecha}
+                    className={styles.dia}
+                    href={fecha === hoy ? '#/' : `#/dia/${fecha}`}
+                    data-jugado={total !== null || undefined}
+                    data-medias={(partida && total === null) || undefined}
+                    data-hoy={fecha === hoy || undefined}
+                    aria-label={`${formatearFechaLarga(fecha)}: ${estado}`}
+                  >
+                    <span>{dia}</span>
+                    <small>{total ?? (partida ? '…' : '')}</small>
+                  </a>
+                )
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
     </section>
   )
 }

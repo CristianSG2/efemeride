@@ -1,9 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { act, renderHook } from '@testing-library/react'
 import { usePartidaDiaria } from '../hooks/usePartidaDiaria'
-import { vistaDesdeHash } from '../App'
+import { vistaDesdeHash } from '../lib/rutas'
 import { formatearISO, hoyISO } from '../lib/fechas'
-import type { PackDiario, ProgresoJugador } from '../types'
+import type { PackDiario } from '../types'
 
 const ANOS = [1900, 1950, 1970, 1990, 2010]
 
@@ -17,7 +17,6 @@ function packDe(fecha: string): PackDiario {
       textoPista: `Evento de prueba ${i}`,
       imageUrl: 'https://example.test/foto.jpg',
       wikipediaUrl: 'https://es.wikipedia.org/wiki/Prueba',
-      popularityScore: 1000,
     })),
   }
 }
@@ -28,164 +27,171 @@ function diasAtras(n: number): string {
   return formatearISO(fecha)
 }
 
-function progresoGuardado(): ProgresoJugador {
-  return JSON.parse(localStorage.getItem('efemeride:progreso') ?? 'null')
+const guardado = (clave: string) => JSON.parse(localStorage.getItem(clave) ?? 'null')
+const sembrar = (clave: string, valor: unknown) => localStorage.setItem(clave, JSON.stringify(valor))
+
+type Hook = { current: ReturnType<typeof usePartidaDiaria> }
+
+function completarPack(result: Hook) {
+  for (const ano of ANOS) act(() => result.current.plantarse(ano))
 }
 
-function sembrarProgreso(progreso: ProgresoJugador) {
-  localStorage.setItem('efemeride:progreso', JSON.stringify(progreso))
-}
-
-/** Resuelve los 5 eventos acertando el año exacto (score total 500). */
-function completarPack(result: { current: ReturnType<typeof usePartidaDiaria> }) {
-  for (const ano of ANOS) {
-    act(() => result.current.intentar(ano))
-  }
+const jugar = (fecha = hoyISO(), esHoy = true) => {
+  const pack = packDe(fecha)
+  return renderHook(() => usePartidaDiaria(pack, esHoy))
 }
 
 beforeEach(() => {
   localStorage.clear()
 })
 
-describe('usePartidaDiaria: partida y persistencia', () => {
-  it('cada intento se persiste en localStorage bajo la clave de la fecha', () => {
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
+describe('tantear y plantarse', () => {
+  it('tantear gasta una pista sin resolver y se guarda', () => {
+    const { result } = jugar()
+    act(() => result.current.tantear(1880))
 
-    act(() => result.current.intentar(1800))
-
-    const guardada = JSON.parse(localStorage.getItem(`efemeride:partida:${pack.date}`)!)
-    expect(guardada.eventos[0].intentos).toEqual([1800])
-    expect(guardada.eventos[0].resuelto).toBe(false)
+    expect(result.current.estado.eventos[0]).toMatchObject({ intentos: [1880], resuelto: false })
+    expect(guardado(`efemeride:partida:${hoyISO()}`).eventos[0].intentos).toEqual([1880])
   })
 
-  it('el acierto resuelve el evento con score 100 y avanza al siguiente', () => {
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
+  it('plantarse a la primera puntúa sobre 100', () => {
+    const { result } = jugar()
+    act(() => result.current.plantarse(1903))
 
-    act(() => result.current.intentar(1900))
-
-    expect(result.current.estado!.eventos[0]).toMatchObject({ resuelto: true, score: 100 })
+    expect(result.current.estado.eventos[0]).toMatchObject({ resuelto: true, score: 90, real: 1900 })
     expect(result.current.eventoActualIndex).toBe(1)
   })
 
-  it('al tercer fallo el evento queda resuelto con el score del último intento', () => {
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
+  it('cada pista rebaja lo que vale el disparo', () => {
+    const { result } = jugar()
+    act(() => result.current.tantear(1880))
+    act(() => result.current.plantarse(1900))
+    expect(result.current.estado.eventos[0].score).toBe(70)
 
-    act(() => result.current.intentar(1850))
-    act(() => result.current.intentar(1970))
-    act(() => result.current.intentar(1902)) // distancia 2 -> 93
-
-    expect(result.current.estado!.eventos[0]).toMatchObject({ resuelto: true, score: 93 })
-    expect(result.current.eventoActualIndex).toBe(1)
+    act(() => result.current.tantear(1900))
+    act(() => result.current.tantear(1980))
+    act(() => result.current.plantarse(1950))
+    expect(result.current.estado.eventos[1].score).toBe(40)
   })
 
-  it('recarga a mitad de pack: retoma en el primer evento sin resolver', () => {
-    const pack = packDe(hoyISO())
-    const primera = renderHook(() => usePartidaDiaria(pack, true))
-    act(() => primera.result.current.intentar(1900))
-    act(() => primera.result.current.intentar(1950))
+  it('no hay tercera pista', () => {
+    const { result } = jugar()
+    act(() => result.current.tantear(1860))
+    act(() => result.current.tantear(1870))
+    act(() => result.current.tantear(1880))
+
+    expect(result.current.estado.eventos[0].intentos).toEqual([1860, 1870])
+  })
+
+  it('tantear el año exacto resuelve con lo que estaba en juego', () => {
+    const { result } = jugar()
+    act(() => result.current.tantear(1880))
+    act(() => result.current.tantear(1900))
+
+    expect(result.current.estado.eventos[0]).toMatchObject({ resuelto: true, score: 70 })
+  })
+
+  it('al recargar retoma donde estaba', () => {
+    const primera = jugar()
+    act(() => primera.result.current.plantarse(1900))
+    act(() => primera.result.current.tantear(1930))
     primera.unmount()
 
-    // Nueva instancia del hook, como tras recargar la página
-    const segunda = renderHook(() => usePartidaDiaria(pack, true))
-
-    expect(segunda.result.current.eventoActualIndex).toBe(2)
-    expect(segunda.result.current.estado!.eventos[0]).toMatchObject({ resuelto: true, score: 100 })
-    expect(segunda.result.current.estado!.eventos[1]).toMatchObject({ resuelto: true, score: 100 })
-    expect(segunda.result.current.scoreTotal).toBe(200)
+    const segunda = jugar()
+    expect(segunda.result.current.eventoActualIndex).toBe(1)
+    expect(segunda.result.current.estado.eventos[1].intentos).toEqual([1930])
+    expect(segunda.result.current.scoreTotal).toBe(100)
   })
 })
 
-describe('usePartidaDiaria: racha y récord', () => {
-  it('completar el pack de hoy inaugura racha y récord', () => {
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
-
+describe('racha y récord', () => {
+  it('completar hoy inaugura racha y récord', () => {
+    const { result } = jugar()
     completarPack(result)
 
-    expect(result.current.estado!.completada).toBe(true)
     expect(result.current.scoreTotal).toBe(500)
     expect(result.current.esNuevoRecord).toBe(true)
-    expect(result.current.racha).toBe(1)
-    expect(progresoGuardado()).toEqual({ record: 500, racha: 1, ultimoDiaJugado: hoyISO() })
+    expect(guardado('efemeride:progreso')).toMatchObject({
+      version: 2,
+      record: 500,
+      racha: 1,
+      mejorRacha: 1,
+      ultimoDiaJugado: hoyISO(),
+    })
   })
 
-  it('la racha continúa si el último día jugado fue ayer', () => {
-    sembrarProgreso({ record: 300, racha: 3, ultimoDiaJugado: diasAtras(1) })
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
-
+  it('conserva la racha de las reglas antiguas y aparta su récord', () => {
+    sembrar('efemeride:progreso', { record: 430, racha: 40, ultimoDiaJugado: diasAtras(1) })
+    const { result } = jugar()
+    expect(result.current.racha).toBe(40)
     completarPack(result)
 
-    expect(result.current.racha).toBe(4)
+    expect(guardado('efemeride:progreso')).toMatchObject({
+      racha: 41,
+      mejorRacha: 41,
+      record: 500,
+      recordAnterior: 430,
+    })
   })
 
-  it('la racha se reinicia a 1 si el último día jugado no fue ayer', () => {
-    sembrarProgreso({ record: 300, racha: 7, ultimoDiaJugado: diasAtras(3) })
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
-
+  it('una racha rota se muestra a cero y vuelve a empezar en 1', () => {
+    sembrar('efemeride:progreso', { record: 300, racha: 7, ultimoDiaJugado: diasAtras(3) })
+    const { result } = jugar()
+    expect(result.current.racha).toBe(0)
     completarPack(result)
-
-    expect(result.current.racha).toBe(1)
-  })
-
-  it('no hay nuevo récord si no se supera el vigente', () => {
-    sembrarProgreso({ record: 9999, racha: 1, ultimoDiaJugado: diasAtras(1) })
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
-
-    completarPack(result)
-
-    expect(result.current.esNuevoRecord).toBe(false)
-    expect(progresoGuardado().record).toBe(9999)
-  })
-
-  it('el registro es único: repetir intentos tras completar no duplica racha', () => {
-    const pack = packDe(hoyISO())
-    const { result } = renderHook(() => usePartidaDiaria(pack, true))
-    completarPack(result)
-
-    act(() => result.current.intentar(1900)) // partida completada: se ignora
 
     expect(result.current.racha).toBe(1)
-    expect(progresoGuardado().racha).toBe(1)
+    expect(guardado('efemeride:progreso').mejorRacha).toBe(7)
+  })
+
+  it('las partidas de archivo no tocan el progreso', () => {
+    const progreso = { record: 300, racha: 3, ultimoDiaJugado: diasAtras(1) }
+    sembrar('efemeride:progreso', progreso)
+    const { result } = jugar(diasAtras(5), false)
+    completarPack(result)
+
+    expect(result.current.estado.completada).toBe(true)
+    expect(guardado('efemeride:progreso')).toEqual(progreso)
+  })
+
+  it('jugar después de completar no hace nada', () => {
+    const { result } = jugar()
+    completarPack(result)
+    act(() => result.current.plantarse(1900))
+
+    expect(result.current.racha).toBe(1)
   })
 })
 
-describe('usePartidaDiaria: archivo vs. día real', () => {
-  it('las partidas de archivo no tocan racha ni récord', () => {
-    sembrarProgreso({ record: 300, racha: 3, ultimoDiaJugado: diasAtras(1) })
-    const pack = packDe(diasAtras(5))
-    const { result } = renderHook(() => usePartidaDiaria(pack, false))
-
-    completarPack(result)
-
-    expect(result.current.estado!.completada).toBe(true)
-    expect(result.current.esNuevoRecord).toBe(false)
-    // El progreso global queda exactamente como estaba
-    expect(progresoGuardado()).toEqual({ record: 300, racha: 3, ultimoDiaJugado: diasAtras(1) })
+describe('partidas guardadas con las reglas antiguas', () => {
+  const vieja = (completada: boolean) => ({
+    date: hoyISO(),
+    eventos: ANOS.map(() => ({ intentos: [1880, 1900], resuelto: completada, score: completada ? 50 : null })),
+    completada,
+    registrada: completada,
+    nuevoRecord: false,
   })
 
-  it('llegar a hoy por la ruta de archivo (#/dia/hoy) cuenta como partida real', () => {
-    const hoy = hoyISO()
-    window.location.hash = `#/dia/${hoy}`
+  it('una terminada se conserva', () => {
+    sembrar(`efemeride:partida:${hoyISO()}`, vieja(true))
+    expect(jugar().result.current.scoreTotal).toBe(250)
+  })
 
-    // Así resuelve App la ruta: fecha explícita, y esHoy = fecha === hoyISO()
-    const vista = vistaDesdeHash()
-    expect(vista).toEqual({ tipo: 'juego', fecha: hoy })
-    const fecha = vista.tipo === 'juego' ? (vista.fecha ?? hoy) : null
-    const esHoy = fecha === hoy
-    expect(esHoy).toBe(true)
+  it('una a medias se empieza de nuevo', () => {
+    sembrar(`efemeride:partida:${hoyISO()}`, vieja(false))
+    expect(jugar().result.current.estado.eventos[0].intentos).toEqual([])
+  })
+})
 
-    const pack = packDe(fecha!)
-    const { result } = renderHook(() => usePartidaDiaria(pack, esHoy))
-    completarPack(result)
-
-    expect(result.current.racha).toBe(1)
-    expect(result.current.esNuevoRecord).toBe(true)
-    expect(progresoGuardado().ultimoDiaJugado).toBe(hoy)
+describe('rutas', () => {
+  it('reconoce día, archivo, estadísticas y raíz', () => {
+    window.location.hash = '#/dia/2026-07-02'
+    expect(vistaDesdeHash()).toEqual({ tipo: 'juego', fecha: '2026-07-02' })
+    window.location.hash = '#/archivo'
+    expect(vistaDesdeHash()).toEqual({ tipo: 'archivo' })
+    window.location.hash = '#/estadisticas'
+    expect(vistaDesdeHash()).toEqual({ tipo: 'estadisticas' })
+    window.location.hash = ''
+    expect(vistaDesdeHash()).toEqual({ tipo: 'juego', fecha: null })
   })
 })

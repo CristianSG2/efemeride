@@ -1,80 +1,77 @@
-.archivo {
-  max-width: 34rem;
-  margin: 0 auto;
-  padding: 1.75rem 1.5rem;
-  background: var(--papel-elevado);
-  border: 1px solid var(--linea);
-  border-radius: 10px;
-  box-shadow:
-    0 1px 2px rgba(60, 45, 20, 0.08),
-    0 12px 32px -18px rgba(60, 45, 20, 0.35);
-  text-align: center;
+.meses {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 2rem;
 }
 
-.eyebrow {
-  margin: 0;
-  font-size: 0.72rem;
-  font-weight: 600;
+.mes h3 {
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--tinta);
+  font-size: 1.1rem;
+}
+
+.mes h3::first-letter {
   text-transform: uppercase;
-  letter-spacing: 0.22em;
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.semana {
+  font-size: 0.7rem;
   color: var(--tinta-suave);
 }
 
-.titulo {
-  margin: 0.2rem 0 0.4rem;
-  font-size: 1.5rem;
+.sinPack,
+.dia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.8rem;
 }
 
-.nota {
-  margin: 0 0 1.2rem;
+.sinPack {
+  color: var(--linea-fuerte);
   font-size: 0.85rem;
-  font-style: italic;
-  color: var(--tinta-suave);
-}
-
-.vacio {
-  font-style: italic;
-  color: var(--tinta-suave);
-}
-
-.lista {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.lista li + li {
-  border-top: 1px dotted var(--linea);
 }
 
 .dia {
-  display: flex;
-  width: 100%;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.85rem 0.4rem;
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 1rem;
+  border: 1px solid var(--linea);
   color: var(--tinta);
-  transition: background 0.15s;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.dia small {
+  min-height: 0.9rem;
+  font-size: 0.68rem;
+  font-weight: 400;
 }
 
 .dia:hover {
+  border-color: var(--acento);
   background: var(--acento-tenue);
 }
 
-.fecha {
-  font-family: var(--fuente-display);
-  font-weight: 600;
+.dia[data-jugado] {
+  background: var(--tinta);
+  border-color: var(--tinta);
+  color: var(--papel);
 }
 
-.estado {
-  font-size: 0.78rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--acento);
+.dia[data-medias] {
+  background: var(--acento-tenue);
+}
+
+.dia[data-hoy] {
+  outline: 2px solid var(--acento);
+  outline-offset: -1px;
 }

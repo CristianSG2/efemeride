@@ -1,40 +1,35 @@
-import { DISTANCIA_SCORE_CERO, MAX_INTENTOS } from './puntuacion'
+import { SCORE_MAXIMO_EVENTO } from './puntuacion'
+import { formatearFechaLarga } from './fechas'
 
-/** Resultado de un evento ya resuelto, sin revelar años. */
 export interface ResultadoEvento {
-  intentosUsados: number
-  distanciaFinal: number
+  score: number
+  pistas: number
 }
 
-/**
- * Emoji de cercanía del intento final, estilo Wordle: del acierto exacto al
- * fallo total, sin revelar el año.
- */
-export function emojiCercania(distancia: number): string {
-  if (distancia === 0) return '🎯'
-  if (distancia <= 5) return '🟩'
-  if (distancia <= 15) return '🟨'
-  if (distancia <= DISTANCIA_SCORE_CERO) return '🟧'
-  return '🟥'
+const CASILLAS = 5
+
+export function barra(score: number): string {
+  const llenas = Math.round((score / SCORE_MAXIMO_EVENTO) * CASILLAS)
+  return '▰'.repeat(llenas) + '▱'.repeat(CASILLAS - llenas)
 }
 
-/**
- * Texto compartible del día: una fila por evento con los intentos fallidos
- * previos (⬛), la cercanía del intento final y los intentos no usados (⬜).
- */
+/** Texto compartible del día. No revela ningún año. */
 export function generarTextoCompartir(
   fecha: string,
   resultados: ResultadoEvento[],
   scoreTotal: number,
   scoreMaximo: number,
 ): string {
-  const filas = resultados.map(
-    (r) =>
-      '⬛'.repeat(Math.max(0, r.intentosUsados - 1)) +
-      emojiCercania(r.distanciaFinal) +
-      '⬜'.repeat(Math.max(0, MAX_INTENTOS - r.intentosUsados)),
-  )
-  return [`Efeméride Diaria · ${fecha}`, `${scoreTotal}/${scoreMaximo} puntos`, ...filas].join('\n')
+  const filas = resultados.map(({ score, pistas }) => {
+    const nota = pistas === 0 ? '' : pistas === 1 ? ' (1 pista)' : ` (${pistas} pistas)`
+    return `${barra(score)} ${score}${nota}`
+  })
+  return [
+    `Efeméride Diaria, ${formatearFechaLarga(fecha)}`,
+    `${scoreTotal} de ${scoreMaximo} puntos`,
+    ...filas,
+    'efemeride.cristiansg.dev',
+  ].join('\n')
 }
 
 export async function copiarAlPortapapeles(texto: string): Promise<boolean> {

@@ -1,16 +1,45 @@
 .marcador {
-  max-width: 34rem;
-  margin: 0 auto 0.75rem;
-  text-align: center;
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.marcador ol {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.marcador li {
+  display: grid;
+  place-items: center;
+  min-width: 2.6rem;
+  padding: 0.2rem 0.4rem;
+  border-bottom: 3px solid var(--linea);
+  font-family: var(--fuente-display);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--tinta-suave);
+}
+
+.marcador li[aria-current] {
+  border-bottom-color: var(--acento);
+  color: var(--tinta);
+}
+
+.marcador p {
+  margin: 0;
+  font-size: 0.9rem;
   color: var(--tinta-suave);
 }
 
 .marcador strong {
   font-family: var(--fuente-display);
-  font-size: 1rem;
+  font-size: 1.4rem;
   color: var(--tinta);
   font-variant-numeric: tabular-nums;
 }

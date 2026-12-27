@@ -1,0 +1,211 @@
+.regla {
+  position: relative;
+  /* hueco para que las cifras de los extremos no se salgan */
+  margin: 0 0.9rem;
+  padding: 2.4rem 0 1.5rem;
+}
+
+/* un renglón por noticia */
+.regla[data-marcas] {
+  padding-top: 8.5rem;
+}
+
+.pista {
+  position: relative;
+  height: 2.6rem;
+  border-bottom: 2px solid var(--tinta);
+}
+
+.decada {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  height: 0.8rem;
+  background: var(--tinta);
+}
+
+.decada[data-mayor] {
+  height: 1.3rem;
+}
+
+.decada span {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  left: 0;
+  transform: translateX(-50%);
+  font-family: var(--fuente-display);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--tinta-suave);
+}
+
+.tachado {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent 0 5px,
+    rgba(33, 27, 18, 0.28) 5px 6.5px
+  );
+  transition:
+    width 0.45s ease,
+    left 0.45s ease;
+}
+
+.tanteo {
+  position: absolute;
+  bottom: 0;
+  height: 100%;
+  border-left: 1px dashed var(--acento);
+}
+
+.tanteo span {
+  position: absolute;
+  bottom: calc(100% + 0.15rem);
+  left: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--acento);
+}
+
+.tanteo[data-alto] span {
+  bottom: calc(100% + 1.1rem);
+}
+
+.aguja {
+  position: absolute;
+  top: -0.2rem;
+  bottom: -0.2rem;
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--acento);
+}
+
+.aguja::before {
+  content: '';
+  position: absolute;
+  top: -0.55rem;
+  left: 50%;
+  width: 0.9rem;
+  height: 0.9rem;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: var(--acento);
+  border: 2px solid var(--papel);
+}
+
+.entrada {
+  position: absolute;
+  top: 1.6rem;
+  left: -12px;
+  width: calc(100% + 24px);
+  height: 3.8rem;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.entrada::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 3.8rem;
+  opacity: 0;
+}
+
+.entrada::-moz-range-thumb {
+  width: 24px;
+  height: 3.8rem;
+  opacity: 0;
+  border: none;
+}
+
+.entrada:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 4px;
+}
+
+.disparo {
+  position: absolute;
+  bottom: -6px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--acento);
+}
+
+.distancia {
+  position: absolute;
+  bottom: -3px;
+  height: 4px;
+  background: var(--acento);
+  transition:
+    left 0.8s cubic-bezier(0.3, 0.7, 0.2, 1),
+    width 0.8s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+.real {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--tinta);
+  transition: left 0.8s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+.realAno {
+  position: absolute;
+  bottom: calc(100% + 0.15rem);
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--fuente-display);
+  font-weight: 900;
+  font-size: 1.05rem;
+}
+
+.fallo {
+  position: absolute;
+  height: 2px;
+  margin-bottom: calc(0.7rem - 1px);
+  background: var(--acento);
+}
+
+.falloFin {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: 0 0 calc(0.7rem - 4px) -4px;
+  border-radius: 50%;
+  background: var(--acento);
+}
+
+.numero {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-left: -0.7rem;
+  border-radius: 50%;
+  background: var(--tinta);
+  color: var(--papel);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .decada span {
+    display: none;
+  }
+
+  .decada[data-mayor] span {
+    display: block;
+  }
+}

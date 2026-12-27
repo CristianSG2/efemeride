@@ -1,32 +1,21 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { EstadoEvento, EstadoPartida, PackDiario, ProgresoJugador } from '../types'
-import { calcularScore, MAX_INTENTOS } from '../lib/puntuacion'
-import { esDiaSiguiente, hoyISO } from '../lib/fechas'
-
-const CLAVE_PROGRESO = 'efemeride:progreso'
-const clavePartida = (fecha: string) => `efemeride:partida:${fecha}`
-
-const PROGRESO_INICIAL: ProgresoJugador = { record: 0, racha: 0, ultimoDiaJugado: null }
-
-function leerJSON<T>(clave: string, porDefecto: T): T {
-  try {
-    const crudo = localStorage.getItem(clave)
-    return crudo ? (JSON.parse(crudo) as T) : porDefecto
-  } catch {
-    return porDefecto
-  }
-}
-
-function guardarJSON(clave: string, valor: unknown) {
-  try {
-    localStorage.setItem(clave, JSON.stringify(valor))
-  } catch {
-    // localStorage lleno o bloqueado: la partida sigue en memoria
-  }
-}
+import { MAX_PISTAS, calcularScore } from '../lib/puntuacion'
+import { hoyISO } from '../lib/fechas'
+import {
+  CLAVE_PROGRESO,
+  clavePartida,
+  guardarJSON,
+  leerJSON,
+  leerProgreso,
+  rachaVigente,
+  registrarDia,
+  totalPartida,
+} from '../lib/progreso'
 
 function partidaNueva(pack: PackDiario): EstadoPartida {
   return {
+    version: 2,
     date: pack.date,
     eventos: pack.events.map((): EstadoEvento => ({ intentos: [], resuelto: false, score: null })),
     completada: false,
@@ -36,71 +25,57 @@ function partidaNueva(pack: PackDiario): EstadoPartida {
 }
 
 /**
- * Racha resultante al completar el día `hoy`:
- * continúa si el último día jugado fue ayer, se mantiene si ya se jugó hoy,
- * y se reinicia a 1 en cualquier otro caso.
+ * Las partidas terminadas con las reglas antiguas se conservan tal cual; las
+ * que quedaron a medias se empiezan de nuevo.
  */
-function calcularRacha(progreso: ProgresoJugador, hoy: string): number {
-  if (progreso.ultimoDiaJugado === hoy) return progreso.racha
-  if (progreso.ultimoDiaJugado && esDiaSiguiente(progreso.ultimoDiaJugado, hoy)) {
-    return progreso.racha + 1
-  }
-  return 1
+function cargarPartida(pack: PackDiario): EstadoPartida {
+  const guardada = leerJSON<EstadoPartida>(clavePartida(pack.date))
+  const valida =
+    guardada &&
+    guardada.eventos.length === pack.events.length &&
+    (guardada.version === 2 || guardada.completada)
+  return valida ? guardada : partidaNueva(pack)
 }
 
 /**
- * Estado centralizado de la partida de un día. Persiste el avance por fecha y,
- * solo cuando `esHoy`, actualiza racha y récord globales al completar el pack.
- * Las partidas de archivo (esHoy=false) nunca tocan el progreso global.
+ * Estado de la partida de un día. Solo el día real (`esHoy`) actualiza racha y
+ * récord; el archivo nunca toca el progreso global.
  */
-export function usePartidaDiaria(pack: PackDiario | null, esHoy: boolean) {
-  const [estado, setEstado] = useState<EstadoPartida | null>(null)
-  const [progreso, setProgreso] = useState<ProgresoJugador>(() =>
-    leerJSON(CLAVE_PROGRESO, PROGRESO_INICIAL),
-  )
+export function usePartidaDiaria(pack: PackDiario, esHoy: boolean) {
+  const [estado, setEstado] = useState<EstadoPartida>(() => cargarPartida(pack))
+  const [progreso, setProgreso] = useState<ProgresoJugador>(leerProgreso)
 
-  // Keyado por fecha (no por identidad del objeto pack): una partida se
-  // recarga solo al cambiar de día, aunque el llamante recree el pack en cada
-  // render. Con la identidad como dependencia, un pack nuevo por render
-  // provocaría efecto -> setEstado -> re-render en bucle.
+  // Por fecha y no por identidad: recrear el pack en cada render no recarga.
   useEffect(() => {
-    if (!pack) {
-      setEstado(null)
-      return
-    }
-    const guardada = leerJSON<EstadoPartida | null>(clavePartida(pack.date), null)
-    setEstado(guardada && guardada.eventos.length === pack.events.length ? guardada : partidaNueva(pack))
+    setEstado((actual) => (actual.date === pack.date ? actual : cargarPartida(pack)))
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pack?.date])
+  }, [pack.date])
 
-  const intentar = useCallback(
-    (ano: number) => {
-      if (!pack || !estado || estado.completada) return
+  const jugar = useCallback(
+    (ano: number, definitivo: boolean) => {
+      if (estado.completada) return
       const indice = estado.eventos.findIndex((e) => !e.resuelto)
       if (indice === -1) return
 
-      const evento = pack.events[indice]
-      const intentos = [...estado.eventos[indice].intentos, ano]
-      const resuelto = ano === evento.year || intentos.length >= MAX_INTENTOS
-      const nuevoEvento: EstadoEvento = {
-        intentos,
-        resuelto,
-        score: resuelto ? calcularScore(evento.year, ano) : null,
-      }
+      const actual = estado.eventos[indice]
+      const pistas = actual.intentos.length
+      const real = pack.events[indice].year
+      if (!definitivo && pistas >= MAX_PISTAS) return
+
+      const intentos = [...actual.intentos, ano]
+      const resuelto = definitivo || ano === real
+      const nuevoEvento: EstadoEvento = resuelto
+        ? { intentos, resuelto, score: calcularScore(real, ano, pistas), real }
+        : { intentos, resuelto, score: null }
       const eventos = estado.eventos.map((e, i) => (i === indice ? nuevoEvento : e))
       const completada = eventos.every((e) => e.resuelto)
       const nueva: EstadoPartida = { ...estado, eventos, completada }
 
       if (completada && esHoy && !estado.registrada) {
-        const scoreTotal = eventos.reduce((total, e) => total + (e.score ?? 0), 0)
-        const hoy = hoyISO()
+        const total = totalPartida(nueva)
+        const nuevoProgreso = registrarDia(progreso, hoyISO(), total)
         nueva.registrada = true
-        nueva.nuevoRecord = scoreTotal > progreso.record
-        const nuevoProgreso: ProgresoJugador = {
-          record: Math.max(progreso.record, scoreTotal),
-          racha: calcularRacha(progreso, hoy),
-          ultimoDiaJugado: hoy,
-        }
+        nueva.nuevoRecord = total > progreso.record
         setProgreso(nuevoProgreso)
         guardarJSON(CLAVE_PROGRESO, nuevoProgreso)
       }
@@ -111,19 +86,15 @@ export function usePartidaDiaria(pack: PackDiario | null, esHoy: boolean) {
     [pack, estado, progreso, esHoy],
   )
 
-  const eventoActualIndex = estado ? estado.eventos.findIndex((e) => !e.resuelto) : -1
-  const scoreTotal = estado
-    ? estado.eventos.reduce((total, e) => total + (e.score ?? 0), 0)
-    : 0
-
   return {
     estado,
-    /** Índice del primer evento sin resolver; -1 si la partida está completa. */
-    eventoActualIndex,
-    intentar,
-    scoreTotal,
-    esNuevoRecord: estado?.nuevoRecord ?? false,
-    racha: progreso.racha,
+    /** Primer evento sin resolver; -1 si la partida está completa. */
+    eventoActualIndex: estado.eventos.findIndex((e) => !e.resuelto),
+    tantear: useCallback((ano: number) => jugar(ano, false), [jugar]),
+    plantarse: useCallback((ano: number) => jugar(ano, true), [jugar]),
+    scoreTotal: totalPartida(estado),
+    esNuevoRecord: estado.nuevoRecord,
+    racha: rachaVigente(progreso, hoyISO()),
     record: progreso.record,
   }
 }

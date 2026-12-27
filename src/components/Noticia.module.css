@@ -1,0 +1,170 @@
+.noticia {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-rows: 1fr auto auto;
+  grid-template-areas:
+    'foto texto'
+    'foto jugada'
+    'regla regla';
+  column-gap: 2rem;
+  row-gap: 1rem;
+}
+
+.foto {
+  grid-area: foto;
+}
+
+.texto {
+  grid-area: texto;
+  align-self: start;
+}
+
+.jugada {
+  grid-area: jugada;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  border-top: 3px double var(--linea-fuerte);
+  padding-top: 0.9rem;
+}
+
+.regla {
+  grid-area: regla;
+}
+
+.pie,
+.cuerpo {
+  margin: 0;
+  font-family: var(--fuente-display);
+  font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.cuerpo {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.titular {
+  margin-bottom: 0.6rem;
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 900;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.aviso {
+  margin: 0;
+  font-style: italic;
+  font-family: var(--fuente-display);
+  font-size: 1.05rem;
+  color: var(--tinta-suave);
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.principal,
+.secundario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  min-width: 11rem;
+  padding: 0.65rem 1.4rem;
+  border: 1px solid var(--acento);
+  border-radius: 2px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.principal {
+  background: var(--acento);
+  color: var(--papel-elevado);
+}
+
+.principal:hover {
+  background: var(--acento-oscuro);
+}
+
+.secundario {
+  background: transparent;
+  color: var(--acento);
+}
+
+.secundario:hover {
+  background: var(--acento-tenue);
+}
+
+.principal small,
+.secundario small {
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.sinPistas {
+  margin: 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--tinta-suave);
+}
+
+.solucion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ano {
+  margin: 0;
+  font-family: var(--fuente-display);
+  font-variation-settings: 'opsz' 144;
+  font-weight: 900;
+  font-size: clamp(3.4rem, 7vw, 5rem);
+  line-height: 1;
+}
+
+.veredicto {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.veredicto strong {
+  font-family: var(--fuente-display);
+  font-size: 1.5rem;
+  color: var(--acento);
+}
+
+.veredicto span {
+  color: var(--tinta-suave);
+}
+
+@media (max-width: 760px) {
+  .noticia {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas:
+      'foto'
+      'texto'
+      'regla'
+      'jugada';
+  }
+
+  .noticia[data-resuelta] {
+    grid-template-areas:
+      'foto'
+      'jugada'
+      'regla'
+      'texto';
+  }
+}
