@@ -1,7 +1,7 @@
 {
   "name": "efemeride-diaria",
   "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "generar": "node scripts/generar-evento-diario.js"
+    "generar": "node scripts/generar-evento-diario.js",
+    "candidatos": "node scripts/candidatos.js",
+    "publicar": "node scripts/publicar.js"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^6.0.1",
