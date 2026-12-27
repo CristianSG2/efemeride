@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "generar": "node scripts/generar-evento-diario.js",
     "candidatos": "node scripts/candidatos.js",
-    "publicar": "node scripts/publicar.js"
+    "publicar": "node scripts/publicar.js",
+    "buscar": "node scripts/buscar.js"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^6.0.1",

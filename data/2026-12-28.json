@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-28",
+  "curado": true,
+  "events": [
+    {
+      "id": "terremoto-1908",
+      "year": 1908,
+      "titular": "Mesina, reducida a escombros por un terremoto",
+      "textoPista": "Supervivientes abandonan con lo puesto una gran ciudad siciliana, arrasada por un terremoto que deja decenas de miles de muertos.",
+      "texto": "en la ciudad siciliana de Mesina (Italia), un gran terremoto causa unas 80 000 víctimas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Fugint_de_Messina_1.jpg/330px-Fugint_de_Messina_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Terremoto",
+      "popularityScore": 10427
+    },
+    {
+      "id": "salvador-dali-1988",
+      "year": 1988,
+      "titular": "Barcelona entrega su medalla de oro a Dalí",
+      "textoPista": "El Ayuntamiento de Barcelona premia al pintor de los bigotes imposibles, ya muy débil de salud. En la imagen, bastante antes, posa con su ocelote.",
+      "texto": "en Barcelona, el Ayuntamiento otorga la medalla de oro al pintor Salvador Dalí, cuya salud está muy debilitada.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Salvador_Dali_NYWTS.jpg/330px-Salvador_Dali_NYWTS.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+      "popularityScore": 18557
+    },
+    {
+      "id": "dundee-1879",
+      "year": 1879,
+      "titular": "El puente del Tay se hunde con un tren encima",
+      "textoPista": "El larguísimo puente ferroviario sobre el río Tay, cerca de Dundee, antes del desastre: acabará viniéndose abajo con un tren de pasajeros encima.",
+      "texto": "en el río Tay, cerca de Dundee (Escocia), mueren más de 200 personas al caerse un puente, cuando pasaba un tren de pasajeros.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Original_Tay_Bridge_from_north_before_collapse_%28user_restored_version%29.jpg/330px-Original_Tay_Bridge_from_north_before_collapse_%28user_restored_version%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Dundee",
+      "popularityScore": 511
+    },
+    {
+      "id": "hugo-chavez-2006",
+      "year": 2006,
+      "titular": "Chávez no renovará la licencia de Radio Caracas Televisión",
+      "textoPista": "El presidente venezolano anuncia en un acto militar que una de las televisiones más vistas del país perderá su licencia. En la foto, una marcha en su defensa.",
+      "texto": "en Venezuela, en un acto de salutación a la Fuerza Armada Nacional, el presidente Hugo Chávez anuncia que no renovará la concesión a la planta televisiva Radio Caracas Televisión.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/ProtestosRCTV.jpg/330px-ProtestosRCTV.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
+      "popularityScore": 15902
+    },
+    {
+      "id": "hermanos-lumiere-1895",
+      "year": 1895,
+      "titular": "Los Lumière estrenan su cinematógrafo en París",
+      "textoPista": "Un cartel anuncia el invento de dos hermanos franceses: por primera vez, el público paga en París por ver fotografías que se mueven.",
+      "texto": "en París (Francia), los hermanos Louis y Auguste Lumière ofrecen la primera exhibición pública de su cinematógrafo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Poster_Cinematographe_Lumiere.jpg/330px-Poster_Cinematographe_Lumiere.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Hermanos_Lumi%C3%A8re",
+      "popularityScore": 1376
+    }
+  ]
+}

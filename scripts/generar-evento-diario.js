@@ -20,7 +20,7 @@ import {
   slugificar,
 } from './lib/filtros.js'
 import { formatearFecha, leerArgumentos, rango } from './lib/fechas.js'
-import { enLotes, eventosDelDia, visitas } from './lib/wikimedia.js'
+import { eventosDelDia, visitas } from './lib/wikimedia.js'
 
 export { enmascararAnos }
 
@@ -82,9 +82,8 @@ async function generar(fecha) {
     throw new Error(`Solo hay ${candidatos.length} candidatos válidos para ${fechaISO}`)
   }
 
-  await enLotes(candidatos, 3, async (c) => {
-    c.popularityScore = await visitas(c.tituloPagina, fecha)
-  })
+  const porTitulo = await visitas(candidatos.map((c) => c.tituloPagina))
+  for (const c of candidatos) c.popularityScore = porTitulo.get(c.tituloPagina)
   candidatos.sort((a, b) => b.popularityScore - a.popularityScore)
 
   // Al azar dentro de los más vistos, para que no salgan siempre los mismos.

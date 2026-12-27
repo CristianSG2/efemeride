@@ -5,38 +5,20 @@
  *
  *   npm run candidatos -- 2027-01-01 --dias 7
  *
- * Deja curacion/candidatos/FECHA.json y las fotos en curacion/img/FECHA/.
+ * Deja curacion/candidatos/FECHA.json y las fotos en curacion/img/FECHA/. Los
+ * eventos que solo enlazan países o ciudades salen sin fotos: para esos se usa
+ * npm run buscar.
  */
-import { mkdir, writeFile } from 'node:fs/promises'
+import { mkdir } from 'node:fs/promises'
 import path from 'node:path'
-import { RAIZ, escribirJson, imagenesPublicadas, leerJson, leerUsados } from './lib/almacen.js'
-import { ANO_MINIMO, claveImagen, epoca, esImagenInutil, esLugar, slugificar } from './lib/filtros.js'
+import { escribirJson, imagenesPublicadas, leerJson, leerUsados } from './lib/almacen.js'
+import { ANO_MINIMO, epoca, esLugar, slugificar } from './lib/filtros.js'
 import { formatearFecha, leerArgumentos, rango } from './lib/fechas.js'
-import { enLotes, eventosDelDia, pedir, pedirJson, visitas } from './lib/wikimedia.js'
+import { CURACION, descargarFotos, fotosDelArticulo } from './lib/fotos.js'
+import { eventosDelDia, visitas } from './lib/wikimedia.js'
 
-const CURACION = path.join(RAIZ, 'curacion')
 const POR_EPOCA = 5
-const FOTOS_POR_CANDIDATO = 4
-
-const conAncho = (url, ancho) => url.replace(/\/((?:lang[a-z-]+-)?)\d+px-/, `/$1${ancho}px-`)
-
-/** Fotos del artículo del suceso, que suelen ser mejores que su miniatura. */
-async function fotosDelArticulo(titulo) {
-  try {
-    const lista = await pedirJson(
-      `https://es.wikipedia.org/api/rest_v1/page/media-list/${encodeURIComponent(titulo.replace(/ /g, '_'))}`,
-    )
-    return (lista.items ?? [])
-      .filter((item) => item.type === 'image' && item.showInGallery !== false && item.srcset?.length)
-      .map((item) => ({
-        url: new URL(item.srcset[0].src, 'https://es.wikipedia.org').href,
-        leyenda: item.caption?.text ?? '',
-      }))
-  } catch (error) {
-    if (error.status === 404) return []
-    throw error
-  }
-}
+const FOTOS_POR_CANDIDATO = 3
 
 async function preparar(fecha) {
   const fechaISO = formatearFecha(fecha)
@@ -55,7 +37,8 @@ async function preparar(fecha) {
   for (const evento of eventos) {
     if (evento.year < ANO_MINIMO || evento.year > anoActual || !evento.text) continue
     const paginas = (evento.pages ?? []).filter((p) => p.content_urls?.desktop?.page)
-    const principal = paginas.find((p) => !esLugar(p)) ?? paginas[0]
+    const concreta = paginas.find((p) => !esLugar(p))
+    const principal = concreta ?? paginas[0]
     if (!principal) continue
     const id = `${slugificar(principal.title)}-${evento.year}`
     if (usados.has(id) || candidatos.some((c) => c.id === id)) continue
@@ -65,48 +48,34 @@ async function preparar(fecha) {
       texto: evento.text,
       wikipediaUrl: principal.content_urls.desktop.page,
       titulo: principal.title,
-      paginas,
+      concreta,
+      otras: paginas.filter((p) => p !== concreta && !esLugar(p)),
+      fotos: [],
     })
   }
 
-  await enLotes(candidatos, 2, async (c) => {
-    c.popularityScore = await visitas(c.titulo, fecha)
-  })
+  const porTitulo = await visitas(candidatos.map((c) => c.titulo))
+  for (const c of candidatos) c.popularityScore = porTitulo.get(c.titulo)
   candidatos.sort((a, b) => b.popularityScore - a.popularityScore)
   const finalistas = [0, 1, 2, 3].flatMap((n) => candidatos.filter((c) => epoca(c.year) === n).slice(0, POR_EPOCA))
 
-  const carpeta = path.join(CURACION, 'img', fechaISO)
-  await mkdir(carpeta, { recursive: true })
-  await mkdir(path.dirname(destino), { recursive: true })
-
-  for (const [n, c] of finalistas.entries()) {
-    const deMiniatura = c.paginas
-      .filter((p) => p.thumbnail?.source && !esLugar(p))
-      .map((p) => ({ url: p.thumbnail.source, leyenda: p.title }))
-    const posibles = [...(await fotosDelArticulo(c.titulo)), ...deMiniatura]
-    const vistas = new Set()
-    c.fotos = []
-    for (const foto of posibles) {
-      const clave = claveImagen(foto.url)
-      if (vistas.has(clave) || fotosUsadas.has(clave) || esImagenInutil(foto.url, anoActual)) continue
-      vistas.add(clave)
-      const archivo = path.join(carpeta, `${n + 1}-${c.fotos.length + 1}.jpg`)
-      try {
-        const res = await pedir(conAncho(foto.url, 500))
-        await writeFile(archivo, Buffer.from(await res.arrayBuffer()))
-      } catch {
-        continue
-      }
-      c.fotos.push({ ...foto, archivo: path.relative(RAIZ, archivo) })
-      if (c.fotos.length === FOTOS_POR_CANDIDATO) break
+  for (const c of finalistas) {
+    if (c.concreta) {
+      const miniaturas = [c.concreta, ...c.otras]
+        .filter((p) => p.thumbnail?.source)
+        .map((p) => ({ url: p.thumbnail.source, leyenda: p.title }))
+      // La miniatura del artículo principal primero; después, las de dentro.
+      const posibles = [...miniaturas.slice(0, 1), ...(await fotosDelArticulo(c.titulo)), ...miniaturas.slice(1)]
+      await descargarFotos(c, posibles, fechaISO, fotosUsadas, FOTOS_POR_CANDIDATO)
     }
-    delete c.paginas
     delete c.titulo
+    delete c.concreta
+    delete c.otras
   }
 
-  const conFoto = finalistas.filter((c) => c.fotos.length > 0)
-  await escribirJson(destino, { date: fechaISO, candidatos: conFoto })
-  console.log(`${fechaISO}: ${conFoto.length} candidatos con foto`)
+  await mkdir(path.dirname(destino), { recursive: true })
+  await escribirJson(destino, { date: fechaISO, candidatos: finalistas })
+  console.log(`${fechaISO}: ${finalistas.length} candidatos`)
 }
 
 const { inicio, dias } = leerArgumentos(process.argv.slice(2))

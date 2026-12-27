@@ -7,13 +7,18 @@ Prepara packs curados de Efeméride Diaria. Argumentos: $ARGUMENTS (sin
 argumentos, los 7 días siguientes al último pack curado, nunca hoy ni antes).
 
 1. `npm run candidatos -- FECHA --dias N`. Si Wikimedia responde 429, el script
-   ya espera y reintenta: no lo paralelices.
+   ya espera y reintenta: no lo paralelices. Lánzalo mejor desde un equipo
+   propio: desde servidores compartidos el límite salta mucho antes.
 2. Para cada fecha lee `curacion/candidatos/FECHA.json` y **mira las fotos** de
    `curacion/img/FECHA/` antes de elegir.
-3. Escribe `curacion/seleccion/FECHA.json` con 5 noticias:
+3. No te conformes con las fotos que vengan. Para los sucesos buenos con fotos
+   flojas o sin fotos, busca la del suceso en Commons, en el idioma que mejor
+   lo nombre: `npm run buscar -- FECHA ID "Tay Bridge disaster"`. Mira lo que
+   baje: el buscador devuelve cosas que no tienen nada que ver.
+4. Escribe `curacion/seleccion/FECHA.json` con 5 noticias:
    `{ "events": [ { "id": "...", "foto": 1, "titular": "...", "pista": "..." } ] }`
-4. `npm run publicar -- FECHA --dias N` y corrige lo que rechace.
-5. Enséñame las pistas y titulares antes de commitear.
+5. `npm run publicar -- FECHA --dias N` y corrige lo que rechace.
+6. Enséñame las pistas y titulares antes de commitear.
 
 ## Cómo elegir
 
@@ -22,6 +27,9 @@ argumentos, los 7 días siguientes al último pack curado, nunca hoy ni antes).
   Fuera postales de ciudades, retratos de estudio sin contexto, edificios
   actuales, placas, monumentos conmemorativos y cualquier cosa con la fecha
   escrita a la vista.
+- **Amplía cada foto elegida** (la versión de 960px) antes de darla por buena:
+  muchas copias antiguas llevan el año escrito en una esquina o al pie, y en
+  miniatura no se ve.
 - Sucesos que una pareja española pueda reconocer o deducir hablando. Varía
   temas (no todo guerras ni fútbol) y épocas: como mucho dos del mismo periodo.
 - Si un día no da para 5 buenas, baja la exigencia en popularidad antes que en
