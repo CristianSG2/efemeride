@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-08",
+  "curado": true,
+  "events": [
+    {
+      "id": "herman-hollerith-1889",
+      "year": 1889,
+      "titular": "Patentan la máquina de tarjetas perforadas",
+      "textoPista": "Un ingeniero quiere acabar con el recuento a mano del censo. Su empresa acabará formando parte de IBM.",
+      "texto": "Herman Hollerith patenta la máquina que cuenta datos con tarjetas perforadas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/HollerithMachine.CHM.jpg/330px-HollerithMachine.CHM.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Herman_Hollerith",
+      "popularityScore": 0
+    },
+    {
+      "id": "catorce-puntos-1918",
+      "year": 1918,
+      "titular": "Wilson presenta sus Catorce Puntos",
+      "textoPista": "Con Europa todavía en las trincheras, el presidente estadounidense propone al Congreso un plan de paz y una asociación de naciones.",
+      "texto": "el presidente Woodrow Wilson expone sus Catorce Puntos para la paz.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/CONGRESS%2C_U.S._OPENING_MESSAGE%2C_63RD_CONGRESS.jpg/330px-CONGRESS%2C_U.S._OPENING_MESSAGE%2C_63RD_CONGRESS.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Catorce_Puntos",
+      "popularityScore": 0
+    },
+    {
+      "id": "elvis-presley-1935",
+      "year": 1935,
+      "titular": "Nace Elvis Presley",
+      "textoPista": "En una casita de Tupelo, Misisipi, viene al mundo un niño cuyo hermano gemelo nace muerto. Acabarán llamándolo el Rey.",
+      "texto": "en Tupelo (Misisipi) nace Elvis Presley.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Elvis-nixon.jpg/330px-Elvis-nixon.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Elvis_Presley",
+      "popularityScore": 0
+    },
+    {
+      "id": "charles-de-gaulle-1959",
+      "year": 1959,
+      "titular": "De Gaulle estrena la Quinta República",
+      "textoPista": "El general que lideró la Francia Libre vuelve al poder con una constitución a su medida y toma posesión en el Elíseo.",
+      "texto": "Charles de Gaulle toma posesión como primer presidente de la Quinta República francesa.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Charles_de_Gaulle_con_Arturo_Frondizi.jpg/330px-Charles_de_Gaulle_con_Arturo_Frondizi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Charles_de_Gaulle",
+      "popularityScore": 0
+    },
+    {
+      "id": "zhou-enlai-1976",
+      "year": 1976,
+      "titular": "Muere Zhou Enlai",
+      "textoPista": "Fue la cara diplomática de la China comunista desde su fundación. El duelo popular acabará en protestas en Tiananmén meses después.",
+      "texto": "muere Zhou Enlai, primer ministro de China desde la fundación de la República Popular.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/President_Richard_Nixon_and_Premier_Chou_En-Lai_Shake_Hands_at_the_Nixons%27_Arrival_in_Peking%2C_China_-_DPLA_-_315dbcc0e8b46e1bc678fde12bef9eb8.jpg/330px-President_Richard_Nixon_and_Premier_Chou_En-Lai_Shake_Hands_at_the_Nixons%27_Arrival_in_Peking%2C_China_-_DPLA_-_315dbcc0e8b46e1bc678fde12bef9eb8.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Zhou_Enlai",
+      "popularityScore": 0
+    }
+  ]
+}

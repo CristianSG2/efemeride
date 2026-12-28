@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-27",
+  "curado": true,
+  "events": [
+    {
+      "id": "bombilla-1880",
+      "year": 1880,
+      "titular": "Edison patenta su bombilla",
+      "textoPista": "No fue el primero en hacer luz con electricidad, pero sí en lograr un filamento que durase lo suficiente para venderlo.",
+      "texto": "Thomas Alva Edison obtiene la patente de su lámpara incandescente.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Carbonfilament.jpg/330px-Carbonfilament.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bombilla",
+      "popularityScore": 0
+    },
+    {
+      "id": "campo-de-concentracion-de-auschwitz-1945",
+      "year": 1945,
+      "titular": "Liberan el campo de Auschwitz",
+      "textoPista": "Los soldados soviéticos encuentran a unos miles de supervivientes en el lugar donde fueron asesinadas más de un millón de personas.",
+      "texto": "el Ejército Rojo libera el campo de exterminio de Auschwitz.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Child_survivors_of_Auschwitz.jpeg/330px-Child_survivors_of_Auschwitz.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Campo_de_concentraci%C3%B3n_de_Auschwitz",
+      "popularityScore": 0
+    },
+    {
+      "id": "apolo-1-1967",
+      "year": 1967,
+      "titular": "Un incendio mata a la tripulación del Apolo 1",
+      "textoPista": "Tres astronautas quedan atrapados en la cápsula durante un ensayo en tierra, antes incluso de despegar.",
+      "texto": "un incendio en la cápsula del Apolo 1 mata a tres astronautas durante un ensayo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Apollo1-Crew_01.jpg/330px-Apollo1-Crew_01.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Apolo_1",
+      "popularityScore": 0
+    },
+    {
+      "id": "acuerdos-de-paz-de-paris-1973",
+      "year": 1973,
+      "titular": "Firman en París la salida de Vietnam",
+      "textoPista": "Estados Unidos acuerda retirar sus tropas tras años de guerra y protestas. La paz entre vietnamitas no llegará todavía.",
+      "texto": "se firman en París los acuerdos para poner fin a la intervención estadounidense en Vietnam.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vietnam_peace_agreement_signing.jpg/330px-Vietnam_peace_agreement_signing.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Acuerdos_de_paz_de_Par%C3%ADs",
+      "popularityScore": 0
+    },
+    {
+      "id": "giuseppe-verdi-1901",
+      "year": 1901,
+      "titular": "Muere Giuseppe Verdi",
+      "textoPista": "El autor de Aida y La traviata fallece en un hotel de Milán. Miles de personas acompañarán el cortejo cantando.",
+      "texto": "muere en Milán el compositor Giuseppe Verdi.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/GiuseppeVerdi.jpg/330px-GiuseppeVerdi.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Giuseppe_Verdi",
+      "popularityScore": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-12",
+  "curado": true,
+  "events": [
+    {
+      "id": "ford-999-1904",
+      "year": 1904,
+      "titular": "Henry Ford bate un récord de velocidad sobre hielo",
+      "textoPista": "Antes de fabricar coches para las masas, se juega el tipo en un lago helado con un bólido sin carrocería.",
+      "texto": "Henry Ford bate el récord mundial de velocidad en tierra conduciendo sobre un lago helado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BarneyOldfieldHenryFord.jpg/330px-BarneyOldfieldHenryFord.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ford_999",
+      "popularityScore": 0
+    },
+    {
+      "id": "led-zeppelin-album-1969",
+      "year": 1969,
+      "titular": "Sale el primer disco de Led Zeppelin",
+      "textoPista": "Cuatro músicos británicos graban en poco más de un día y medio un álbum que suena más fuerte que casi todo lo conocido.",
+      "texto": "sale a la venta el primer disco de Led Zeppelin.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Led_Zeppelin_-_Plant_and_Bonham.jpg/330px-Led_Zeppelin_-_Plant_and_Bonham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Led_Zeppelin_(%C3%A1lbum)",
+      "popularityScore": 0
+    },
+    {
+      "id": "agatha-christie-1976",
+      "year": 1976,
+      "titular": "Muere Agatha Christie",
+      "textoPista": "La creadora de Poirot y Miss Marple deja decenas de novelas y un récord de ventas al alcance de muy pocos.",
+      "texto": "muere la escritora Agatha Christie.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/330px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Agatha_Christie",
+      "popularityScore": 0
+    },
+    {
+      "id": "terremoto-de-haiti-de-2010-2010",
+      "year": 2010,
+      "titular": "Un terremoto devasta Haití",
+      "textoPista": "Bastan unos segundos para reducir a escombros buena parte de Puerto Príncipe. La ayuda internacional tarda en poder entrar.",
+      "texto": "un terremoto devasta Puerto Príncipe y causa más de cien mil muertos en Haití.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/EscombrosBelAir5.jpg/330px-EscombrosBelAir5.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Terremoto_de_Hait%C3%AD_de_2010",
+      "popularityScore": 0
+    },
+    {
+      "id": "deep-impact-sonda-espacial-2005",
+      "year": 2005,
+      "titular": "Despega una sonda para chocar con un cometa",
+      "textoPista": "La NASA lanza una nave con un proyectil a bordo. El plan es abrir un cráter y ver de qué está hecho por dentro.",
+      "texto": "despega la sonda Deep Impact, construida para estrellar un proyectil contra un cometa.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Deep_Impact_HRI.jpeg/330px-Deep_Impact_HRI.jpeg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Deep_Impact_(sonda_espacial)",
+      "popularityScore": 0
+    }
+  ]
+}

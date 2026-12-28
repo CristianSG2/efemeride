@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-15",
+  "curado": true,
+  "events": [
+    {
+      "id": "james-naismith-1892",
+      "year": 1892,
+      "titular": "Publican las reglas del baloncesto",
+      "textoPista": "Un profesor de gimnasia necesitaba un deporte de interior para el invierno. Colgó dos cestas de melocotones y redactó trece normas.",
+      "texto": "James Naismith publica las reglas de un juego nuevo: el baloncesto.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dr._James_Naismith.jpg/330px-Dr._James_Naismith.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/James_Naismith",
+      "popularityScore": 0
+    },
+    {
+      "id": "rosa-luxemburgo-1919",
+      "year": 1919,
+      "titular": "Asesinan a Rosa Luxemburgo",
+      "textoPista": "La revolucionaria alemana es detenida en Berlín tras un levantamiento fallido. Su cuerpo aparecerá en un canal meses después.",
+      "texto": "los revolucionarios Rosa Luxemburgo y Karl Liebknecht son asesinados en Berlín.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/RLuxemburgCpWz.jpg/330px-RLuxemburgCpWz.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Rosa_Luxemburgo",
+      "popularityScore": 0
+    },
+    {
+      "id": "martin-luther-king-1929",
+      "year": 1929,
+      "titular": "Nace Martin Luther King",
+      "textoPista": "En Atlanta, en la familia de un pastor bautista, nace el niño que un día contará que tiene un sueño.",
+      "texto": "en Atlanta nace Martin Luther King.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/MartinLutherKingMalcolmX.jpg/330px-MartinLutherKingMalcolmX.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Martin_Luther_King",
+      "popularityScore": 0
+    },
+    {
+      "id": "wikipedia-2001",
+      "year": 2001,
+      "titular": "Nace Wikipedia",
+      "textoPista": "Una enciclopedia que cualquiera puede editar. Los expertos apuestan a que no funcionará.",
+      "texto": "se pone en marcha Wikipedia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Pedia-mac-1.jpg/330px-Pedia-mac-1.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Wikipedia",
+      "popularityScore": 0
+    },
+    {
+      "id": "vuelo-1549-de-us-airways-2009",
+      "year": 2009,
+      "titular": "Un avión ameriza en el río Hudson",
+      "textoPista": "Una bandada de gansos para los dos motores nada más despegar de Nueva York. El comandante posa el aparato en el agua y todos sobreviven.",
+      "texto": "el comandante Sullenberger ameriza un avión en el río Hudson y todos sobreviven.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_1%29.jpg/330px-US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_1%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Vuelo_1549_de_US_Airways",
+      "popularityScore": 0
+    }
+  ]
+}

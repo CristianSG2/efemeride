@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-07",
+  "curado": true,
+  "events": [
+    {
+      "id": "fred-ott-s-sneeze-1894",
+      "year": 1894,
+      "titular": "Un estornudo pasa a la historia del cine",
+      "textoPista": "En el laboratorio de Edison, un empleado aspira rapé delante de una cámara experimental. Son apenas unos segundos de película.",
+      "texto": "en los estudios de Edison se filma el estornudo de Fred Ott, una de las primeras películas de la historia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fredd_Ott%27s_Sneeze.jpg/330px-Fredd_Ott%27s_Sneeze.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Fred_Ott's_Sneeze",
+      "popularityScore": 0
+    },
+    {
+      "id": "torre-de-pisa-1990",
+      "year": 1990,
+      "titular": "Cierran al público la torre de Pisa",
+      "textoPista": "La inclinación ya es tan peligrosa que las autoridades italianas prohíben subir. Harán falta años de obras para enderezarla un poco.",
+      "texto": "la torre inclinada de Pisa se cierra al público por el riesgo de derrumbe.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/330px-Italy_-_Pisa_-_Leaning_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Torre_de_Pisa",
+      "popularityScore": 0
+    },
+    {
+      "id": "bomba-atomica-1953",
+      "year": 1953,
+      "titular": "Truman anuncia la bomba de hidrógeno",
+      "textoPista": "El presidente confirma en su mensaje al Congreso un arma muchísimo más potente que las lanzadas sobre Japón. La carrera armamentística sube de nivel.",
+      "texto": "Harry Truman anuncia que Estados Unidos ha desarrollado la bomba de hidrógeno.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/IvyMike2.jpg/330px-IvyMike2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Bomba_at%C3%B3mica",
+      "popularityScore": 0
+    },
+    {
+      "id": "hirohito-1989",
+      "year": 1989,
+      "titular": "Muere el emperador Hirohito",
+      "textoPista": "Reinó durante la guerra, la derrota y el milagro económico de Japón. Con su muerte termina la era Showa.",
+      "texto": "muere el emperador japonés Hirohito y le sucede su hijo Akihito.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nixon-Hirohito.jpg/330px-Nixon-Hirohito.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Hirohito",
+      "popularityScore": 0
+    },
+    {
+      "id": "atentado-contra-charlie-hebdo-2015",
+      "year": 2015,
+      "titular": "Atentado contra la revista Charlie Hebdo",
+      "textoPista": "Dos hombres armados irrumpen en la redacción del semanario satírico parisino. En pocas horas, medio mundo repite el mismo lema de solidaridad.",
+      "texto": "dos yihadistas asesinan a doce personas en la redacción del semanario Charlie Hebdo, en París.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Place_Stan_Charlie.jpg/330px-Place_Stan_Charlie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Atentado_contra_Charlie_Hebdo",
+      "popularityScore": 0
+    }
+  ]
+}

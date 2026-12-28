@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-11",
+  "curado": true,
+  "events": [
+    {
+      "id": "guerra-anglo-zulu-1879",
+      "year": 1879,
+      "titular": "Tropas británicas invaden el reino zulú",
+      "textoPista": "Los casacas rojas cruzan el río convencidos de que será un paseo. A los pocos días sufrirán una derrota humillante.",
+      "texto": "las tropas británicas invaden el reino zulú.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_burning_of_Ulundi.jpg/330px-The_burning_of_Ulundi.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guerra_anglo-zul%C3%BA",
+      "popularityScore": 0
+    },
+    {
+      "id": "ocupacion-del-ruhr-1923",
+      "year": 1923,
+      "titular": "Francia ocupa la cuenca del Ruhr",
+      "textoPista": "Alemania se retrasa en las reparaciones y París manda soldados a su corazón industrial. La respuesta será una huelga y una inflación desbocada.",
+      "texto": "tropas de Francia y Bélgica ocupan la cuenca del Ruhr ante los impagos alemanes.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bundesarchiv_Bild_183-R09876%2C_Ruhrbesetzung.jpg/330px-Bundesarchiv_Bild_183-R09876%2C_Ruhrbesetzung.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_del_Ruhr",
+      "popularityScore": 0
+    },
+    {
+      "id": "amelia-earhart-1935",
+      "year": 1935,
+      "titular": "Amelia Earhart vuela de Hawái a California",
+      "textoPista": "Despega sola sobre miles de kilómetros de océano, un trayecto que ya había costado varias vidas.",
+      "texto": "Amelia Earhart despega de Hawái para cruzar en solitario hasta California.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amelia_Earhart_LOC_hec.40747.jpg/330px-Amelia_Earhart_LOC_hec.40747.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Amelia_Earhart",
+      "popularityScore": 0
+    },
+    {
+      "id": "centro-de-detencion-de-guantanamo-2002",
+      "year": 2002,
+      "titular": "Llegan los primeros presos a Guantánamo",
+      "textoPista": "Vestidos de naranja, encapuchados y encadenados, los prisioneros de la guerra contra el terrorismo aterrizan en una base en Cuba.",
+      "texto": "llegan los primeros prisioneros a la base de Guantánamo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Camp_x-ray_detainees.jpg/330px-Camp_x-ray_detainees.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Centro_de_detenci%C3%B3n_de_Guant%C3%A1namo",
+      "popularityScore": 0
+    },
+    {
+      "id": "j-k-rowling-2007",
+      "year": 2007,
+      "titular": "Rowling termina el último Harry Potter",
+      "textoPista": "Encerrada en la habitación de un hotel de Edimburgo, la autora pone punto final a la saga y lo deja escrito en un busto de mármol.",
+      "texto": "J. K. Rowling termina de escribir el último libro de Harry Potter en un hotel de Edimburgo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/J._K._Rowling_reading.jpg/330px-J._K._Rowling_reading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/J._K._Rowling",
+      "popularityScore": 0
+    }
+  ]
+}

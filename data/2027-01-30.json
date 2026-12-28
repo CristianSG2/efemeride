@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-30",
+  "curado": true,
+  "events": [
+    {
+      "id": "uss-monitor-1862",
+      "year": 1862,
+      "titular": "Botan el acorazado USS Monitor",
+      "textoPista": "Casi todo el casco va bajo el agua y arriba solo asoma una torre giratoria blindada. En plena Guerra de Secesión cambiará la guerra naval.",
+      "texto": "se bota en Brooklyn el USS Monitor, un acorazado revolucionario.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/USSMonitor.jpg/330px-USSMonitor.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/USS_Monitor",
+      "popularityScore": 0
+    },
+    {
+      "id": "adolf-hitler-1933",
+      "year": 1933,
+      "titular": "Hitler es nombrado canciller de Alemania",
+      "textoPista": "Quienes lo aúpan creen que podrán controlarlo. Esa noche, las antorchas desfilan por Berlín.",
+      "texto": "Adolf Hitler es nombrado canciller de Alemania.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bundesarchiv_Bild_102-04062A%2C_N%C3%BCrnberg%2C_Reichsparteitag%2C_SA-_und_SS-Appell.jpg/330px-Bundesarchiv_Bild_102-04062A%2C_N%C3%BCrnberg%2C_Reichsparteitag%2C_SA-_und_SS-Appell.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Adolf_Hitler",
+      "popularityScore": 0
+    },
+    {
+      "id": "mahatma-gandhi-1948",
+      "year": 1948,
+      "titular": "Asesinan a Gandhi",
+      "textoPista": "Un extremista hindú le dispara cuando se dirige a rezar en Nueva Delhi, pocos meses después de la independencia.",
+      "texto": "Mahatma Gandhi es asesinado en Nueva Delhi.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Gandhi_Nehru_Indira.jpg/330px-Gandhi_Nehru_Indira.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Mahatma_Gandhi",
+      "popularityScore": 0
+    },
+    {
+      "id": "felipe-vi-de-espana-1968",
+      "year": 1968,
+      "titular": "Nace Felipe de Borbón",
+      "textoPista": "En una clínica de Madrid nace el tercer hijo, y primer varón, de Juan Carlos y Sofía.",
+      "texto": "en Madrid nace Felipe de Borbón.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/De_proclamatie_en_be%C3%ABdiging_van_Prins_Juan_Carlos_tot_Koning_van_Spanje_tijdens_%2C_Bestanddeelnr_254-9764.jpg/330px-De_proclamatie_en_be%C3%ABdiging_van_Prins_Juan_Carlos_tot_Koning_van_Spanje_tijdens_%2C_Bestanddeelnr_254-9764.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Felipe_VI_de_Espa%C3%B1a",
+      "popularityScore": 0
+    },
+    {
+      "id": "elecciones-parlamentarias-de-irak-de-enero-de-2005-2005",
+      "year": 2005,
+      "titular": "Los iraquíes votan con el dedo morado",
+      "textoPista": "Primeras elecciones tras la caída de Sadam, entre atentados y con la tinta como prueba de haber votado.",
+      "texto": "los iraquíes votan en las primeras elecciones tras la caída de Sadam Husein.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Iraqi_voters_inked_fingers.jpg/330px-Iraqi_voters_inked_fingers.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Irak_de_enero_de_2005",
+      "popularityScore": 0
+    }
+  ]
+}

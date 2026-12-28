@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-09",
+  "curado": true,
+  "events": [
+    {
+      "id": "napoleon-iii-1873",
+      "year": 1873,
+      "titular": "Muere en el exilio Napoleón III",
+      "textoPista": "El sobrino de Bonaparte perdió el trono tras ser capturado por los prusianos. Pasa sus últimos días en una casa de campo inglesa.",
+      "texto": "muere exiliado en Inglaterra Napoleón III, último emperador de los franceses.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Emperor_Napol%C3%A9on_III_and_his_family.jpg/330px-Emperor_Napol%C3%A9on_III_and_his_family.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Napole%C3%B3n_III",
+      "popularityScore": 0
+    },
+    {
+      "id": "ernest-shackleton-1909",
+      "year": 1909,
+      "titular": "Récord hacia el polo Sur y media vuelta",
+      "textoPista": "Sin apenas comida, la expedición planta su bandera más cerca del polo que nadie hasta entonces y decide regresar para sobrevivir.",
+      "texto": "la expedición de Ernest Shackleton alcanza el punto más al sur pisado hasta entonces y da la vuelta.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/ATLNZ_11714.jpeg/330px-ATLNZ_11714.jpeg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ernest_Shackleton",
+      "popularityScore": 0
+    },
+    {
+      "id": "autogiro-1923",
+      "year": 1923,
+      "titular": "El autogiro consigue volar",
+      "textoPista": "Un ingeniero murciano logra por fin que su aparato de alas giratorias despegue sin volcar. Es el antepasado directo del helicóptero.",
+      "texto": "el autogiro del español Juan de la Cierva consigue volar de forma controlada.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Bundesarchiv_Bild_102-06153%2C_Berlin-Tempelhof%2C_Tragschrauber_Cierva_C.6.jpg/330px-Bundesarchiv_Bild_102-06153%2C_Berlin-Tempelhof%2C_Tragschrauber_Cierva_C.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Autogiro",
+      "popularityScore": 0
+    },
+    {
+      "id": "rms-queen-elizabeth-1972",
+      "year": 1972,
+      "titular": "Arde el Queen Elizabeth en Hong Kong",
+      "textoPista": "El que fue el mayor transatlántico del mundo iba a convertirse en universidad flotante. Las llamas lo dejan tumbado en mitad del puerto.",
+      "texto": "el antiguo transatlántico Queen Elizabeth arde y vuelca en el puerto de Hong Kong.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wreck_of_Seawise_University_%28Cleaned%29.jpg/330px-Wreck_of_Seawise_University_%28Cleaned%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/RMS_Queen_Elizabeth",
+      "popularityScore": 0
+    },
+    {
+      "id": "iphone-1-generacion-2007",
+      "year": 2007,
+      "titular": "Steve Jobs presenta el primer iPhone",
+      "textoPista": "Un teléfono, un reproductor de música y un navegador en un solo aparato, sin teclado. Más de un rival se ríe.",
+      "texto": "Steve Jobs presenta el primer iPhone.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IPhone_at_Macworld_%28rear_view%29.jpg/330px-IPhone_at_Macworld_%28rear_view%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/IPhone_(1.%C2%AA_generaci%C3%B3n)",
+      "popularityScore": 0
+    }
+  ]
+}

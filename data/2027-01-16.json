@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-16",
+  "curado": true,
+  "events": [
+    {
+      "id": "douglas-mawson-1909",
+      "year": 1909,
+      "titular": "Alcanzan el polo sur magnético",
+      "textoPista": "Tres hombres de la expedición de Shackleton izan la bandera británica en un punto que solo señalan sus brújulas.",
+      "texto": "una partida de la expedición de Shackleton alcanza el polo sur magnético.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Shackleton_nimrod_53.jpg/330px-Shackleton_nimrod_53.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Douglas_Mawson",
+      "popularityScore": 0
+    },
+    {
+      "id": "benny-goodman-1938",
+      "year": 1938,
+      "titular": "El swing conquista el Carnegie Hall",
+      "textoPista": "El templo de la música clásica de Nueva York abre sus puertas a una orquesta de baile. Hay quien lo considera el día en que el jazz se hizo respetable.",
+      "texto": "Benny Goodman lleva el swing al Carnegie Hall de Nueva York.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Benny_Goodman_with_Sid_Catlett_%28William_P._Gottlieb%29.jpg/330px-Benny_Goodman_with_Sid_Catlett_%28William_P._Gottlieb%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Benny_Goodman",
+      "popularityScore": 0
+    },
+    {
+      "id": "revolucion-irani-1979",
+      "year": 1979,
+      "titular": "El sah abandona Irán",
+      "textoPista": "Las calles llevan meses en llamas. El monarca sube a un avión alegando unas vacaciones de las que no volverá.",
+      "texto": "el sah de Irán abandona el país, empujado por la revolución.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mass_demonstration_in_Iran%2C_date_unknown.jpg/330px-Mass_demonstration_in_Iran%2C_date_unknown.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_iran%C3%AD",
+      "popularityScore": 0
+    },
+    {
+      "id": "sts-107-2003",
+      "year": 2003,
+      "titular": "Despega el Columbia en su última misión",
+      "textoPista": "Siete tripulantes parten a dos semanas de experimentos. Un trozo de espuma ha golpeado el ala durante el lanzamiento.",
+      "texto": "despega el transbordador Columbia en la que será su última misión.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Crew_of_STS-107%2C_official_photo.jpg/330px-Crew_of_STS-107%2C_official_photo.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/STS-107",
+      "popularityScore": 0
+    },
+    {
+      "id": "muamar-el-gadafi-1970",
+      "year": 1970,
+      "titular": "Gadafi asume el gobierno de Libia",
+      "textoPista": "El joven coronel que derrocó al rey meses antes suma ahora el cargo de primer ministro.",
+      "texto": "Muamar el Gadafi se convierte en primer ministro de Libia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Moamer_el_Gadafi_%28cropped%29.jpg/330px-Moamer_el_Gadafi_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Muamar_el_Gadafi",
+      "popularityScore": 0
+    }
+  ]
+}

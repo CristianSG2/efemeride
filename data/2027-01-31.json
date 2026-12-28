@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-31",
+  "curado": true,
+  "events": [
+    {
+      "id": "great-eastern-1858",
+      "year": 1858,
+      "titular": "Botan el Great Eastern, el barco gigante",
+      "textoPista": "Su ingeniero posa ante las enormes cadenas de la botadura. Tardan casi tres meses en empujar el casco al Támesis.",
+      "texto": "en el Támesis se bota por fin el Great Eastern, el mayor barco del mundo en su época.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg/330px-Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Great_Eastern",
+      "popularityScore": 0
+    },
+    {
+      "id": "batalla-de-toba-fushimi-1868",
+      "year": 1868,
+      "titular": "Las tropas del emperador derrotan al sogún",
+      "textoPista": "Cañones y fusiles modernos contra el viejo orden, a las puertas de Kioto. Es el principio del fin para el gobierno de los samuráis en Japón.",
+      "texto": "en Japón, las tropas imperiales ganan la batalla de Toba-Fushimi a las fuerzas del sogún.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/SatsumaBattery%E6%9D%B1%E5%BE%81%E8%BB%8D%E7%B5%B5%E5%B7%BB.jpg/330px-SatsumaBattery%E6%9D%B1%E5%BE%81%E8%BB%8D%E7%B5%B5%E5%B7%BB.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Batalla_de_Toba-Fushimi",
+      "popularityScore": 0
+    },
+    {
+      "id": "batalla-de-stalingrado-1943",
+      "year": 1943,
+      "titular": "Paulus se rinde en Stalingrado",
+      "textoPista": "Recién ascendido a mariscal para que no se entregue, lo hace igualmente en un sótano de la ciudad en ruinas.",
+      "texto": "el mariscal Paulus se rinde en Stalingrado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bundesarchiv_Bild_183-F0316-0204-005%2C_Russland%2C_Paulus_in_Kriegsgefangenschaft.jpg/330px-Bundesarchiv_Bild_183-F0316-0204-005%2C_Russland%2C_Paulus_in_Kriegsgefangenschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Batalla_de_Stalingrado",
+      "popularityScore": 0
+    },
+    {
+      "id": "explorer-1-1958",
+      "year": 1958,
+      "titular": "Estados Unidos lanza su primer satélite",
+      "textoPista": "Va por detrás de los soviéticos, pero su pequeño cohete lleva un detector que descubre cinturones de radiación alrededor de la Tierra.",
+      "texto": "Estados Unidos lanza el Explorer 1, su primer satélite.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Van_Allen_Explorer_1.jpg/330px-Van_Allen_Explorer_1.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Explorer_1",
+      "popularityScore": 0
+    },
+    {
+      "id": "ham-chimpance-1961",
+      "year": 1961,
+      "titular": "El chimpancé Ham vuela al espacio",
+      "textoPista": "Antes de enviar a una persona, la NASA prueba con un pasajero que acciona palancas a cambio de bolitas de plátano. Vuelve sano.",
+      "texto": "el chimpancé Ham viaja al espacio y regresa vivo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ham_the_chimp_%28cropped%29.jpg/330px-Ham_the_chimp_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ham_(chimpanc%C3%A9)",
+      "popularityScore": 0
+    }
+  ]
+}

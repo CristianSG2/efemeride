@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-22",
+  "curado": true,
+  "events": [
+    {
+      "id": "victoria-del-reino-unido-1901",
+      "year": 1901,
+      "titular": "Muere la reina Victoria",
+      "textoPista": "Llevaba tanto tiempo en el trono que la mayoría de sus súbditos no había conocido otra cosa. Sus nietos reinan por media Europa.",
+      "texto": "muere la reina Victoria del Reino Unido.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Queen_Victoria%27s_funeral_procession.jpg/330px-Queen_Victoria%27s_funeral_procession.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Victoria_del_Reino_Unido",
+      "popularityScore": 0
+    },
+    {
+      "id": "domingo-sangriento-1905-1905",
+      "year": 1905,
+      "titular": "Domingo Sangriento en San Petersburgo",
+      "textoPista": "Miles de obreros marchan hacia el palacio con una petición para el zar. La respuesta son descargas de fusil.",
+      "texto": "las tropas del zar disparan contra una manifestación pacífica en San Petersburgo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Vladimirov-krocvavoe-voskr.jpg/330px-Vladimirov-krocvavoe-voskr.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Domingo_Sangriento_(1905)",
+      "popularityScore": 0
+    },
+    {
+      "id": "tratado-del-eliseo-1963",
+      "year": 1963,
+      "titular": "Francia y Alemania sellan su amistad",
+      "textoPista": "De Gaulle y Adenauer firman en París un tratado entre dos países que se habían desangrado tres veces en menos de cien años.",
+      "texto": "De Gaulle y Adenauer firman el tratado de amistad franco-alemán.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bundesarchiv_B_145_Bild-P106816%2C_Paris%2C_Unterzeichnung_Elys%C3%A9e-Vertrag.jpg/330px-Bundesarchiv_B_145_Bild-P106816%2C_Paris%2C_Unterzeichnung_Elys%C3%A9e-Vertrag.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Tratado_del_El%C3%ADseo",
+      "popularityScore": 0
+    },
+    {
+      "id": "boeing-747-1970",
+      "year": 1970,
+      "titular": "El Jumbo estrena vuelos comerciales",
+      "textoPista": "Un gigante con joroba despega de Nueva York hacia Londres y abarata volar para millones de personas.",
+      "texto": "el Boeing 747 Jumbo realiza su primer vuelo comercial.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pan_Am_Boeing_747-121_N732PA_Bidini.jpg/330px-Pan_Am_Boeing_747-121_N732PA_Bidini.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Boeing_747",
+      "popularityScore": 0
+    },
+    {
+      "id": "evo-morales-2006",
+      "year": 2006,
+      "titular": "Evo Morales llega a la presidencia",
+      "textoPista": "El antiguo dirigente cocalero toma posesión como primer presidente indígena de Bolivia.",
+      "texto": "Evo Morales toma posesión como primer presidente indígena de Bolivia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bolivia_evo-morales_government_Joel_Alvarez.jpg/330px-Bolivia_evo-morales_government_Joel_Alvarez.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Evo_Morales",
+      "popularityScore": 0
+    }
+  ]
+}

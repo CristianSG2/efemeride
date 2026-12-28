@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-05",
+  "curado": true,
+  "events": [
+    {
+      "id": "caso-dreyfus-1895",
+      "year": 1895,
+      "titular": "Degradan en público al capitán Dreyfus",
+      "textoPista": "En el patio de la Escuela Militar de París le arrancan los galones y le parten el sable. Él grita que es inocente, y el caso dividirá a Francia.",
+      "texto": "en París, el capitán Alfred Dreyfus es degradado públicamente tras ser condenado por una traición que no cometió.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Degradation_alfred_dreyfus.jpg/330px-Degradation_alfred_dreyfus.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Caso_Dreyfus",
+      "popularityScore": 0
+    },
+    {
+      "id": "puente-golden-gate-1933",
+      "year": 1933,
+      "titular": "Arrancan las obras del puente Golden Gate",
+      "textoPista": "Muchos ingenieros decían que era imposible: corrientes fortísimas, niebla constante y un océano al lado. San Francisco decide intentarlo de todos modos.",
+      "texto": "en San Francisco comienzan las obras del puente Golden Gate.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Martin_130_Clipper_%284589907197%29.jpg/330px-Martin_130_Clipper_%284589907197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Puente_Golden_Gate",
+      "popularityScore": 0
+    },
+    {
+      "id": "ford-t-1914",
+      "year": 1914,
+      "titular": "Ford duplica el sueldo de sus obreros",
+      "textoPista": "El fabricante del coche más popular del momento anuncia cinco dólares al día. La cadena de montaje era tan dura que la plantilla se le marchaba en masa.",
+      "texto": "Henry Ford anuncia que pagará cinco dólares al día a sus obreros, más del doble de lo habitual.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AssemblyLine.jpg/330px-AssemblyLine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ford_T",
+      "popularityScore": 0
+    },
+    {
+      "id": "primavera-de-praga-1968",
+      "year": 1968,
+      "titular": "Dubček toma las riendas en Checoslovaquia",
+      "textoPista": "El nuevo líder comunista promete un socialismo con rostro humano. La ilusión de apertura durará hasta que lleguen los tanques en verano.",
+      "texto": "Alexander Dubček es elegido líder del Partido Comunista de Checoslovaquia y arranca la Primavera de Praga.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/IICCR_G539_Ceausescu_Dubcek_Svoboda.jpg/330px-IICCR_G539_Ceausescu_Dubcek_Svoboda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Primavera_de_Praga",
+      "popularityScore": 0
+    },
+    {
+      "id": "programa-del-transbordador-espacial-1972",
+      "year": 1972,
+      "titular": "La NASA apuesta por una nave reutilizable",
+      "textoPista": "Después de los viajes a la Luna, la Casa Blanca da luz verde a un vehículo que despega como un cohete y vuelve planeando como un avión.",
+      "texto": "el gobierno de Estados Unidos aprueba el programa del transbordador espacial.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/NASA_Administrator_Dr._James_Fletcher_Presenting_a_Model_of_the_Space_Shuttle_Enterprise_to_President_Gerald_R._Ford_in_the_Oval_Office_-_NARA_-_23898577.jpg/330px-NASA_Administrator_Dr._James_Fletcher_Presenting_a_Model_of_the_Space_Shuttle_Enterprise_to_President_Gerald_R._Ford_in_the_Oval_Office_-_NARA_-_23898577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Programa_del_transbordador_espacial",
+      "popularityScore": 0
+    }
+  ]
+}

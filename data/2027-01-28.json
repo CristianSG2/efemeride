@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-28",
+  "curado": true,
+  "events": [
+    {
+      "id": "ejercito-rojo-1918",
+      "year": 1918,
+      "titular": "Nace el Ejército Rojo",
+      "textoPista": "El nuevo gobierno bolchevique necesita soldados para la guerra civil que se le viene encima. Trotski convertirá a los voluntarios en un ejército de millones.",
+      "texto": "en Rusia, el gobierno bolchevique funda el Ejército Rojo de Obreros y Campesinos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Lenin%2C_Trotsky_and_Voroshilov_with_Delegates_of_the_10th_Congress_of_the_Russian_Communist_Party_%28Bolsheviks%29.jpg/330px-Lenin%2C_Trotsky_and_Voroshilov_with_Delegates_of_the_10th_Congress_of_the_Russian_Communist_Party_%28Bolsheviks%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_Rojo",
+      "popularityScore": 0
+    },
+    {
+      "id": "torre-eiffel-1887",
+      "year": 1887,
+      "titular": "Empiezan las obras de la torre Eiffel",
+      "textoPista": "Se levanta para una exposición universal y con fecha de caducidad. Muchos artistas la consideran un espanto.",
+      "texto": "comienzan las obras de la torre Eiffel.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Eiftower21.JPG/330px-Eiftower21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Torre_Eiffel",
+      "popularityScore": 0
+    },
+    {
+      "id": "miguel-primo-de-rivera-1930",
+      "year": 1930,
+      "titular": "Dimite el dictador Primo de Rivera",
+      "textoPista": "Sin el apoyo del ejército ni del rey, el general deja el poder y se marcha a París, donde muere pocas semanas después.",
+      "texto": "el general Miguel Primo de Rivera presenta su dimisión.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bundesarchiv_Bild_102-09411%2C_Primo_de_Rivera_und_der_K%C3%B6nig_von_Spanien.jpg/330px-Bundesarchiv_Bild_102-09411%2C_Primo_de_Rivera_und_der_K%C3%B6nig_von_Spanien.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Miguel_Primo_de_Rivera",
+      "popularityScore": 0
+    },
+    {
+      "id": "lego-1958",
+      "year": 1958,
+      "titular": "Patentan el ladrillo de Lego",
+      "textoPista": "Una pequeña empresa danesa registra el sistema de tubos interiores que hace que las piezas encajen y no se suelten.",
+      "texto": "la empresa Lego patenta su ladrillo de plástico.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lego_Color_Bricks.jpg/330px-Lego_Color_Bricks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lego",
+      "popularityScore": 0
+    },
+    {
+      "id": "accidente-del-transbordador-espacial-challenger-1986",
+      "year": 1986,
+      "titular": "El Challenger se desintegra tras el despegue",
+      "textoPista": "A bordo viajaba una maestra, así que muchos colegios lo estaban viendo en directo.",
+      "texto": "el transbordador Challenger se desintegra poco después de despegar.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Challenger_explosion.jpg/330px-Challenger_explosion.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Accidente_del_transbordador_espacial_Challenger",
+      "popularityScore": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-18",
+  "curado": true,
+  "events": [
+    {
+      "id": "eugene-burton-ely-1911",
+      "year": 1911,
+      "titular": "Primer aterrizaje de un avión en un barco",
+      "textoPista": "En la bahía de San Francisco, un piloto posa su biplano sobre una plataforma de madera montada en un crucero.",
+      "texto": "el piloto Eugene Ely aterriza por primera vez un avión en la cubierta de un barco.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/First_airplane_takeoff_from_a_warship.jpg/330px-First_airplane_takeoff_from_a_warship.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Eugene_Burton_Ely",
+      "popularityScore": 0
+    },
+    {
+      "id": "conferencia-de-paz-de-paris-1919-1919",
+      "year": 1919,
+      "titular": "Se abre la conferencia de paz de París",
+      "textoPista": "Los vencedores de la Gran Guerra se sientan a redibujar el mapa del mundo. Los vencidos no están invitados.",
+      "texto": "se abre en París la conferencia de paz tras la Primera Guerra Mundial.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Big_four.jpg/330px-Big_four.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Conferencia_de_Paz_de_Par%C3%ADs_(1919)",
+      "popularityScore": 0
+    },
+    {
+      "id": "sitio-de-leningrado-1943",
+      "year": 1943,
+      "titular": "Rompen el cerco de Leningrado",
+      "textoPista": "El Ejército Rojo abre un estrecho corredor hacia la ciudad sitiada, donde el hambre ha matado a cientos de miles de personas.",
+      "texto": "el Ejército Rojo rompe el cerco de Leningrado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/RIAN_archive_765_Antiaircraft-gunners_ready_for_battle.jpg/330px-RIAN_archive_765_Antiaircraft-gunners_ready_for_battle.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Sitio_de_Leningrado",
+      "popularityScore": 0
+    },
+    {
+      "id": "world-trade-center-1973-2001-1964",
+      "year": 1964,
+      "titular": "Presentan el diseño de las Torres Gemelas",
+      "textoPista": "Nueva York enseña la maqueta de un proyecto con dos rascacielos que pretenden ser los más altos del planeta.",
+      "texto": "se presentan en Nueva York los planos y la maqueta de las Torres Gemelas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lightmatter_wtc.jpg/330px-Lightmatter_wtc.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/World_Trade_Center_(1973-2001)",
+      "popularityScore": 0
+    },
+    {
+      "id": "airbus-a380-2005",
+      "year": 2005,
+      "titular": "Airbus presenta el A380",
+      "textoPista": "En Toulouse se descubre un avión de dos pisos completos, el mayor de pasajeros fabricado hasta entonces.",
+      "texto": "Airbus presenta en Toulouse el A380, el mayor avión de pasajeros del mundo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/A380_Reveal_1.jpg/330px-A380_Reveal_1.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Airbus_A380",
+      "popularityScore": 0
+    }
+  ]
+}

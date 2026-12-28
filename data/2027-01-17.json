@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-17",
+  "curado": true,
+  "events": [
+    {
+      "id": "robert-falcon-scott-1912",
+      "year": 1912,
+      "titular": "Scott llega al polo Sur, pero tarde",
+      "textoPista": "El equipo británico encuentra una tienda y una bandera noruega. Ninguno de los cinco sobrevivirá al regreso.",
+      "texto": "Robert Scott alcanza el polo sur y descubre que Amundsen se le ha adelantado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Scottgroup.jpg/330px-Scottgroup.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Robert_Falcon_Scott",
+      "popularityScore": 0
+    },
+    {
+      "id": "ley-seca-en-los-estados-unidos-1920",
+      "year": 1920,
+      "titular": "Estados Unidos estrena la ley seca",
+      "textoPista": "Fabricar y vender alcohol pasa a ser delito. Florecen los bares clandestinos y los gánsteres.",
+      "texto": "entra en vigor la ley seca en Estados Unidos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Detroit_police_prohibition.jpg/330px-Detroit_police_prohibition.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ley_seca_en_los_Estados_Unidos",
+      "popularityScore": 0
+    },
+    {
+      "id": "incidente-de-palomares-1966",
+      "year": 1966,
+      "titular": "Caen bombas atómicas sobre Palomares",
+      "textoPista": "Dos aviones estadounidenses chocan mientras repostan sobre la costa de Almería. Un ministro acabará dándose un baño ante las cámaras.",
+      "texto": "dos aviones estadounidenses chocan sobre Palomares (Almería) y caen cuatro bombas atómicas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/NAM---Palomares-bombs.jpg/330px-NAM---Palomares-bombs.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Incidente_de_Palomares",
+      "popularityScore": 0
+    },
+    {
+      "id": "guerra-del-golfo-1991",
+      "year": 1991,
+      "titular": "Comienza la operación Tormenta del Desierto",
+      "textoPista": "Vence el ultimátum para que Irak salga de Kuwait y la guerra se ve en directo por televisión, con Bagdad iluminada por las baterías antiaéreas.",
+      "texto": "comienza la operación Tormenta del Desierto con bombardeos sobre Bagdad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Operation_Desert_Strike_-_Tomahawk_cruise_missiles_launch.jpg/330px-Operation_Desert_Strike_-_Tomahawk_cruise_missiles_launch.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guerra_del_Golfo",
+      "popularityScore": 0
+    },
+    {
+      "id": "gran-terremoto-de-hanshin-awaji-1995",
+      "year": 1995,
+      "titular": "Un terremoto arrasa Kobe",
+      "textoPista": "Al amanecer, autopistas elevadas enteras se tumban de lado en una de las ciudades mejor preparadas del mundo.",
+      "texto": "un terremoto arrasa la ciudad japonesa de Kobe.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Images_from_The_Great_Hanshin-Awaji_Earthquake-a017.jpg/330px-Images_from_The_Great_Hanshin-Awaji_Earthquake-a017.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Gran_terremoto_de_Hanshin-Awaji",
+      "popularityScore": 0
+    }
+  ]
+}

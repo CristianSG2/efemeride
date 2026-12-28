@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-21",
+  "curado": true,
+  "events": [
+    {
+      "id": "dail-eireann-1919",
+      "year": 1919,
+      "titular": "Irlanda proclama su propio parlamento",
+      "textoPista": "Los diputados del Sinn Féin se niegan a ir a Londres y se reúnen en Dublín. Ese mismo día suenan los primeros tiros de la guerra.",
+      "texto": "en Irlanda, los diputados del Sinn Féin forman su propio parlamento en Dublín y comienza la guerra de independencia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Cork_Funeral_with_military_escort_%2816037291180%29.jpg/330px-Cork_Funeral_with_military_escort_%2816037291180%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/D%C3%A1il_%C3%89ireann",
+      "popularityScore": 0
+    },
+    {
+      "id": "lenin-1924",
+      "year": 1924,
+      "titular": "Muere Lenin",
+      "textoPista": "El líder de la revolución rusa fallece tras varios ataques cerebrales. Su cuerpo embalsamado sigue expuesto en la Plaza Roja.",
+      "texto": "muere Lenin, fundador del Estado soviético.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lenin_drommen_mensen_op_weg_naar_het_opgebaarde%2C_gemmumificeerde_lijk_van_Lenin%2C_bij_het_Kremlin%2C_SFA001006872.jpg/330px-Lenin_drommen_mensen_op_weg_naar_het_opgebaarde%2C_gemmumificeerde_lijk_van_Lenin%2C_bij_het_Kremlin%2C_SFA001006872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lenin",
+      "popularityScore": 0
+    },
+    {
+      "id": "uss-nautilus-ssn-571-1954",
+      "year": 1954,
+      "titular": "Botan el primer submarino nuclear",
+      "textoPista": "Puede pasar semanas sin salir a la superficie. Lleva el nombre de la nave del capitán Nemo.",
+      "texto": "se bota el Nautilus, primer submarino de propulsión nuclear.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/GWBridgeUSSNautilus.agr.jpg/330px-GWBridgeUSSNautilus.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/USS_Nautilus_(SSN-571)",
+      "popularityScore": 0
+    },
+    {
+      "id": "concorde-1976",
+      "year": 1976,
+      "titular": "El Concorde empieza a llevar pasajeros",
+      "textoPista": "Londres y París estrenan a la vez los vuelos comerciales más rápidos que el sonido.",
+      "texto": "el Concorde inaugura sus vuelos comerciales.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/330px-British_Airways_Concorde_G-BOAC_03.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Concorde",
+      "popularityScore": 0
+    },
+    {
+      "id": "marcha-de-las-mujeres-de-2017-2017",
+      "year": 2017,
+      "titular": "Marea rosa en la Marcha de las Mujeres",
+      "textoPista": "Un día después de una toma de posesión polémica, cientos de miles de personas llenan Washington con gorros de lana rosa.",
+      "texto": "cientos de miles de personas marchan en Washington por los derechos de las mujeres.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Womens_March_on_Washington.jpg/330px-Womens_March_on_Washington.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Marcha_de_las_Mujeres_de_2017",
+      "popularityScore": 0
+    }
+  ]
+}

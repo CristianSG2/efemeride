@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-14",
+  "curado": true,
+  "events": [
+    {
+      "id": "terremoto-de-kingston-de-1907-1907",
+      "year": 1907,
+      "titular": "Un terremoto destruye Kingston",
+      "textoPista": "La capital de Jamaica queda en ruinas y los incendios rematan lo que no tira el temblor.",
+      "texto": "un terremoto destruye buena parte de Kingston, la capital de Jamaica.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kingston_YORYM-TA0324.jpg/330px-Kingston_YORYM-TA0324.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Terremoto_de_Kingston_de_1907",
+      "popularityScore": 0
+    },
+    {
+      "id": "alfonso-xii-de-espana-1875",
+      "year": 1875,
+      "titular": "Alfonso XII entra en Madrid como rey",
+      "textoPista": "Con apenas diecisiete años, regresa del exilio para restaurar a los Borbones en el trono español.",
+      "texto": "Alfonso XII hace su entrada en Madrid como rey, restaurada la monarquía borbónica.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Atemptatoliva.jpg/330px-Atemptatoliva.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Alfonso_XII_de_Espa%C3%B1a",
+      "popularityScore": 0
+    },
+    {
+      "id": "conferencia-de-casablanca-1943",
+      "year": 1943,
+      "titular": "Roosevelt y Churchill se citan en Casablanca",
+      "textoPista": "En plena guerra mundial, los aliados se reúnen en Marruecos y acuerdan exigir la rendición incondicional del enemigo.",
+      "texto": "Roosevelt y Churchill se reúnen en la Conferencia de Casablanca.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Casablanca-Conference.jpg/330px-Casablanca-Conference.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Conferencia_de_Casablanca",
+      "popularityScore": 0
+    },
+    {
+      "id": "joe-dimaggio-1954",
+      "year": 1954,
+      "titular": "Marilyn Monroe se casa con Joe DiMaggio",
+      "textoPista": "La estrella de Hollywood y la leyenda del béisbol se dan el sí en el ayuntamiento de San Francisco. El matrimonio dura meses.",
+      "texto": "Marilyn Monroe se casa con el jugador de béisbol Joe DiMaggio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Marilyn_Monroe_in_How_to_Marry_a_Millionaire.jpg/330px-Marilyn_Monroe_in_How_to_Marry_a_Millionaire.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Joe_DiMaggio",
+      "popularityScore": 0
+    },
+    {
+      "id": "cassini-huygens-2005",
+      "year": 2005,
+      "titular": "Una sonda europea aterriza en Titán",
+      "textoPista": "Tras siete años de viaje pegada a la nave Cassini, desciende en paracaídas sobre la mayor luna de Saturno y envía fotos.",
+      "texto": "la sonda europea Huygens se posa en Titán, la mayor luna de Saturno.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cassini_Saturn_Orbit_Insertion.jpg/330px-Cassini_Saturn_Orbit_Insertion.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Cassini-Huygens",
+      "popularityScore": 0
+    }
+  ]
+}

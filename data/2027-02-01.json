@@ -1,0 +1,56 @@
+{
+  "date": "2027-02-01",
+  "curado": true,
+  "events": [
+    {
+      "id": "oxford-english-dictionary-1884",
+      "year": 1884,
+      "titular": "Primer fascículo del diccionario de Oxford",
+      "textoPista": "Llega solo hasta la palabra ant. Terminar la obra completa llevará más de cuatro décadas.",
+      "texto": "se publica el primer fascículo del diccionario de Oxford.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/James_Murray_in_a_scriptorium.jpg/330px-James_Murray_in_a_scriptorium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Oxford_English_Dictionary",
+      "popularityScore": 0
+    },
+    {
+      "id": "black-maria-1893",
+      "year": 1893,
+      "titular": "Edison estrena el primer estudio de cine",
+      "textoPista": "Una caseta forrada de papel negro, con el techo abatible y montada sobre raíles para girar buscando el sol.",
+      "texto": "en Nueva Jersey queda terminado el Black Maria, el primer estudio de cine, creado en los laboratorios de Edison.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Black_Maria.jpg/330px-Black_Maria.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Black_Maria",
+      "popularityScore": 0
+    },
+    {
+      "id": "regicidio-de-lisboa-1908",
+      "year": 1908,
+      "titular": "Matan al rey de Portugal en Lisboa",
+      "textoPista": "Carlos I y su heredero son tiroteados desde la calle cuando pasan en carruaje por la plaza del Comercio.",
+      "texto": "el rey Carlos I de Portugal y su heredero son asesinados en Lisboa.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/L%27attentat_de_Lisbonne.jpg/330px-L%27attentat_de_Lisbonne.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Regicidio_de_Lisboa",
+      "popularityScore": 0
+    },
+    {
+      "id": "ruhollah-jomeini-1979",
+      "year": 1979,
+      "titular": "Jomeini regresa a Irán",
+      "textoPista": "El ayatolá baja de un avión de Air France tras años de exilio y millones de personas salen a recibirlo.",
+      "texto": "el ayatolá Jomeini regresa a Irán tras años de exilio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Imam_Khomeini_in_Mehrabad.jpg/330px-Imam_Khomeini_in_Mehrabad.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Ruhollah_Jomeini",
+      "popularityScore": 0
+    },
+    {
+      "id": "siniestro-del-transbordador-espacial-columbia-2003",
+      "year": 2003,
+      "titular": "El Columbia se desintegra al volver",
+      "textoPista": "La nave se rompe sobre Texas a minutos del aterrizaje. Mueren sus siete tripulantes.",
+      "texto": "el transbordador Columbia se desintegra al regresar a la Tierra.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/STS-107_crew_in_orbit.jpg/330px-STS-107_crew_in_orbit.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Siniestro_del_transbordador_espacial_Columbia",
+      "popularityScore": 0
+    }
+  ]
+}

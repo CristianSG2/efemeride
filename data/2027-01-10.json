@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-10",
+  "curado": true,
+  "events": [
+    {
+      "id": "metro-de-londres-1863",
+      "year": 1863,
+      "titular": "Londres estrena el primer tren subterráneo",
+      "textoPista": "Locomotoras de vapor bajo las calles: humo, hollín y aun así un éxito desde el primer día.",
+      "texto": "se inaugura en Londres el primer ferrocarril metropolitano subterráneo del mundo.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kingsbury_and_Neasden_station.jpg/330px-Kingsbury_and_Neasden_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Metro_de_Londres",
+      "popularityScore": 0
+    },
+    {
+      "id": "sociedad-de-las-naciones-1920",
+      "year": 1920,
+      "titular": "Nace la Sociedad de Naciones",
+      "textoPista": "Tras la mayor guerra vista hasta entonces, entra en vigor el pacto de una organización pensada para que no se repita.",
+      "texto": "entra en vigor el pacto fundacional de la Sociedad de Naciones.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bundesarchiv_Bild_102-02454%2C_Genf%2C_Schlusssitzung_des_V%C3%B6lkerbundrates.jpg/330px-Bundesarchiv_Bild_102-02454%2C_Genf%2C_Schlusssitzung_des_V%C3%B6lkerbundrates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Sociedad_de_las_Naciones",
+      "popularityScore": 0
+    },
+    {
+      "id": "metropolis-pelicula-de-1927-1927",
+      "year": 1927,
+      "titular": "Se estrena Metrópolis",
+      "textoPista": "Fritz Lang presenta en Berlín una ciudad del futuro con rascacielos, obreros subterráneos y una mujer robot. La película casi arruina a la productora.",
+      "texto": "se estrena en Berlín la película Metrópolis, de Fritz Lang.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Horst_von_Harbou_-_Metropolis_Maschinenmensch.jpg/330px-Horst_von_Harbou_-_Metropolis_Maschinenmensch.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Metr%C3%B3polis_(pel%C3%ADcula_de_1927)",
+      "popularityScore": 0
+    },
+    {
+      "id": "coco-chanel-1971",
+      "year": 1971,
+      "titular": "Muere Coco Chanel",
+      "textoPista": "Liberó a las mujeres del corsé y convirtió el vestido negro en un clásico. Muere en el hotel Ritz de París, donde vivía.",
+      "texto": "muere en París la diseñadora Coco Chanel.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Gabrielle_Chanel_en_marini%C3%A8re.jpg/330px-Gabrielle_Chanel_en_marini%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Coco_Chanel",
+      "popularityScore": 0
+    },
+    {
+      "id": "david-bowie-2016",
+      "year": 2016,
+      "titular": "Muere David Bowie",
+      "textoPista": "Dos días antes había publicado Blackstar, un disco que de repente todos entienden como una despedida.",
+      "texto": "muere David Bowie, dos días después de publicar su último disco.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Heathen_Tour_Bowie_and_Sterling_Campbell.jpg/330px-Heathen_Tour_Bowie_and_Sterling_Campbell.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/David_Bowie",
+      "popularityScore": 0
+    }
+  ]
+}

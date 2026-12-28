@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-26",
+  "curado": true,
+  "events": [
+    {
+      "id": "charles-george-gordon-1885",
+      "year": 1885,
+      "titular": "Cae Jartum y muere el general Gordon",
+      "textoPista": "Tras meses de asedio, las fuerzas del Mahdi asaltan la ciudad. La columna de rescate británica llega dos días tarde.",
+      "texto": "las fuerzas del Mahdi toman Jartum y matan al general británico Gordon.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/General_Gordon%27s_Last_Stand.jpg/330px-General_Gordon%27s_Last_Stand.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Charles_George_Gordon",
+      "popularityScore": 0
+    },
+    {
+      "id": "cullinan-1905",
+      "year": 1905,
+      "titular": "Hallan el mayor diamante de la historia",
+      "textoPista": "En una mina de Sudáfrica aparece una piedra de más de medio kilo. Sus trozos acabarán en las joyas de la corona británica.",
+      "texto": "se descubre en Sudáfrica el Cullinan, el mayor diamante en bruto jamás hallado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/FGS_Wells_with_Cullinan_Diamond.jpg/330px-FGS_Wells_with_Cullinan_Diamond.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Cullinan",
+      "popularityScore": 0
+    },
+    {
+      "id": "john-logie-baird-1926",
+      "year": 1926,
+      "titular": "Primera demostración de la televisión",
+      "textoPista": "Un inventor escocés muestra en Londres imágenes borrosas en movimiento ante un grupo de científicos.",
+      "texto": "John Logie Baird muestra en Londres su televisor.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/John_Logie_Baird_and_mechanical_television.jpg/330px-John_Logie_Baird_and_mechanical_television.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/John_Logie_Baird",
+      "popularityScore": 0
+    },
+    {
+      "id": "lucky-luciano-1962",
+      "year": 1962,
+      "titular": "Muere Lucky Luciano en Nápoles",
+      "textoPista": "El hombre que organizó la mafia estadounidense como una empresa sufre un infarto en el aeropuerto, deportado y lejos de su imperio.",
+      "texto": "muere en Nápoles Lucky Luciano, uno de los grandes jefes de la mafia.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/LuckyLucianoSmaller.jpeg/330px-LuckyLucianoSmaller.jpeg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Lucky_Luciano",
+      "popularityScore": 0
+    },
+    {
+      "id": "kobe-bryant-2020",
+      "year": 2020,
+      "titular": "Muere Kobe Bryant en accidente de helicóptero",
+      "textoPista": "La leyenda de los Lakers se estrella entre la niebla en California junto a su hija y otras siete personas.",
+      "texto": "muere Kobe Bryant en un accidente de helicóptero.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kobe_Bryant_Drives2.jpg/330px-Kobe_Bryant_Drives2.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Kobe_Bryant",
+      "popularityScore": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-06",
+  "curado": true,
+  "events": [
+    {
+      "id": "maria-montessori-1907",
+      "year": 1907,
+      "titular": "Montessori abre su primera escuela infantil",
+      "textoPista": "Una de las primeras médicas de Italia se hace cargo de niños de un barrio pobre de Roma y los deja aprender manipulando objetos, a su propio ritmo.",
+      "texto": "en Roma, María Montessori abre su primera Casa de los Niños.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NSRW_The_Montessori_Devices_-_children_using.jpg/330px-NSRW_The_Montessori_Devices_-_children_using.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Maria_Montessori",
+      "popularityScore": 0
+    },
+    {
+      "id": "gregor-mendel-1884",
+      "year": 1884,
+      "titular": "Muere el monje que cruzaba guisantes",
+      "textoPista": "Pasó años anotando colores y formas en el huerto de su monasterio. Casi nadie entendió entonces que había dado con las leyes de la herencia.",
+      "texto": "muere Gregor Mendel, el monje que descubrió las leyes de la herencia cruzando guisantes.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gregor_Mendel_2.jpg/330px-Gregor_Mendel_2.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Gregor_Mendel",
+      "popularityScore": 0
+    },
+    {
+      "id": "corona-de-san-esteban-1978",
+      "year": 1978,
+      "titular": "La corona de San Esteban vuelve a Hungría",
+      "textoPista": "El símbolo nacional húngaro llevaba décadas guardado en una cámara acorazada al otro lado del Atlántico. Washington decide devolverlo en plena Guerra Fría.",
+      "texto": "Estados Unidos devuelve a Hungría la corona de San Esteban, que custodiaba desde la Segunda Guerra Mundial.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hungarian_Parliament_003_-_Flickr_-_granada_turnier.jpg/330px-Hungarian_Parliament_003_-_Flickr_-_granada_turnier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Corona_de_san_Esteban",
+      "popularityScore": 0
+    },
+    {
+      "id": "asalto-al-capitolio-de-los-estados-unidos-de-2021-2021",
+      "year": 2021,
+      "titular": "Una multitud asalta el Capitolio de Washington",
+      "textoPista": "Tras un mitin en el que se denuncia un fraude electoral inexistente, miles de personas marchan hasta el Congreso e interrumpen el recuento.",
+      "texto": "seguidores de Donald Trump asaltan el Capitolio de Washington.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/DC_Capitol_Storming_IMG_7969.jpg/330px-DC_Capitol_Storming_IMG_7969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Asalto_al_Capitolio_de_los_Estados_Unidos_de_2021",
+      "popularityScore": 0
+    },
+    {
+      "id": "theodore-roosevelt-1919",
+      "year": 1919,
+      "titular": "Muere Theodore Roosevelt",
+      "textoPista": "Cazador, soldado y presidente hiperactivo, inspiró el nombre de los ositos de peluche. Se apaga mientras duerme en su casa de Nueva York.",
+      "texto": "muere Theodore Roosevelt, expresidente de Estados Unidos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kermit_Roosevelt%2C_Albert_Pease%2C_and_Theodore_Roosevelt_with_a_dead_cat.jpg/330px-Kermit_Roosevelt%2C_Albert_Pease%2C_and_Theodore_Roosevelt_with_a_dead_cat.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Theodore_Roosevelt",
+      "popularityScore": 0
+    }
+  ]
+}

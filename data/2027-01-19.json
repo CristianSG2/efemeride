@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-19",
+  "curado": true,
+  "events": [
+    {
+      "id": "guglielmo-marconi-1903",
+      "year": 1903,
+      "titular": "Un mensaje por radio cruza el Atlántico",
+      "textoPista": "Desde Estados Unidos hasta Inglaterra, sin cables: un saludo del presidente al rey en código morse.",
+      "texto": "Guglielmo Marconi logra enviar un mensaje por radio desde Estados Unidos hasta Inglaterra.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Airwaves.jpg/330px-Airwaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Guglielmo_Marconi",
+      "popularityScore": 0
+    },
+    {
+      "id": "howard-hughes-1937",
+      "year": 1937,
+      "titular": "Howard Hughes bate el récord de costa a costa",
+      "textoPista": "El millonario aviador cruza Estados Unidos en siete horas y media en un avión que él mismo encargó.",
+      "texto": "Howard Hughes cruza Estados Unidos en avión en siete horas y media, un nuevo récord.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Howard_Hughes_speaking_before_the_Press_Club._Washington%2C_D.C.%2C_July_21._Howard_Hughes%2C_speaking_at_the_National_Press_Club_today%2C_before_hundreds_of_government_officials_and_representatives_LCCN2016873815.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Howard_Hughes",
+      "popularityScore": 0
+    },
+    {
+      "id": "indira-gandhi-1966",
+      "year": 1966,
+      "titular": "Indira Gandhi llega al poder en la India",
+      "textoPista": "La hija de Nehru es elegida por su partido para dirigir el país más poblado gobernado por una mujer.",
+      "texto": "Indira Gandhi es elegida primera ministra de la India.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Jacqueline_Kennedy_and_Indira_Gandhi.jpg/330px-Jacqueline_Kennedy_and_Indira_Gandhi.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Indira_Gandhi",
+      "popularityScore": 0
+    },
+    {
+      "id": "apple-lisa-1983",
+      "year": 1983,
+      "titular": "Apple presenta el ordenador Lisa",
+      "textoPista": "Ventanas, iconos y ratón en una máquina de oficina carísima. Fracasa, pero enseña el camino.",
+      "texto": "Apple presenta el ordenador Lisa, con ratón y ventanas.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Apple-LISA-Macintosh-XL.jpg/330px-Apple-LISA-Macintosh-XL.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Apple_Lisa",
+      "popularityScore": 0
+    },
+    {
+      "id": "new-horizons-2006",
+      "year": 2006,
+      "titular": "Despega la primera sonda rumbo a Plutón",
+      "textoPista": "Sale más rápido que ninguna nave anterior y aun así tardará más de nueve años en llegar.",
+      "texto": "despega la sonda New Horizons rumbo a Plutón.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/New_Horizons_Liftoff.jpg/330px-New_Horizons_Liftoff.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/New_Horizons",
+      "popularityScore": 0
+    }
+  ]
+}

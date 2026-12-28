@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-24",
+  "curado": true,
+  "events": [
+    {
+      "id": "escultismo-1908",
+      "year": 1908,
+      "titular": "Nacen los boy scouts por escrito",
+      "textoPista": "Un militar británico publica por entregas un manual de acampada y supervivencia para chicos. Las patrullas surgen solas.",
+      "texto": "se publica la primera entrega de Escultismo para muchachos, de Baden-Powell.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Burnham_sketch_by_baden-powell.jpg/330px-Burnham_sketch_by_baden-powell.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Escultismo",
+      "popularityScore": 0
+    },
+    {
+      "id": "vera-zasulich-1878",
+      "year": 1878,
+      "titular": "Una joven dispara al gobernador de San Petersburgo",
+      "textoPista": "Quiere vengar el castigo a un preso político. El jurado la absuelve y Rusia entera se queda de piedra.",
+      "texto": "en San Petersburgo, la revolucionaria Vera Zasúlich dispara contra el gobernador de la ciudad.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zasulich-vera.jpg/330px-Zasulich-vera.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Vera_Zas%C3%BAlich",
+      "popularityScore": 0
+    },
+    {
+      "id": "winston-churchill-1965",
+      "year": 1965,
+      "titular": "Muere Winston Churchill",
+      "textoPista": "El Reino Unido despide con un funeral de Estado, visto por televisión en medio mundo, al hombre que lo guió en la guerra.",
+      "texto": "muere Winston Churchill.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Begrafenis_Churchill_vanaf_televisie%2C_de_kist%2C_Bestanddeelnr_917-3887.jpg/330px-Begrafenis_Churchill_vanaf_televisie%2C_de_kist%2C_Bestanddeelnr_917-3887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Winston_Churchill",
+      "popularityScore": 0
+    },
+    {
+      "id": "macintosh-128k-1984",
+      "year": 1984,
+      "titular": "Sale a la venta el primer Macintosh",
+      "textoPista": "Un ordenador compacto, con ratón y pantalla en blanco y negro, anunciado días antes en la Super Bowl.",
+      "texto": "sale a la venta el primer Macintosh.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mac512K_wb.jpg/330px-Mac512K_wb.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Macintosh_128K",
+      "popularityScore": 0
+    },
+    {
+      "id": "opportunity-2004",
+      "year": 2004,
+      "titular": "El robot Opportunity aterriza en Marte",
+      "textoPista": "Estaba pensado para durar unos tres meses. Acabará explorando el planeta durante más de catorce años.",
+      "texto": "la sonda Opportunity aterriza en Marte.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Mars_Rover.jpg/330px-NASA_Mars_Rover.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Opportunity",
+      "popularityScore": 0
+    }
+  ]
+}

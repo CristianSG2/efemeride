@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-29",
+  "curado": true,
+  "events": [
+    {
+      "id": "benz-patent-motorwagen-1886",
+      "year": 1886,
+      "titular": "Karl Benz patenta su automóvil",
+      "textoPista": "Tres ruedas, motor de gasolina y menos de un caballo. Su mujer tendrá que demostrar que sirve para viajar.",
+      "texto": "Karl Benz patenta su triciclo con motor de gasolina, considerado el primer automóvil.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Motorwagen_Serienversion.jpg/330px-Motorwagen_Serienversion.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+      "popularityScore": 0
+    },
+    {
+      "id": "salon-de-la-fama-del-beisbol-1936",
+      "year": 1936,
+      "titular": "Babe Ruth entra en el Salón de la Fama",
+      "textoPista": "El béisbol elige a sus primeras cinco leyendas, incluso antes de tener museo donde colgar sus retratos.",
+      "texto": "se eligen los primeros miembros del Salón de la Fama del béisbol, con Babe Ruth entre ellos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Babe_Ruth_and_Tommy_Gibbons_cph.3b14910.jpg/330px-Babe_Ruth_and_Tommy_Gibbons_cph.3b14910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Sal%C3%B3n_de_la_Fama_del_B%C3%A9isbol",
+      "popularityScore": 0
+    },
+    {
+      "id": "juegos-olimpicos-de-innsbruck-1964-1964",
+      "year": 1964,
+      "titular": "Juegos de invierno en Innsbruck",
+      "textoPista": "Apenas hay nieve y el ejército austríaco tiene que acarrearla desde las montañas hasta las pistas.",
+      "texto": "se inauguran los Juegos Olímpicos de invierno de Innsbruck.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Winter_Olympiade_Innsbruck_De_schaal_waar_de_Olympische_vlam_in_zal_branden_tij%2C_Bestanddeelnr_915-7668.jpg/330px-Winter_Olympiade_Innsbruck_De_schaal_waar_de_Olympische_vlam_in_zal_branden_tij%2C_Bestanddeelnr_915-7668.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Innsbruck_1964",
+      "popularityScore": 0
+    },
+    {
+      "id": "adolfo-suarez-1981",
+      "year": 1981,
+      "titular": "Adolfo Suárez anuncia su dimisión",
+      "textoPista": "El presidente de la Transición sale en televisión para decir que se va. La investidura de su relevo será muy accidentada.",
+      "texto": "Adolfo Suárez anuncia en televisión su dimisión como presidente del Gobierno.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Adolfo_Su%C3%A1rez_preside_el_Consejo_de_Ministros_durante_su_cuarto_Gobierno.jpg/330px-Adolfo_Su%C3%A1rez_preside_el_Consejo_de_Ministros_durante_su_cuarto_Gobierno.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Adolfo_Su%C3%A1rez",
+      "popularityScore": 0
+    },
+    {
+      "id": "eje-del-mal-2002",
+      "year": 2002,
+      "titular": "Bush señala un eje del mal",
+      "textoPista": "En su discurso sobre el estado de la Unión, meses después del 11 de septiembre, pone en la diana a Irak, Irán y Corea del Norte.",
+      "texto": "George W. Bush acusa a Irak, Irán y Corea del Norte de formar un eje del mal.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/President_George_W._Bush_shaking_hands_with_Utah_Senator_Orrin_Hatch.jpg/330px-President_George_W._Bush_shaking_hands_with_Utah_Senator_Orrin_Hatch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Eje_del_mal",
+      "popularityScore": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-23",
+  "curado": true,
+  "events": [
+    {
+      "id": "wilhelm-rontgen-1896",
+      "year": 1896,
+      "titular": "Röntgen enseña sus rayos X en público",
+      "textoPista": "Ante una sala abarrotada de científicos, radiografía la mano de un colega. La ovación es inmediata.",
+      "texto": "Wilhelm Röntgen demuestra en público sus rayos X haciendo la radiografía de una mano.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/R%C3%B6ntgen_in_the_lab.jpg/330px-R%C3%B6ntgen_in_the_lab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+      "popularityScore": 0
+    },
+    {
+      "id": "marcos-perez-jimenez-1958",
+      "year": 1958,
+      "titular": "Cae la dictadura en Venezuela",
+      "textoPista": "Una huelga general y la rebelión de parte del ejército obligan a Pérez Jiménez a huir en avión de madrugada.",
+      "texto": "cae en Venezuela la dictadura de Marcos Pérez Jiménez.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Afiche_contra_la_dictadura_de_Marcos_P%C3%A9rez_Jim%C3%A9nez.jpg/330px-Afiche_contra_la_dictadura_de_Marcos_P%C3%A9rez_Jim%C3%A9nez.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Marcos_P%C3%A9rez_Jim%C3%A9nez",
+      "popularityScore": 0
+    },
+    {
+      "id": "batiscafo-trieste-1960",
+      "year": 1960,
+      "titular": "Bajan al punto más hondo del océano",
+      "textoPista": "Dos hombres en una esfera de acero tocan el fondo de la fosa de las Marianas, a casi once kilómetros.",
+      "texto": "el batiscafo Trieste desciende a la fosa de las Marianas, el punto más hondo del océano.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bathyscaphe_Trieste.jpg/330px-Bathyscaphe_Trieste.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Batiscafo_Trieste",
+      "popularityScore": 0
+    },
+    {
+      "id": "madeleine-albright-1997",
+      "year": 1997,
+      "titular": "Albright, primera secretaria de Estado",
+      "textoPista": "Nacida en Praga y refugiada de niña, se convierte en la primera mujer al frente de la diplomacia estadounidense.",
+      "texto": "Madeleine Albright se convierte en la primera mujer secretaria de Estado de Estados Unidos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bill_Clinton_and_officials_on_Air_Force_One.jpg/330px-Bill_Clinton_and_officials_on_Air_Force_One.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Madeleine_Albright",
+      "popularityScore": 0
+    },
+    {
+      "id": "juan-guaido-2019",
+      "year": 2019,
+      "titular": "Guaidó se proclama presidente encargado",
+      "textoPista": "El jefe del parlamento venezolano jura el cargo en una plaza de Caracas y varios países lo reconocen enseguida.",
+      "texto": "Juan Guaidó se proclama presidente encargado de Venezuela.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vice_President_Mike_Pence_Travels_to_Colombia_%2832269091507%29.jpg/330px-Vice_President_Mike_Pence_Travels_to_Colombia_%2832269091507%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Juan_Guaid%C3%B3",
+      "popularityScore": 0
+    }
+  ]
+}

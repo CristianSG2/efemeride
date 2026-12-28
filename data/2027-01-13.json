@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-13",
+  "curado": true,
+  "events": [
+    {
+      "id": "emile-zola-1898",
+      "year": 1898,
+      "titular": "Zola lanza su Yo acuso",
+      "textoPista": "El novelista denuncia en la portada de un diario que el ejército ha condenado a un inocente. Le costará un juicio y el exilio.",
+      "texto": "Émile Zola publica su carta abierta J'accuse en defensa de Dreyfus.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Manet%2C_Edouard_-_Portrait_of_Emile_Zola.jpg/330px-Manet%2C_Edouard_-_Portrait_of_Emile_Zola.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/%C3%89mile_Zola",
+      "popularityScore": 0
+    },
+    {
+      "id": "enrico-caruso-1910",
+      "year": 1910,
+      "titular": "La ópera suena por primera vez en la radio",
+      "textoPista": "Desde el Metropolitan de Nueva York se emite en pruebas la voz del tenor más famoso del mundo. Muy pocos tienen con qué escucharla.",
+      "texto": "desde el Metropolitan de Nueva York se emite por primera vez una ópera por radio, con la voz de Enrico Caruso.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Caruso_family.jpg/330px-Caruso_family.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Enrico_Caruso",
+      "popularityScore": 0
+    },
+    {
+      "id": "vuelo-90-de-air-florida-1982",
+      "year": 1982,
+      "titular": "Un avión cae al río Potomac",
+      "textoPista": "Despega de Washington con hielo en las alas en plena nevada y choca contra un puente. Las cámaras graban el rescate en el agua helada.",
+      "texto": "un avión de Air Florida cae al helado río Potomac, en Washington.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Air_Florida_Flight_90_tail_section_recovery.jpg/330px-Air_Florida_Flight_90_tail_section_recovery.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Vuelo_90_de_Air_Florida",
+      "popularityScore": 0
+    },
+    {
+      "id": "costa-concordia-2012",
+      "year": 2012,
+      "titular": "Naufraga el crucero Costa Concordia",
+      "textoPista": "Se acerca demasiado a la isla de Giglio y las rocas le abren el casco. El capitán abandona el barco antes que los pasajeros.",
+      "texto": "el crucero Costa Concordia encalla y vuelca frente a la isla italiana de Giglio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Costa_Concordia_%28516747940%29.jpg/330px-Costa_Concordia_%28516747940%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Costa_Concordia",
+      "popularityScore": 0
+    },
+    {
+      "id": "terremotos-de-el-salvador-de-2001-2001",
+      "year": 2001,
+      "titular": "Un terremoto sacude El Salvador",
+      "textoPista": "Un sábado al mediodía, una ladera entera se desploma sobre un barrio residencial de Santa Tecla.",
+      "texto": "un fuerte terremoto sacude El Salvador y provoca un gran derrumbe en Santa Tecla.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/ElSalvadorslide.jpg/330px-ElSalvadorslide.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Terremotos_de_El_Salvador_de_2001",
+      "popularityScore": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-25",
+  "curado": true,
+  "events": [
+    {
+      "id": "nellie-bly-1890",
+      "year": 1890,
+      "titular": "Nellie Bly da la vuelta al mundo en 72 días",
+      "textoPista": "La periodista quiere batir al Phileas Fogg de Julio Verne viajando sola y con una sola bolsa de mano.",
+      "texto": "la periodista Nellie Bly completa la vuelta al mundo en 72 días.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nellie_Bly_2.jpg/330px-Nellie_Bly_2.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Nellie_Bly",
+      "popularityScore": 0
+    },
+    {
+      "id": "alexander-graham-bell-1915",
+      "year": 1915,
+      "titular": "Una llamada cruza Estados Unidos",
+      "textoPista": "El inventor del teléfono, en Nueva York, habla con su antiguo ayudante, en San Francisco.",
+      "texto": "Alexander Graham Bell inaugura la línea telefónica entre las dos costas de Estados Unidos.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/AG_Bell_1.jpg/330px-AG_Bell_1.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Alexander_Graham_Bell",
+      "popularityScore": 0
+    },
+    {
+      "id": "concilio-vaticano-ii-1959",
+      "year": 1959,
+      "titular": "Juan XXIII convoca un concilio",
+      "textoPista": "El papa al que muchos veían de transición sorprende a sus cardenales: quiere abrir las ventanas de la Iglesia.",
+      "texto": "el papa Juan XXIII anuncia la convocatoria de un concilio.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Paus_Johannes_XXIII_%2C_kop%2C_Bestanddeelnr_924-1801_%28cropped%29.jpg/330px-Paus_Johannes_XXIII_%2C_kop%2C_Bestanddeelnr_924-1801_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Concilio_Vaticano_II",
+      "popularityScore": 0
+    },
+    {
+      "id": "idi-amin-1971",
+      "year": 1971,
+      "titular": "Idi Amin toma el poder en Uganda",
+      "textoPista": "El jefe del ejército aprovecha un viaje del presidente. Empieza uno de los regímenes más brutales de África.",
+      "texto": "Idi Amin toma el poder en Uganda con un golpe de Estado.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Idi_Amin_-Archives_New_Zealand_AAWV_23583%2C_KIRK1%2C_5%28B%29%2C_R23930288.jpg/330px-Idi_Amin_-Archives_New_Zealand_AAWV_23583%2C_KIRK1%2C_5%28B%29%2C_R23930288.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Idi_Amin",
+      "popularityScore": 0
+    },
+    {
+      "id": "revolucion-egipcia-de-2011-2011",
+      "year": 2011,
+      "titular": "Estalla la revuelta en la plaza Tahrir",
+      "textoPista": "Los egipcios convocan por las redes un día de la ira. En dieciocho jornadas cae Mubarak.",
+      "texto": "comienzan en la plaza Tahrir las protestas que derribarán a Mubarak.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Demonstrators_on_Army_Truck_in_Tahrir_Square%2C_Cairo.jpg/330px-Demonstrators_on_Army_Truck_in_Tahrir_Square%2C_Cairo.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "wikipediaUrl": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_egipcia_de_2011",
+      "popularityScore": 0
+    }
+  ]
+}
